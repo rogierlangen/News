@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 28-11-2026 om 09:58*
+*Laatst bijgewerkt: 28-11-2026 om 18:06*
 
 ---
 
@@ -8,17 +8,16 @@
 
 ### Laatste nieuws
 
-- [Zeker 36 ontheffingen voor afsteken vuurwerk verleend](https://nos.nl/l/2641362)
-  > Een maand voor de jaarwisseling hebben gemeenten zeker 36 ontheffingen voor het afsteken van vuurwerk afgegeven. Dat blijkt uit een rondgang van het...
-- [Zeker 7 doden en bijna 100 gewonden door explosie bij school in Afghanistan](https://nos.nl/l/2641356)
-  > Bij een explosie bij een middelbare school in het oosten van Afghanistan zijn zeker zeven leerlingen omgekomen. Ook vielen er bijna honderd gewonden,...
-- [Nederlandse Hitler-bewonderaar in Duitsland veroordeeld wegens aanzetten tot haat](https://nos.nl/l/2641344)
-  > De 59-jarige neonazi Stefan Wijkamp is in Duitsland veroordeeld tot een voorwaardelijke gevangenisstraf van 8 maanden wegens het verheerlijken van...
-- [Miljoenen mensen kunnen digitaal niet meekomen, maar hulppunten staan onder druk](https://nos.nl/l/2641340)
-  > Honderden hulppunten in Nederland waar mensen terechtkunnen met digitale vragen, krijgen jaar na jaar meer mensen over de vloer. Maar terwijl volgens...
-- [Wekdienst 28/11: Partijcongres VVD • World Tour shorttrack in Shanghai](https://nos.nl/l/2641337)
-  > Goedemorgen! Vandaag komen in Den Bosch de leden van de VVD bijeen voor het partijcongres. En in Shanghai wordt de World Tour shorttrack geschaatst.
-...
+- [Rellen bij protest tegen de regering in Albanië, elf mensen gewond geraakt](https://nos.nl/l/2641415)
+  > Een demonstratie in Albanië tegen de regering is uitgelopen op gewelddadige confrontaties met de politie. De betogers eisen het aftreden van premier...
+- [Brandweer verwacht nog dagenlang bezig te zijn met silobrand Drachten](https://nos.nl/l/2641412)
+  > De bestrijding van de brand in de silo van een Drachten kan nog dagen duren. "Het is een brand waarmee we niet vaak te maken hebben", zegt Baukje...
+- [Koffers tjokvol wiet: twee Nederlanders opgepakt op luchthaven Boedapest](https://nos.nl/l/2641409)
+  > Op de internationale luchthaven van Boedapest zijn woensdag twee Nederlandse mannen aangehouden, nadat zij waren betrapt met 72 kilo marihuana in hun...
+- ['Schaduwburgemeesters' van de stad nog steeds onmisbaar voor bruisend nachtleven](https://nos.nl/l/2641407)
+  > In een donker zaaltje in Amsterdam werd donderdag de nieuwe nachtburgemeester van de stad gekozen. Of beter gezegd, nachtburgemeesters: broers en...
+- [Bordjes met namen vermoorde vrouwen weggehaald: 'Dit is zo respectloos'](https://nos.nl/l/2641406)
+  > In Wageningen zijn vijf straatnaambordjes met daarop de namen van vermoorde vrouwen weggehaald. De bordjes waren eerder deze week geplaatst en zijn...
 
 ### Meest gelezen
 
@@ -28,16 +27,16 @@
 
 ### Laatste nieuws
 
-- [Veteraan Thiago Silva (42) stelt pensioen nog even uit: ‘Jullie vroegen erom, en hij gaf gehoor!’](https://www.ad.nl/voetbal/veteraan-thiago-silva-42-stelt-pensioen-nog-even-uit-jullie-vroegen-erom-en-hij-gaf-gehoor~abfbf81f/)
-  > De transfermarkt gaat op 1 januari weer open, maar geruchten zijn er al genoeg. Volg al het transfernieuws hier.
-- [Noa Lang zet riant penthouse in Rotterdam te koop, hoewel hij er zelf nooit heeft gewoond](https://www.ad.nl/rotterdam/noa-lang-zet-riant-penthouse-in-rotterdam-te-koop-hoewel-hij-er-zelf-nooit-heeft-gewoond~a5a7ed51/)
-  > Vier jaar geleden kocht voetballer Noa Lang twee ruime appartementen in de nog te realiseren woontoren Maasbode voor 7 ton. Nu is de toren nét...
-- [Mannen van Vandaag Inside willen Estavana Polman nieuwe kans geven, Wilfred Genee:’Ik heb gefaald’](https://www.ad.nl/show/mannen-van-vandaag-inside-willen-estavana-polman-nieuwe-kans-geven-wilfred-genee-ik-heb-gefaald~ac03bffb/)
-  > De mannen van Vandaag Inside zouden het ‘nog een keer’ willen proberen met Estavana Polman als tafelgast. Dat zei het trio vrijdagavond tijdens in...
-- [Zes thuisbatterijen met stekker getest: ‘Je geeft makkelijk geld uit aan overbodige functies’](https://www.ad.nl/wonen/zes-thuisbatterijen-met-stekker-getest-je-geeft-makkelijk-geld-uit-aan-overbodige-functies~ace48c4d/)
-  > De stekkerbatterij duikt overal op: een handzamere en voordeligere versie van de thuisbatterij. Maar hoe werkt zo’n apparaat eigenlijk? Journalist...
-- [Comedian Raoul Heertje vult nu hele avond met voorstelling: ‘Ik mag vertellen hoe ik denk dat de wereld in elkaar zit’](https://www.ad.nl/show/comedian-raoul-heertje-vult-nu-hele-avond-met-voorstelling-ik-mag-vertellen-hoe-ik-denk-dat-de-wereld-in-elkaar-zit~ada3a217/)
-  > Raoul Heertje (63) is een ervaren comedian, maar avondvullende voorstellingen waren lange tijd niet aan hem besteed. Inmiddels wel. In Raoul Heertje...
+- [Kan Max Verstappen het dominante Mercedes verrassen tijdens kwalificatie in Qatar?](https://www.ad.nl/formule-1/kan-max-verstappen-het-dominante-mercedes-verrassen-tijdens-kwalificatie-in-qatar~a740ed4f/)
+  > Mercedes lijkt momenteel onverslaanbaar in Qatar. Max Verstappen lijkt de grootste concurrent te zijn van de Duitse renstal, ondanks dat de Red...
+- [Bayern München morst voor derde duel op rij punten, rood voor Kimmich wegens haren trekken](https://www.ad.nl/voetbal/bayern-munchen-morst-voor-derde-duel-op-rij-punten-rood-voor-kimmich-wegens-haren-trekken~a1204975/)
+  > Bayern München is zaterdagmiddag niet verder gekomen dan een 0-0 tegen Hamburger SV. Bayern speelde de hele tweede helft met een man minder, nadat...
+- [Gemeente Utrecht trekt portemonnee voor uitvaart Muhammed (19)](https://www.ad.nl/utrecht/gemeente-utrecht-trekt-portemonnee-voor-uitvaart-muhammed-19~af16a322/)
+  > De gemeente Utrecht betaalt mee aan de uitvaart van de 19-jarige Muhammed. Het lichaam van de jongen werd afgelopen dinsdag gevonden in een vrieskist...
+- [Koploper PSV op zoek naar eerste kans tegen stug Go Ahead Eagles](https://www.ad.nl/voetbal/koploper-psv-op-zoek-naar-eerste-kans-tegen-stug-go-ahead-eagles~adf552e6/)
+  > Koploper PSV neemt het vandaag in eigen huis op tegen Go Ahead Eagles. De Eindhovenaren verloren dinsdag nog na een goede eerste helft met 5-1 van...
+- [‘Kinderen wennen nooit’: Patrick komt alleen bij de zwaarste ongevallen](https://www.ad.nl/binnenland/kinderen-wennen-nooit-patrick-komt-alleen-bij-de-zwaarste-ongevallen~a37451cd/)
+  > De sporen op het asfalt zijn nog vers. Even eerder heeft zich hier een vreselijk ongeluk voltrokken. Maar waar omstanders een ravage zien, spreekt...
 
 ### Meest gelezen
 
@@ -47,16 +46,16 @@
 
 ### Laatste nieuws
 
-- [ProRail zet roltrappen stil na ernstig ongeluk op Amsterdams treinstation](https://fd.nl/samenleving/1620912/prorail-zet-roltrappen-stil-na-ernstig-ongeluk-op-amsterdams-treinstation)
-  > De spoorbeheerder legt uit voorzorg achttien technisch vergelijkbare roltrappen stil op vijf treinstations.
-- [Technische problemen bij drukkerij: mogelijk geen krant bezorgd](https://fd.nl/samenleving/1621038/technische-problemen-bij-drukkerij-mogelijk-geen-krant-bezorgd)
-  > Bij de drukkerij van het FD zijn de afgelopen nacht technische problemen ontstaan, waardoor niet alle kranten zijn gedrukt.
-- [S&P waarschuwt voor verslechtering Franse kredietwaardigheid in aanloop naar verkiezingen](https://fd.nl/economie/1621037/s-p-waarschuwt-voor-verslechtering-franse-kredietwaardigheid-in-aanloop-naar-verkiezingen)
-  > S&P vreest dat de zwakke economische groei in Frankrijk en politieke weerstand tegen bezuinigen de begrotingsproblemen zullen verergeren.
-- [Peil uw kennis met de FD-nieuwsquiz](https://fd.nl/samenleving/1614458/peil-uw-kennis-met-de-fd-nieuwsquiz)
-  > Hoe goed heeft u deze week het financieel-economische nieuws gevolgd? Test uzelf met de nieuwsquiz van het FD.
-- [Is Jensen Huang too big to fire? En waarom is Zwitserland zo succesvol?](https://fd.nl/economie/1621006/is-jensen-huang-too-big-to-fire-en-waarom-is-zwitserland-zo-succesvol)
-  > In deze Toegevoegde Waarde gaat het over de Nvidia-saga, het succes van Zwitserland en een idee om meer bouwgrond te creëren.
+- [VVD-leider Dilan Yesilgöz reflecteert op zichzelf tijdens partijcongres, waar de rijen sluiten](https://fd.nl/politiek/1620979/vvd-leider-dilan-yesilgoz-reflecteert-op-zichzelf-tijdens-partijcongres-waar-de-rijen-sluiten)
+  > Op het VVD-congres lukt het grotendeels om de kritiek op leider Yesilgöz te laten verstommen. Toch zijn er signalen dat de onvrede nog altijd...
+- [Olieboringen bij Falklandeilanden mogen doorgaan, ondanks bezwaar Argentinië](https://fd.nl/politiek/1621040/olieboringen-bij-falklandeilanden-mogen-doorgaan-ondanks-bezwaar-argentinie)
+  > Het zeerechttribunaal in Hamburg wees het Argentijnse verzoek om een tijdelijk verbod op de Britse olieboringen bij de Falklandeilanden af.
+- [Cosmeticabedrijf Puig neemt maker Parfums de Marly voor €1,2 mrd](https://fd.nl/bedrijfsleven/1620913/cosmeticabedrijf-puig-neemt-maker-parfums-de-marly-voor-1-2-mrd)
+  > Puig voegt met de aankoop de nichemerken Parfums de Marly en Initio toe aan zijn uitgebreide parfumportfolio.
+- [United Fidelity Bank omgevallen: grootste bankfaillissement in VS in twee jaar](https://fd.nl/financiele-markten/1621039/united-fidelity-bank-omgevallen-grootste-bankfaillissement-in-vs-in-twee-jaar)
+  > De Amerikaanse toezichthouder greep in wegens de ‘onverantwoorde toestand’ waarin de bank verkeerde.
+- [Kleinste loonsverhoging in veertig jaar voor stakende kledingarbeiders in Bangladesh](https://fd.nl/bedrijfsleven/1620872/kleinste-loonsverhoging-in-veertig-jaar-voor-stakende-kledingarbeiders-in-bangladesh)
+  > Het land is huiverig om het minimumloon te verhogen. Westerse afnemers hebben veel macht in de kledingindustrie en de angst dat zij vertrekken is...
 
 ### Meest gelezen
 
