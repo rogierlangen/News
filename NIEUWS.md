@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 29-11-2026 om 23:49*
+*Laatst bijgewerkt: 30-11-2026 om 07:12*
 
 ---
 
@@ -8,17 +8,16 @@
 
 ### Laatste nieuws
 
-- [Israël geeft groen licht voor proef met internationale troepenmacht in Gaza](https://nos.nl/l/2641600)
-  > De komst van een internationale troepenmacht naar de Gazastrook lijkt een stap dichterbij. De Israëlische regering heeft toestemming gegeven voor een...
-- [14-jarige jongen verongelukt in Duitse wildwaterbaan](https://nos.nl/l/2641593)
-  > In een zwembad in de Zuid-Duitse plaats Albstadt is gisteravond een 14-jarige jongen om het leven gekomen. De politie gaat uit van een ongeluk.
-     ...
-- [Belgische vliegclub gedupeerd door illegale nachtelijke 'car meeting'](https://nos.nl/l/2641591)
-  > In het Belgische dorp Oostmalle is met ontzetting gereageerd op de gebeurtenissen op het daar gelegen vliegveld. Gisteren kwamen daar kort voor...
-- [Opnieuw dreigen Amerikaanse importheffingen, Europa moet terugduwen](https://nos.nl/l/2641589)
-  > Het zit de Amerikaanse president Trump diep. Opnieuw kondigde zijn regering deze week importheffingen aan. Via een geitenpaadje dit keer. Want...
-- [Rechts-conservatieve PP wint Spaanse verkiezingen, radicaal-rechts flink groter](https://nos.nl/l/2641582)
-  > De rechts-conservatieve Partido Popular (PP) heeft de parlementsverkiezingen in Spanje gewonnen, ondanks een verlies van vijf zetels. Met vrijwel...
+- [Pushberichten met rare teksten door storing Telegraaf-app](https://nos.nl/l/2641623)
+  > Gebruikers van de Telegraaf-app hebben vannacht meerdere pushberichten ontvangen met onbegrijpelijke teksten. Zo verschenen berichten met meldingen...
+- [Franse hardlopers opgepakt die eeuwenoude archeologische plek betraden in Chili](https://nos.nl/l/2641621)
+  > In Chili zijn veertien Franse hardlopers gearresteerd omdat zij een archeologische vindplaats hebben betreden. Dat schrijft CNN Chili op basis van...
+- ['Missie geslaagd, premier Sánchez is weg': rechts viert overwinning in Spanje](https://nos.nl/l/2641618)
+  > "Spanje heeft gesproken en de boodschap is duidelijk: de Partido Popular heeft gewonnen." Met een plein vol dolblije aanhangers vierde...
+- [Brand in loods in Middelharnis waar zwaar vuurwerk ligt opgeslagen](https://nos.nl/l/2641613)
+  > In Middelharnis in Zuid-Holland is vannacht brand uitgebroken in een loods waar zwaar vuurwerk ligt opgeslagen. Uit voorzorg zijn een tiental...
+- [Strafzaak tegen oud-president Duterte van start: hier gaat het om](https://nos.nl/l/2641612)
+  > Na jarenlange voorbereiding begint om 10.00 uur de strafzaak tegen Rodrigo Duterte in Den Haag. De 81-jarige oud-president van de Filipijnen wordt...
 
 ### Meest gelezen
 
@@ -28,16 +27,16 @@
 
 ### Laatste nieuws
 
-- [Lichaam Duitse tiener (14) aangetroffen in wildwaterbaan van zwembad](https://www.ad.nl/buitenland/lichaam-duitse-tiener-14-aangetroffen-in-wildwaterbaan-van-zwembad~a40a3666/)
-  > Een 14-jarige jongen is zaterdag omgekomen tijdens een rondje in een wildwaterbaan van het zwembad ‘Badkap’ in de stad Albstadt, in het zuidwesten...
-- [Dartsrevelatie Kevin Doets geeft het helemaal weg in zijn eerste major-finale ooit: ‘Deze doet echt pijn’](https://www.ad.nl/darts/dartsrevelatie-kevin-doets-geeft-het-helemaal-weg-in-zijn-eerste-major-finale-ooit-deze-doet-echt-pijn~a124e59b/)
-  > Wéér niet voor een Nederlandse darter: nadat Gian van Veen vorige week de finale van de Grand Slam of Darts verloor, was het nu de beurt aan Kevin...
-- [Adviesorgaan van kabinet wil centraal meldpunt voor slachtoffers van cybercriminaliteit](https://www.ad.nl/tech/adviesorgaan-van-kabinet-wil-centraal-meldpunt-voor-slachtoffers-van-cybercriminaliteit~ab93ca22/)
-  > Er moet een centraal meldpunt voor slachtoffers van cybercriminaliteit komen. Daarvoor pleit de Cyber Security Raad, een onafhankelijk adviesorgaan...
-- [Jurriën Timber meest besproken speler na topper: ‘Absoluut niet de bedoeling om aan zijn haar te trekken’](https://www.ad.nl/voetbal/jurrien-timber-meest-besproken-speler-na-topper-absoluut-niet-de-bedoeling-om-aan-zijn-haar-te-trekken~a33695ab/)
-  > De topper in de Premier League tussen Arsenal en Manchester City (2-2) leverde zondagavond geen winnaar op, maar de bezoekers voelden zich de...
-- [Boot vaart in de dichte mist tegen de Spijkenisserbrug aan, scheepvaart gestremd](https://www.ad.nl/nissewaard/boot-vaart-in-de-dichte-mist-tegen-de-spijkenisserbrug-aan-scheepvaart-gestremd~a991413d/)
-  > Zondagavond is een duwboot tegen de Spijkenisserbrug gevaren. Vanwege de veiligheid kunnen schepen tijdelijk niet over de vaarweg, meldt...
+- [Toen Ridvans zus uit de brandende woning wilde vluchten, hield hij de deur dicht](https://www.ad.nl/binnenland/toen-ridvans-zus-uit-de-brandende-woning-wilde-vluchten-hield-hij-de-deur-dicht~a4fb1843/)
+  > Als Ridvan van school gestuurd wordt omdat hij twee derde van zijn lessen heeft gemist, geeft zijn moeder hem een keuze: een opleiding volgen of gaan...
+- [Tientallen vluchten op Schiphol geschrapt om mist, KNMI trekt wel code geel in](https://www.ad.nl/binnenland/tientallen-vluchten-op-schiphol-geschrapt-om-mist-knmi-trekt-wel-code-geel-in~a23d1e79/)
+  > Schiphol kampt maandagochtend met tientallen annuleringen vanwege mist. Door het slechte zicht moeten vliegtuigen meer afstand houden. Daardoor gaat...
+- [Darter die Kerstmis naar Ally Pally brengt, dreigt zelf thuis te zitten: ‘Doet ontzettend veel pijn’](https://www.ad.nl/darts/darter-die-kerstmis-naar-ally-pally-brengt-dreigt-zelf-thuis-te-zitten-doet-ontzettend-veel-pijn~a78c3088e/)
+  > Is het kerstgevoel compleet zonder Ricky Evans op het WK darts? Voor veel dartsfans is het antwoord duidelijk: absoluut niet. Toch dreigt een WK...
+- [Seedorf en Depay zo goed als veilig met Corinthians, dat nu nog mag spelen voor plek in Copa Sudamericana](https://www.ad.nl/voetbal/seedorf-en-depay-zo-goed-als-veilig-met-corinthians-dat-nu-nog-mag-spelen-voor-plek-in-copa-sudamericana~ad6c8e3d/)
+  > Corinthians heeft in de voorlaatste speelronde van de Braziliaanse competitie een belangrijke overwinning geboekt. Het team van trainer Clarence...
+- [Jeanne (93) verloor alle drie haar kinderen: ‘Ik voel me soms heel leeg’](https://www.ad.nl/binnenland/jeanne-93-verloor-alle-drie-haar-kinderen-ik-voel-me-soms-heel-leeg~afb87a0b/)
+  > Twee keer tikt Jeanne van der Weijden (93) tegen haar sigaret, zodat de as in de asbak valt. Dan brengt ze hem naar haar lippen en neemt ze een diepe...
 
 ### Meest gelezen
 
@@ -47,16 +46,16 @@
 
 ### Laatste nieuws
 
-- [De vriend van daddy](https://fd.nl/opinie/1620915/de-vriend-van-daddy)
-  > Ik had volgehouden dat Trump achter Oekraïne stond. Maar hoe de vriendschap met oorlogsmisdadiger Poetin te verklaren?
-- [Transavia in zwaar weer: banenreductie en loonmatiging door dure kerosine](https://fd.nl/bedrijfsleven/1620896/transavia-in-zwaar-weer-banenreductie-en-loonmatiging-door-dure-kerosine)
-  > Nu het verdienmodel van Europese prijsvechters onder druk staat, moet ook Transavia Nederland ingrijpen. ‘We zitten in zwaar weer’, zegt ceo Paul...
-- [Is dat nou zo moeilijk, een eerlijk salaris?](https://fd.nl/opinie/1620763/is-dat-nou-zo-moeilijk-een-eerlijk-salaris)
-  > Gelijke beloning voor vrouwelijke rechters en wel met terugwerkende kracht, oordeelde de Centrale Raad van Beroep vorige week. Nu de andere...
-- [Beleggers maken vaak dezelfde fouten, en dat kan rendement kosten](https://fd.nl/financiele-markten/1618480/beleggers-maken-vaak-dezelfde-fouten-en-dat-kan-rendement-kosten)
-  > Voor veel beleggers is niets doen eigenlijk het beste voor hun portefeuille. Toch maken beleggers vaak dezelfde denkfouten die het nodige rendement...
-- [Personalia maandag 30 november 2026](https://fd.nl/bedrijfsleven/1620918/personalia-maandag-30-november-2026)
-  > Nieuwe baan? Mail personalia@fd.nl, met een foto in hoge resolutie en een functieomschrijving in het Nederlands.
+- [Frankrijk verkeert in technische recessie](https://fd.nl/economie/1620954/frankrijk-verkeert-in-technische-recessie)
+  > De Franse export en investeringen liepen in het derde kwartaal terug, terwijl de koopkracht licht herstelde.
+- [Rechts wint overtuigend in Spanje](https://fd.nl/politiek/1620953/rechts-wint-overtuigend-in-spanje)
+  > Premier Sánchez heeft verloren met zijn gok om vervroegde verkiezingen uit te schrijven. De gematigd rechtse Partido Popular (PP) en het...
+- [Zweden stevent alsnog af op rechtse regering, maar plan kan nog sneuvelen](https://fd.nl/politiek/1620914/zweden-stevent-alsnog-af-op-rechtse-regering-maar-plan-kan-nog-sneuvelen)
+  > De Centrumpartij wil toetreden tot de regering van Ulf Kristersson, maar is intern hevig verdeeld. Het Zweedse parlement stemt maandag over een...
+- [Live: ‘Maak u geen zorgen om het beurssentiment’](https://fd.nl/financiele-markten/1621044/live-maak-u-geen-zorgen-om-het-beurssentiment)
+  > Voor de maand november stevent de beurs af op verlies, toch blijft ABN Amro positief over de aandelenmarkt, met name de technologiesector. De futures...
+- [Overwaarde uitbetaald krijgen tijdens pensioen, AFM maakt zich zorgen](https://fd.nl/economie/1620908/overwaarde-uitbetaald-krijgen-tijdens-pensioen-afm-maakt-zich-zorgen)
+  > Vandaag in de Dagkoers: oudere huiseigenaren verzilveren hun overwaarde, maar de AFM maakt zich zorgen, een Vlaams koekjesmerk groeit uit tot...
 
 ### Meest gelezen
 
