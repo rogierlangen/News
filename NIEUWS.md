@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 30-11-2026 om 20:58*
+*Laatst bijgewerkt: 01-12-2026 om 09:50*
 
 ---
 
@@ -8,16 +8,16 @@
 
 ### Laatste nieuws
 
-- [Scheepvaart kan weer langs de Spijkenisserbrug na aanvaring](https://nos.nl/l/2641731)
-  > De scheepvaart over de Oude Maas bij de Spijkenisserbrug is hervat. Gisteravond kwam de scheepvaart daar stil te liggen nadat een duwboot tegen de...
-- [Prominente Turkse oppositiepoliticus volgt in cel opleiding aan Vrije Universiteit Brussel en haalt diploma](https://nos.nl/l/2641729)
-  > Turks oppositiepoliticus en voormalig burgemeester van Istanbul, de 55-jarige Ekrem Imamoglu, heeft in de gevangenis een opleiding aan de Vrije...
-- [Poolse president blokkeert versoepeling van abortuswet](https://nos.nl/l/2641728)
-  > De Poolse president Nawrocki heeft twee wetten tegengehouden die de strenge abortuswetgeving in zijn land hadden moeten versoepelen. Het ene voorstel...
-- [OM onderzoekt wapenfabrikant Destinus na publicatie over handelen personeel in Oekraïne](https://nos.nl/l/2641723)
-  > Het Openbaar Ministerie gaat onderzoeken of de Nederlandse wapenfabrikant Destinus strafbare feiten heeft gepleegd. Meer details wil het OM niet...
-- [Hoe een 'perfecte storm' door de Franse economie raast](https://nos.nl/l/2641720)
-  > Wie de economische cijfers van Frankrijk op een rij zet, ziet wat veel Fransen al in hun portemonnee voelen: de economie staat er beroerd voor. Licht...
+- [Vijf provincies halen doel spreidingswet niet, in totaal wel genoeg opvang](https://nos.nl/l/2641779)
+  > Vijf provincies hebben voor volgend jaar nog niet genoeg opvangplekken voor asielzoekers om te voldoen aan de spreidingswet. Dat blijkt uit de...
+- [Rapport: Rusland deporteerde 38.601 kinderen uit Oekraïne, indoctrinatie in kampen](https://nos.nl/l/2641778)
+  > Sinds het begin van de Russische invasie in Oekraïne in 2022 heeft Rusland 38.601 kinderen meegenomen naar Rusland of de door Rusland bezette Krim....
+- [Fanatiekelingen in Heemskerk bouwen 'grootste midwinterhoorn van Nederland'](https://nos.nl/l/2641775)
+  > Een midwinterhoorn van maar liefst 7,5 meter lang. In Heemskerk is de afgelopen tijd gewerkt aan wat volgens de makers de grootste midwinterhoorn van...
+- [Nieuwe dienstregeling NS, met meer treinen in oosten, gaat 13 december in](https://nos.nl/l/2641766)
+  > De NS gaat komend jaar meer treinen inzetten. Onder meer in het oosten van het land gaan er meer treinen rijden, heeft de spoorvervoerder...
+- [Eneco stelt klimaatdoel naar beneden bij: 'Nul uitstoot niet realistisch'](https://nos.nl/l/2641759)
+  > Energiebedrijf Eneco laat de ambitie los om in 2035 klimaatneutraal te zijn. Dat zegt de topman van Eneco, Martijn Hagens, in een interview met de...
 
 ### Meest gelezen
 
@@ -27,16 +27,16 @@
 
 ### Laatste nieuws
 
-- [Eigen bijdrage voor bezoek aan de kinderpsycholoog? Kabinet werkt aan plan, in de Kamer klinkt scepsis](https://www.ad.nl/politiek/eigen-bijdrage-voor-bezoek-aan-de-kinderpsycholoog-kabinet-werkt-aan-plan-in-de-kamer-klinkt-scepsis~ae811c68/)
-  > Het kabinet werkt aan een plan om ouders een eigen bijdrage laten betalen voor aanvullende jeugdzorg, maar de organisatie die die bijdrage moet innen...
-- [Dirk Kuyt kwam afspraak met zijn vrouw niet na toen OH Leuven belde: ‘Voor deze meneer moet ik opnemen’](https://www.ad.nl/voetbal/dirk-kuyt-kwam-afspraak-met-zijn-vrouw-niet-na-toen-oh-leuven-belde-voor-deze-meneer-moet-ik-opnemen~a1e13667/)
-  > Van Istanboel naar Leuven. Dirk Kuyt had de volgende stap in zijn trainerscarrière niet direct zien aankomen, maar hoefde ook niet lang te twijfelen...
-- [IJzeren Gordijn met Rusland keert terug, maar nu andersom: ‘Dit ontwricht onze hele samenle­ving’](https://www.ad.nl/buitenland/ijzeren-gordijn-met-rusland-keert-terug-maar-nu-andersom-dit-ontwricht-onze-hele-samenleving~af22711c/)
-  > Estland sloot maandag om 18.00 uur de grens met Rusland. Het besluit, ingegeven door sabotageacties, dreigt families van elkaar te scheiden en de...
-- [Anouk met ambulance afgevoerd van Bondgenoten-loods, Roxeanne Hazes is blij met kapsalon](https://www.ad.nl/show/anouk-met-ambulance-afgevoerd-van-bondgenoten-loods-roxeanne-hazes-is-blij-met-kapsalon~a3804f1c/)
-  > Korte updates van de sterren op sociale media: wij smullen ervan. In de rubriek Showbytes struint de showredactie het web voor je af voor de gekste,...
-- [Topzwemster Tatjana Smith vindt in Nederlandse dienst de luxe die ze jarenlang miste: ‘Alles is hier goed geregeld’](https://www.ad.nl/andere-sporten/topzwemster-tatjana-smith-vindt-in-nederlandse-dienst-de-luxe-die-ze-jarenlang-miste-alles-is-hier-goed-geregeld~aaffcd36/)
-  > Als Zuid-Afrikaanse moest ze altijd knokken tegen het systeem. Nu begint Tatjana Smith (29) op de WK kortebaan in China na twee jaar zwempensioen aan...
+- [Oranje Leeuwinnen strijden in Slovenië om WK-ticket, dit is de verwachte opstelling](https://www.ad.nl/voetbal/oranje-leeuwinnen-strijden-in-slovenie-om-wk-ticket-dit-is-de-verwachte-opstelling~a9ea527e/)
+  > De Oranje Leeuwinnen staan in de laatste ronde van de WK-kwalificatie. In het tweeluik met Slovenië wordt bepaald of Nederland wel of niet naar het...
+- [Rechtenstudent Quincy (28) wilde geld verdienen aan bangalijsten, gevolgen enorm: ‘Hele dagen gebeld door mannen’](https://www.ad.nl/binnenland/rechtenstudent-quincy-28-wilde-geld-verdienen-aan-bangalijsten-gevolgen-enorm-hele-dagen-gebeld-door-mannen~a5a6c835/)
+  > Ze waren bang op straat, werden telefonisch lastiggevallen - soms tientallen keren per dag en voelden zich machteloos. De gevolgen van de bangalijst...
+- [Matthijs van Nieuwkerk keert deze maand terug op televisie](https://www.ad.nl/show/matthijs-van-nieuwkerk-keert-deze-maand-terug-op-televisie~aaa87e95/)
+  > Matthijs van Nieuwkerk keert op zondag 13 december terug op de buis. Dat maakt Talpa dinsdag bekend. De presentator, die eind 2022 voor het laatst...
+- [Uitspraak rechter over beëindigen huurcontract is niet gelijk voor alle huurders slecht nieuws](https://www.ad.nl/wonen/uitspraak-rechter-over-beeindigen-huurcontract-is-niet-gelijk-voor-alle-huurders-slecht-nieuws~ab896fac/)
+  > Een Amsterdamse woningcorporatie mag van de rechter het huurcontract van een groep bewoners beëindigen om te renoveren. Wat betekent dit voor andere...
+- [Vijf provincies halen het aantal opvangplekken uit spreidingswet niet](https://www.ad.nl/politiek/vijf-provincies-halen-het-aantal-opvangplekken-uit-spreidingswet-niet~ac7a04f9/)
+  > Vijf provincies hebben voorlopig niet genoeg opvangplekken voor asielzoekers om te voldoen aan de spreidingswet. Dat blijkt uit de rapportages die de...
 
 ### Meest gelezen
 
@@ -46,16 +46,16 @@
 
 ### Laatste nieuws
 
-- [Grote nervositeit cyberexperts over Q-Day](https://fd.nl/bedrijfsleven/1621087/grote-nervositeit-cyberexperts-over-q-day)
-  > AI-gigant Anthropic zou gat hebben ontdekt in bestaande beveiliging tegen kwantumcomputers.
-- [OM bekijkt of Destinus strafbare feiten heeft gepleegd](https://fd.nl/bedrijfsleven/1621086/om-bekijkt-of-destinus-strafbare-feiten-heeft-gepleegd)
-  > Dat meldt Tubantia maandag. Defensiebedrijf Destinus testte zijn producten aan het Oekraïense front, schreef NRC eerder deze maand.
-- [LVMH kiest nieuwe ceo voor luxemerk Louis Vuitton](https://fd.nl/bedrijfsleven/1621185/lvmh-kiest-nieuwe-ceo-voor-luxemerk-louis-vuitton)
-  > Damien Bertrand maakte sinds zijn komst in 1996 carrière bij het luxeconcern, onder andere bij de merken Louis Vuitton, Dior en Maybelline.
-- [Zonder Parijs en Berlijn geen ECB-president](https://fd.nl/opinie/1620906/zonder-parijs-en-berlijn-geen-ecb-president)
-  > Jetten heeft gelijk dat de benoemingsprocedure naar achterkamertjespolitiek ruikt. Maar de realiteit is dat niemand ECB-president wordt zonder...
-- [Amerikaanse topbestuurders kochten ‘massaal’ eigen aandelen tijdens beursdip](https://fd.nl/financiele-markten/1621184/topbestuurders-kochten-massaal-eigen-aandelen-tijdens-beursdip)
-  > De verhouding tussen de aan- en verkopen van insiders ligt deze maand op het hoogste niveau in ruim anderhalf jaar tijd.
+- [Kandidaat uit Emiraten ziet kans op VN-topfunctie stijgen](https://fd.nl/politiek/1621113/kandidaat-uit-emiraten-ziet-kans-op-vn-topfunctie-stijgen)
+  > Lana Nusseibeh stuit nog maar op één veto, tegen twee voor de andere kandidaat, de Costa Ricaanse Rebeca Grynspan. Die laatste was lange tijd...
+- [Mijn recht om thuis te werken](https://fd.nl/samenleving/1620959/mijn-recht-om-thuis-te-werken)
+  > Ja, Femmetje de Wind genoot van het begin af aan van haar overstap naar de advocatuur, maar elke dag op kantoor zitten vond ze toch nogal benauwd.
+- [Saxo ‘voorspelt’: Amerikaanse tech tot 70% lager, maar bullmarkt voor bulkaandelen](https://fd.nl/financiele-markten/1620981/saxo-voorspelt-amerikaanse-tech-tot-70-lager-maar-bullmarkt-voor-bulkaandelen)
+  > De jaarlijkse ‘wilde voorspellingen’ waarmee de Deense bank probeert te prikkelen, schetsen een harde correctie van techaandelen, maar ook de...
+- [Horeca-omzet stijgt in derde kwartaal, maar hotels en parken dalen](https://fd.nl/bedrijfsleven/1621216/horeca-omzet-stijgt-in-derde-kwartaal-maar-hotels-en-parken-dalen)
+  > Overnachtingsaanbieders, zoals hotels en vakantieparken, zagen de omzet in de periode van juli tot en met september juist dalen met 1,1%.
+- [Winkels zetten 3,2% meer om in oktober](https://fd.nl/bedrijfsleven/1621111/winkels-zetten-3-2-meer-om-in-oktober)
+  > De hoeveelheid verkochte producten steeg met 1,8%.
 
 ### Meest gelezen
 
