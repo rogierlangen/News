@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 04-12-2026 om 07:05*
+*Laatst bijgewerkt: 04-12-2026 om 16:43*
 
 ---
 
@@ -8,16 +8,16 @@
 
 ### Laatste nieuws
 
-- [Hoge druk op vrouwenopvang in Utrecht, alleen plek bij acute onveiligheid](https://nos.nl/l/2642191)
-  > De druk op de grootste aanbieder van vrouwenopvang in de provincie Utrecht is hoog. Er zijn veel meer aanmeldingen dan het aantal beschikbare bedden,...
-- [Russische aanvallen op Kyiv lijken voor inwoners steeds willekeuriger te worden](https://nos.nl/l/2642188)
-  > Vastzitten in het verkeer terwijl het luchtalarm afgaat, een kamikazedrone die midden op de dag inslaat in het centrum, uitgebrande auto's en...
-- [Wekdienst 04/12: Overleg over aanpak Russische schaduwvloot • Oud-Trump-adviseur hoort straf](https://nos.nl/l/2642182)
-  > Goedemorgen! In Parijs overleggen Europese landen hoe ze de Russische schaduwvloot kunnen aanpakken en in de VS hoort voormalig Trump-adviseur John...
-- [Duizenden op de vlucht en 62 doden na onafhankelijkheidsprotesten in Papua](https://nos.nl/l/2642180)
-  > In de Indonesische regio Papua zijn 62 mensen omgekomen bij geweld na onafhankelijkheidsprotesten. In steden zijn huizen, winkels en auto's in brand...
-- [Europa bespreekt schaduwvloot Rusland: 'We hebben je in de smiezen, is de boodschap'](https://nos.nl/l/2642179)
-  > Ministers uit heel Europa bespreken vandaag in Parijs hoe de Russische schaduwvloot het beste kan worden aangepakt. Het overleg volgt in de week dat...
+- [2 jaar cel geëist in België tegen Nederlandse voetbalhooligan die kaak agent brak](https://nos.nl/l/2642274)
+  > Het Openbaar Ministerie in Brussel heeft twee jaar cel geëist tegen een Nederlander die tijdens een voetbalwedstrijd een politieagent had mishandeld....
+- [Britse forensisch student krijgt 25 jaar cel voor moord geïnspireerd op 'Dexter'](https://nos.nl/l/2642270)
+  > Een 20-jarige Britse student is veroordeeld tot 25 jaar en acht maanden cel voor het doodsteken van een 24-jarige vrouw. De student forensische...
+- [Bitcoin-ontwikkelaars werken aan betere beveiliging: 'Kan nog tot 2028 duren'](https://nos.nl/l/2642268)
+  > De bitcoin staat op de laagste koers in jaren. Beleggers zijn ongerust over de beveiliging van het netwerk, na waarschuwingen van de Amerikaanse...
+- [New York gaat snelle elektrische fietsen verbieden na dodelijke ongelukken](https://nos.nl/l/2642266)
+  > De gemeenteraad van New York wil alle snelle elektrische fietsen gaan verbieden. Het gaat om fietsen die een snelheid kunnen bereiken van 40...
+- ['Mattie van mij is dood': politie zoekt nog zeker twee verdachten Overasselt](https://nos.nl/l/2642258)
+  > De politie zoekt nog zeker twee verdachten die betrokken waren bij de schietpartij in Overasselt. Ze zijn te zien op beelden van het geweldsincident,...
 
 ### Meest gelezen
 
@@ -27,16 +27,16 @@
 
 ### Laatste nieuws
 
-- [Premier zoekt mee naar oppositiesteun klimaatbegroting: ‘Liefst met hulp van links en rechts’](https://www.ad.nl/politiek/premier-zoekt-mee-naar-oppositiesteun-klimaatbegroting-liefst-met-hulp-van-links-en-rechts~ac923cc7/)
-  > Het belastingplan is gered, maar nog niet alle begrotingen zijn veilig. Klimaatminister Stientje van Veldhoven (D66) zoekt nog steun van de...
-- [Zzp’ers krijgen minder en kortere opdrachten door naleving wet DBA](https://www.ad.nl/economie/zzpers-krijgen-minder-en-kortere-opdrachten-door-naleving-wet-dba~aa03fa09/)
-  > Zzp’ers merken dat opdrachtgevers terughoudender zijn en minder of kortere opdrachten geven sinds de handhaving van de wet DBA is hervat. Dat meldt...
-- [Frustraties bij Tiger Woods tijdens dramatische comeback na 2,5 jaar (met opvallende fan als getuige)](https://www.ad.nl/sport/frustraties-bij-tiger-woods-tijdens-dramatische-comeback-na-2-5-jaar-met-opvallende-fan-als-getuige~ad211904/)
-  > Van een dramatische comeback gesproken. Na 867 dagen afwezigheid ‘vierde’ Tiger Woods (50) zijn rentree op de golfbaan met een (voorlopig)...
-- [Na rode kaart en grapjes blijft Sven Mijnans (26) overeind bij PSV: ‘Daar ga ik de rest van mijn carrière van leren’](https://www.ad.nl/voetbal/na-rode-kaart-en-grapjes-blijft-sven-mijnans-26-overeind-bij-psv-daar-ga-ik-de-rest-van-mijn-carriere-van-leren~a9438961/)
-  > Sven Mijnans (26) kijkt bij PSV niet voortdurend naar de topscorersranglijst of de stand in de eredivisie. De laatbloeier blijft zichzelf uitdagen en...
-- [AD Voetbalpodcast | ‘Deze stunt van Volendam amateurs had het bekertoernooi wel even nodig’](https://www.ad.nl/voetbal/ad-voetbalpodcast-deze-stunt-van-volendam-amateurs-had-het-bekertoernooi-wel-even-nodig~a42af5cd9/)
-  > Toch nog een stunt in het bekertoernooi. De amateurs van Volendam versloegen Roda JC na strafschoppen. Ajax en FC Utrecht bekerden ook door.
+- [Waarom rechtse partijen onrustig worden van Mona Keijzer](https://www.ad.nl/politiek/waarom-rechtse-partijen-onrustig-worden-van-mona-keijzer~ae8bc3af/)
+  > Vol verwachting klopt ons hart! Zowel voor de Sint, als voor Mona Keijzer. Want maandag lanceert zij haar eigen politieke partij. We doken alvast in...
+- [Wie gaat het opnemen tegen Ajax en wie mogelijk tegen Feyenoord en PSV? Volg hier de loting](https://www.ad.nl/voetbal/wie-gaat-het-opnemen-tegen-ajax-en-wie-mogelijk-tegen-feyenoord-en-psv-volg-hier-de-loting~a0ff12aa/)
+  > Twaalf clubs hebben zich verzekerd van een plek in de achtste finales van de Eurojackpot KNVB Beker. Op 16 en 17 december komen de vier Nederlandse...
+- [Talpa strikt trio Vandaag Inside: Genee, Gijp en Derksen tekenen voor twee jaar bij](https://www.ad.nl/show/talpa-strikt-trio-vandaag-inside-genee-gijp-en-derksen-tekenen-voor-twee-jaar-bij~a2a42957/)
+  > De liefhebbers van Vandaag Inside mogen opgetogen zijn: Wilfred Genee, René van der Gijp en Johan Derksen verbinden zich nog eens twee jaar aan...
+- [Lancee en Conijn openen het bal in Thialf, Groenewoud wint in B-groep](https://www.ad.nl/schaatsen/lancee-en-conijn-openen-het-bal-in-thialf-groenewoud-wint-in-b-groep~a2ffc922/)
+  > De beste schaatsers en schaatssters ter wereld strijken dit weekend neer in Thialf. Vanavond staan de 5000 meter vrouwen, 1500 meter mannen en 1000...
+- [‘Moeilijke en emotionele dag’: bondscoach reageert op racisme-rel bij Oranje Leeuwinnen](https://www.ad.nl/voetbal/moeilijke-en-emotionele-dag-bondscoach-reageert-op-racisme-rel-bij-oranje-leeuwinnen~ad1817ca/)
+  > Bondscoach Arjan Veurink beschreef donderdag als ‘een moeilijke dag’ bij de persconferentie van de Oranje Leeuwinnen. De trainer sprak over het...
 
 ### Meest gelezen
 
@@ -46,16 +46,16 @@
 
 ### Laatste nieuws
 
-- [KVK: meerderheid zzp’ers merkt niets van handhaving wet DBA](https://fd.nl/economie/1621599/kvk-meerderheid-zzpers-merkt-niets-van-handhaving-wet-dba)
-  > De Kamer van Koophandel onderzocht hoe de naleving van de wet DBA het gedrag van zelfstandigen en hun opdrachtgevers verandert.
-- [Live: Aziatische beurzen dalen na bericht over lagere omzet OpenAI](https://fd.nl/financiele-markten/1621541/live-houden-beleggers-ook-vandaag-last-van-encryptiepaniek)
-  > Niet de olieprijs of rentes houden beleggers bezig, maar de waarschuwing dat kunstmatige intelligentie mogelijk allerlei digitale systemen kan...
-- [Winnaar NS Publieksprijs Judith Fanto: ‘Ik hou niet van de mensheid’](https://fd.nl/samenleving/1621456/winnaar-ns-publieksprijs-judith-fanto-ik-hou-niet-van-de-mensheid)
-  > Ook te gast:  journalist Robyn van Gorsel, machinist Bart Joosten en CDA-fractievoorzitter Henri Bontenbal.
-- [Roeland wil €2,6 mln terug die hij uitleende aan Bart, branchegenoot met een uitmuntende babbel](https://fd.nl/samenleving/1620261/roeland-wil-2-6-mln-terug-die-hij-uitleende-aan-bart-branchegenoot-met-een-uitmuntende-babbel)
-  > Bart is een autohandelaar met een enorme overtuigingskracht. Roeland, ook een autohandelaar, leende hem €2,6 mln. Er kwam niets terug. Maar in...
-- [Speculatie alom na beveiligingswaarschuwing big tech](https://fd.nl/economie/1621464/speculatie-alom-na-beveiligingswaarschuwing-big-tech)
-  > Vandaag in Dagkoers: Amerikaanse techbedrijven roepen op tot betere digitale versleuteling. Hoe erg is de sluiting van de Budelse zinksmelter? En...
+- [Pensioenfonds PGB stelt overstap naar nieuw stelsel uit. Wat is er aan de hand?](https://fd.nl/financiele-markten/1621616/pensioenfonds-pgb-stelt-overstap-naar-nieuw-stelsel-uit-wat-is-er-aan-de-hand)
+  > Op het laatste moment bleken er nog te veel onzekere factoren te zijn. Zo was niet te garanderen dat de berekeningen voor de nieuwe pensioenen...
+- [Wereldeconomie groeit door AI harder dan eerder voorzien](https://fd.nl/economie/1621696/wereldeconomie-groeit-door-ai-harder-dan-eerder-voorzien)
+  > De wereldeconomie groeit meer dan verwacht, vooral dankzij forse investeringen in AI. Dat meldt de Oeso vrijdag.
+- [Mezzosopraan Cecilia Bartoli maakt graag vieze handen](https://fd.nl/bedrijfsleven/1620725/mezzosopraan-cecilia-bartoli-maakt-graag-vieze-handen)
+  > Zangeres Cecilia Bartoli komt naar Nederland. Dinsdag geeft zij haar 32ste concert in het Concertgebouw. Zoals gewoonlijk reist zij met de trein.
+- [De oliecrisis die de wereld van nu schiep](https://fd.nl/samenleving/1620828/de-oliecrisis-die-de-wereld-van-nu-schiep)
+  > Zelden zal een auteur van een geschiedenisboek zo geholpen zijn door de actualiteit als Philip Delves Broughton. In Embargo reconstrueert de Britse...
+- [De omzetklap voor Pharming komt heel dichtbij](https://fd.nl/financiele-markten/1621282/de-omzetklap-voor-pharming-komt-heel-dichtbij)
+  > De omzet van Ruconest, het belangrijkste medicijn van farmaceut Pharming, steeg de afgelopen jaren tot grote hoogten. Maar er zijn kapers op de kust....
 
 ### Meest gelezen
 
