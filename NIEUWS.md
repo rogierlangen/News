@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 03-12-2026 om 09:58*
+*Laatst bijgewerkt: 04-12-2026 om 07:05*
 
 ---
 
@@ -8,17 +8,16 @@
 
 ### Laatste nieuws
 
-- [Sterkste El Niño ooit gemeten houdt nog maanden aan, mogelijk tot ruim in het voorjaar](https://nos.nl/l/2642062)
-  > De zeer sterke El Niño die op dit moment aan de gang is, zal nog maanden voortduren. Dat meldt de Wereld Meteorologische Organisatie (WMO).
-       ...
-- [Grootste deel Nederlandse cadeaukaarten werkt niet door hack](https://nos.nl/l/2642060)
-  > Het grootste deel van de Nederlandse cadeaukaarten kan op dit moment niet worden gebruikt. Dat komt door een hack bij Intersolve, het bedrijf dat de...
-- [Na 17 jaar geen fantasyfestival Elfia meer in Arcen: park te kwetsbaar](https://nos.nl/l/2642052)
-  > Het fantasy- en cosplayfestival Elfia keert niet terug naar de Kasteeltuinen in de Limburgse gemeente Arcen. De beheerder van het park, Het Limburgs...
-- [Maanden na verwoestende vloedgolf verklaart Nepal bijna 4000 vermisten dood](https://nos.nl/l/2642047)
-  > Na maanden zoeken heeft Nepal 3915 vermisten doodverklaard. Zij verdwenen na de verwoestende vloedgolf in augustus in Nepal en Tibet. Het dodental...
-- [Kabinet wil verkeersdoden terugdringen met veilige wegen, flitsers en helmplicht](https://nos.nl/l/2642046)
-  > Meer veilige wegen, flitsers en een helmplicht voor jongeren op elektrische fietsen. Een pakket met onder meer deze, deels al bekende maatregelen,...
+- [Hoge druk op vrouwenopvang in Utrecht, alleen plek bij acute onveiligheid](https://nos.nl/l/2642191)
+  > De druk op de grootste aanbieder van vrouwenopvang in de provincie Utrecht is hoog. Er zijn veel meer aanmeldingen dan het aantal beschikbare bedden,...
+- [Russische aanvallen op Kyiv lijken voor inwoners steeds willekeuriger te worden](https://nos.nl/l/2642188)
+  > Vastzitten in het verkeer terwijl het luchtalarm afgaat, een kamikazedrone die midden op de dag inslaat in het centrum, uitgebrande auto's en...
+- [Wekdienst 04/12: Overleg over aanpak Russische schaduwvloot • Oud-Trump-adviseur hoort straf](https://nos.nl/l/2642182)
+  > Goedemorgen! In Parijs overleggen Europese landen hoe ze de Russische schaduwvloot kunnen aanpakken en in de VS hoort voormalig Trump-adviseur John...
+- [Duizenden op de vlucht en 62 doden na onafhankelijkheidsprotesten in Papua](https://nos.nl/l/2642180)
+  > In de Indonesische regio Papua zijn 62 mensen omgekomen bij geweld na onafhankelijkheidsprotesten. In steden zijn huizen, winkels en auto's in brand...
+- [Europa bespreekt schaduwvloot Rusland: 'We hebben je in de smiezen, is de boodschap'](https://nos.nl/l/2642179)
+  > Ministers uit heel Europa bespreken vandaag in Parijs hoe de Russische schaduwvloot het beste kan worden aangepakt. Het overleg volgt in de week dat...
 
 ### Meest gelezen
 
@@ -28,16 +27,16 @@
 
 ### Laatste nieuws
 
-- [Max Verstappen en Kelly Piquet verwachten tweede kindje](https://www.ad.nl/show/max-verstappen-en-kelly-piquet-verwachten-tweede-kindje~ac34e77f/)
-  > Babynieuws voor Max Verstappen (29) en Kelly Piquet (37): het koppel verwacht een tweede kindje. Dat maken ze donderdag bekend op Instagram.
-- [De stroomprijs gaat door het dak en de reden laat zich raden: ‘De Duitsers hebben hier een mooie term voor’](https://www.ad.nl/economie/de-stroomprijs-gaat-door-het-dak-en-de-reden-laat-zich-raden-de-duitsers-hebben-hier-een-mooie-term-voor~ae6797ed/)
-  > Wie een dynamisch stroomcontract heeft, kan zijn of haar auto donderdag beter niet opladen tussen 16.00 uur en 20.00 uur. De stroomprijs ststevent...
-- [Angst voor ‘Bitcoin Doomsday’ groeit: techreuzen uiten grote zorgen over AI die versleuteling kraakt](https://www.ad.nl/buitenland/angst-voor-bitcoin-doomsday-groeit-techreuzen-uiten-grote-zorgen-over-ai-die-versleuteling-kraakt~aa7c6d41/)
-  > Vooruitgang in artificiële intelligentie (AI) doet vooraanstaande figuren uit de crypto- en cybersecuritysector vrezen voor een heuse ‘Bitcoin...
-- [De letterlijke woorden over vrouwen in docuserie Andrew Tate zijn om koude rillingen van te krijgen](https://www.ad.nl/show/de-letterlijke-woorden-over-vrouwen-in-docuserie-andrew-tate-zijn-om-koude-rillingen-van-te-krijgen~ac668911/)
-  > De docuserie Andrew Tate: Toxic Empire zet in vier behapbare delen uiteen hoe de broers van toxische masculiniteit een wereldwijde beweging maakten,...
-- [Vlak voor pakjesavond: cadeaukaarten van onder meer AH, Bol, VVV en Hema tijdelijk niet te gebruiken](https://www.ad.nl/binnenland/vlak-voor-pakjesavond-cadeaukaarten-van-onder-meer-ah-bol-vvv-en-hema-tijdelijk-niet-te-gebruiken~a0d057c2/)
-  > Shoppers kunnen hun cadeaubonnen van onder meer AH, Hema, Bol en VVV momenteel niet inwisselen. Dat komt door een ‘cybersecurityincident’ bij...
+- [Premier zoekt mee naar oppositiesteun klimaatbegroting: ‘Liefst met hulp van links en rechts’](https://www.ad.nl/politiek/premier-zoekt-mee-naar-oppositiesteun-klimaatbegroting-liefst-met-hulp-van-links-en-rechts~ac923cc7/)
+  > Het belastingplan is gered, maar nog niet alle begrotingen zijn veilig. Klimaatminister Stientje van Veldhoven (D66) zoekt nog steun van de...
+- [Zzp’ers krijgen minder en kortere opdrachten door naleving wet DBA](https://www.ad.nl/economie/zzpers-krijgen-minder-en-kortere-opdrachten-door-naleving-wet-dba~aa03fa09/)
+  > Zzp’ers merken dat opdrachtgevers terughoudender zijn en minder of kortere opdrachten geven sinds de handhaving van de wet DBA is hervat. Dat meldt...
+- [Frustraties bij Tiger Woods tijdens dramatische comeback na 2,5 jaar (met opvallende fan als getuige)](https://www.ad.nl/sport/frustraties-bij-tiger-woods-tijdens-dramatische-comeback-na-2-5-jaar-met-opvallende-fan-als-getuige~ad211904/)
+  > Van een dramatische comeback gesproken. Na 867 dagen afwezigheid ‘vierde’ Tiger Woods (50) zijn rentree op de golfbaan met een (voorlopig)...
+- [Na rode kaart en grapjes blijft Sven Mijnans (26) overeind bij PSV: ‘Daar ga ik de rest van mijn carrière van leren’](https://www.ad.nl/voetbal/na-rode-kaart-en-grapjes-blijft-sven-mijnans-26-overeind-bij-psv-daar-ga-ik-de-rest-van-mijn-carriere-van-leren~a9438961/)
+  > Sven Mijnans (26) kijkt bij PSV niet voortdurend naar de topscorersranglijst of de stand in de eredivisie. De laatbloeier blijft zichzelf uitdagen en...
+- [AD Voetbalpodcast | ‘Deze stunt van Volendam amateurs had het bekertoernooi wel even nodig’](https://www.ad.nl/voetbal/ad-voetbalpodcast-deze-stunt-van-volendam-amateurs-had-het-bekertoernooi-wel-even-nodig~a42af5cd9/)
+  > Toch nog een stunt in het bekertoernooi. De amateurs van Volendam versloegen Roda JC na strafschoppen. Ajax en FC Utrecht bekerden ook door.
 
 ### Meest gelezen
 
@@ -47,16 +46,16 @@
 
 ### Laatste nieuws
 
-- [ING verkoopt laatste belang in Thaise bank TTB](https://fd.nl/financiele-markten/1621444/ing-verkoopt-laatste-belang-in-thaise-bank-ttb)
-  > Na bijna twintig jaar aandeelhouderschap verkoopt ING zijn belang in de Thaise TMBThanachart Bank. De verkoop levert ING €1,5 mrd bruto op.
-- [Psychologische veiligheid op de werkvloer: het mag ook tot ongemak leiden](https://fd.nl/opinie/1621119/psychologische-veiligheid-mag-tot-ongemak-leiden)
-  > Ooit was het begrip ‘psychologische veiligheid’ bedoeld voor leren binnen organisaties. Nu lijken mensen te denken dat het vooral het recht geeft om...
-- [ASN Bank vindt nieuwe cfo bij ING](https://fd.nl/financiele-markten/1621493/asn-bank-vindt-nieuwe-cfo-bij-ing)
-  > De van ING afkomstige cfo Rens Bastiaansen versterkt het ING-profiel binnen de top van ASN Bank. Het bestuur van de staatsbank is daarmee weer op...
-- [Frans defensiebedrijf Safran haalt midkapper Theon van de beurs](https://fd.nl/financiele-markten/1621492/frans-defensiebedrijf-haalt-midkapper-theon-van-de-beurs)
-  > Het Franse defensiebedrijf Safran koopt in eerste instantie 70,1% van de aandelen van Theon voor een prijs van €47 per aandeel.
-- [R&D-uitgaven stegen in 2025, maar kwamen van steeds minder bedrijven](https://fd.nl/economie/1621438/r-d-uitgaven-stegen-in-2025-maar-kwamen-van-steeds-minder-bedrijven)
-  > ASML is voor het twaalfde jaar op rij de grootste R&D-investeerder in Nederland.
+- [KVK: meerderheid zzp’ers merkt niets van handhaving wet DBA](https://fd.nl/economie/1621599/kvk-meerderheid-zzpers-merkt-niets-van-handhaving-wet-dba)
+  > De Kamer van Koophandel onderzocht hoe de naleving van de wet DBA het gedrag van zelfstandigen en hun opdrachtgevers verandert.
+- [Live: Aziatische beurzen dalen na bericht over lagere omzet OpenAI](https://fd.nl/financiele-markten/1621541/live-houden-beleggers-ook-vandaag-last-van-encryptiepaniek)
+  > Niet de olieprijs of rentes houden beleggers bezig, maar de waarschuwing dat kunstmatige intelligentie mogelijk allerlei digitale systemen kan...
+- [Winnaar NS Publieksprijs Judith Fanto: ‘Ik hou niet van de mensheid’](https://fd.nl/samenleving/1621456/winnaar-ns-publieksprijs-judith-fanto-ik-hou-niet-van-de-mensheid)
+  > Ook te gast:  journalist Robyn van Gorsel, machinist Bart Joosten en CDA-fractievoorzitter Henri Bontenbal.
+- [Roeland wil €2,6 mln terug die hij uitleende aan Bart, branchegenoot met een uitmuntende babbel](https://fd.nl/samenleving/1620261/roeland-wil-2-6-mln-terug-die-hij-uitleende-aan-bart-branchegenoot-met-een-uitmuntende-babbel)
+  > Bart is een autohandelaar met een enorme overtuigingskracht. Roeland, ook een autohandelaar, leende hem €2,6 mln. Er kwam niets terug. Maar in...
+- [Speculatie alom na beveiligingswaarschuwing big tech](https://fd.nl/economie/1621464/speculatie-alom-na-beveiligingswaarschuwing-big-tech)
+  > Vandaag in Dagkoers: Amerikaanse techbedrijven roepen op tot betere digitale versleuteling. Hoe erg is de sluiting van de Budelse zinksmelter? En...
 
 ### Meest gelezen
 
