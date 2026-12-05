@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 05-12-2026 om 06:52*
+*Laatst bijgewerkt: 05-12-2026 om 16:12*
 
 ---
 
@@ -8,16 +8,16 @@
 
 ### Laatste nieuws
 
-- [Aanval op koper- en goudmijn in Pakistan, 'tientallen mensen gegijzeld'](https://nos.nl/l/2642351)
-  > Een gewapende groep heeft een koper- en goudmijn in de zuidwestelijke Pakistaanse provincie Beloetsjistan aangevallen. Daarbij zijn meerdere mensen...
-- [Wekdienst 05/12: Pakjesavond • Play-off WK-kwalificatie: Nederland - Slovenië](https://nos.nl/l/2642350)
-  > Goedemorgen! Sinterklaas gaat vanavond met zijn pieten langs de deuren om cadeautjes uit te delen tijdens pakjesavond. In de Eredivisie staat de...
-- [Postuum gratie voor Amerikaanse jazzzangeres Billie Holiday](https://nos.nl/l/2642349)
-  > De Amerikaanse president Trump heeft jazzzangeres Billie Holiday bijna 70 jaar na haar dood gratie verleend voor een drugsveroordeling uit 1947....
-- [Inschattingsfout defensie was oorzaak van grote brand bij 't Harde](https://nos.nl/l/2642348)
-  > De grote natuurbrand bij 't Harde in april had voorkomen kunnen worden als defensie de oefening met mijnen als brandgevaarlijk had ingeschat. In dat...
-- [Explosieven gevonden in woning Bolsward, omwonenden enkele uren huis uit](https://nos.nl/l/2642347)
-  > In het centrum van Bolsward heeft de politie gistermiddag zware explosieven gevonden in een woning. De omgeving werd afgezet en enkele omwonenden...
+- [Nieuwe inbraken brandweerkazernes, twee in dezelfde nacht in Brabant](https://nos.nl/l/2642423)
+  > Na een paar rustige weken is er afgelopen nacht weer ingebroken bij brandweerkazernes. Bij een kazerne in Tilburg en een kazerne in Budel wilden...
+- [Overasselt nuchter over mogelijke terugkeer familie Jan G.: 'We hebben geen keus'](https://nos.nl/l/2642411)
+  > Dorpsgenoten reageren nuchter op de mogelijke terugkeer naar Overasselt van de familie van Jan G. Die heeft een rechtszaak aangespannen om terug te...
+- [Canadees die 6-jarige zoon neerschoot bij jagen hoeft niet de gevangenis in](https://nos.nl/l/2642410)
+  > Een Canadese man die tijdens het jagen per ongeluk zijn 6-jarige zoon neerschoot, gaat voorwaardelijk vrijuit. Dat meldt de Canadese omroep CBC News,...
+- [Russische 'ballistische terreur' op Kyiv, op dag van nationale rouw](https://nos.nl/l/2642408)
+  > Bij Russische aanvallen op Oekraïne zijn vannacht en vandaag twaalf mensen gedood en meerdere mensen gewond geraakt, melden Oekraïense autoriteiten....
+- [Rotterdam, 'stad waar het altijd waait', gaat wind wat temmen](https://nos.nl/l/2642407)
+  > Rotterdam gaat zijn eigen windnorm aanscherpen. Vanaf 1 januari moeten ontwerpers al voordat ze een nieuw gebouw neerzetten windmetingen doen en zo...
 
 ### Meest gelezen
 
@@ -27,16 +27,16 @@
 
 ### Laatste nieuws
 
-- [Fatbike-jongeren verdeeld over nieuwe regels: ‘13-jarigen moeten toch ook naar de middelbare school?’](https://www.ad.nl/binnenland/fatbike-jongeren-verdeeld-over-nieuwe-regels-13-jarigen-moeten-toch-ook-naar-de-middelbare-school~a01fc1e1/)
-  > Hoe denken jonge fatbikebezitters eigenlijk over de strengere regels voor hun geliefde, maar door velen gehate fiets met de dikke banden? Op straat...
-- [Rob Dieperink (38) liet een afscheidsbrief achter, en toch zit tweelingbroer Tim met duizend vragen](https://www.ad.nl/voetbal/rob-dieperink-tweelingbroer-tim-borculo~a35bc9a5/)
-  > Als scheidsrechter en VAR reisde Rob Dieperink (38) de wereld over. Maar op 5 december was hij nergens liever dan in zijn geliefde Borculo. Vandaag...
-- [Trump heeft eindelijk beet en stelt omstreden nieuwe perschef Witte Huis aan: werd eerder ontslagen na blunder met groepschat](https://www.ad.nl/buitenland/trump-heeft-eindelijk-beet-en-stelt-omstreden-nieuwe-perschef-witte-huis-aan-werd-eerder-ontslagen-na-blunder-met-groepschat~a70626c9/)
-  > De Amerikaanse president Donald Trump heeft zaterdag op zijn platform Truth Social bekendgemaakt dat VN-ambassadeur Mike Waltz vanaf 1 januari de...
-- [Nieuwe vorm van oplichting in Parijs: slachtoffers raken duizenden euro’s kwijt](https://www.ad.nl/auto/nieuwe-vorm-van-oplichting-in-parijs-slachtoffers-raken-duizenden-euros-kwijt~a82c00a9/)
-  > De politie van Parijs wordt overspoeld met meldingen van oplichting. Het gaat om een simpele maar doeltreffende truc die wordt toegepast door...
-- [Uitslaande brand bij recent verkochte villa van 1,75 miljoen, onlangs nog verduurzaamd](https://www.ad.nl/binnenland/uitslaande-brand-bij-recent-verkochte-villa-van-1-75-miljoen-onlangs-nog-verduurzaamd~a0150c0a/)
-  > In een woning in Ermelo is zaterdagochtend brand uitgebroken. De brand woedt in een net verkochte villa van 1,75 miljoen euro. Ook over eventuele...
+- [Feyenoord ontsnapt aan achterstand in Tilburg: hekkensluiter Willem II raakt de paal](https://www.ad.nl/voetbal/feyenoord-ontsnapt-aan-achterstand-in-tilburg-hekkensluiter-willem-ii-raakt-de-paal~ac737a6c/)
+  > Feyenoord zit al een tijdje in de hoek waar de klappen vallen en wacht inmiddels al vijf wedstrijden op een overwinning in de VriendenLoterij...
+- [Dankzij een levensreddende donor werd Elina (27) gered, nu helpt ze zelf zieke kinderen](https://www.ad.nl/binnenland/dankzij-een-levensreddende-donor-werd-elina-27-gered-nu-helpt-ze-zelf-zieke-kinderen~a8197693/)
+  > Elk jaar viert Elina Durmaz twee verjaardagen. De een op haar geboortedag. De andere op de dag dat ze als kind stamcellen kreeg, en zo een tweede...
+- [Teambaas Red Bull trots op eerste pole Isack Hadjar: ‘Deze zat eraan te komen’](https://www.ad.nl/formule-1/teambaas-red-bull-trots-op-eerste-pole-isack-hadjar-deze-zat-eraan-te-komen~afd17814/)
+  > De Formule 1 dendert door in deze periode. Volg alle ontwikkelingen hier.
+- [Beune verslagen door ongenaakbare Wiklund op 1500 meter, straks de 1000 meter mannen](https://www.ad.nl/schaatsen/beune-verslagen-door-ongenaakbare-wiklund-op-1500-meter-straks-de-1000-meter-mannen~a9b12adf/)
+  > Een sensationeel wereldrecord op dag 2 van de World Cup in Heerenveen. Metodej Jilek zette een nieuwe toptijd neer op de 10 kilometer. In Thialf...
+- [Aanvoerder Janssen gepasseerd voor beslissend duel in jacht op WK-ticket: dit is de opstelling](https://www.ad.nl/voetbal/aanvoerder-janssen-gepasseerd-voor-beslissend-duel-in-jacht-op-wk-ticket-dit-is-de-opstelling~ad48a053/)
+  > De Oranje Leeuwinnen verdedigen in Utrecht een riante voorsprong na de zege op bezoek bij Slovenië (1-4). Bemachtigt het Nederlands elftal definitief...
 
 ### Meest gelezen
 
@@ -46,16 +46,16 @@
 
 ### Laatste nieuws
 
-- [Peil uw kennis met de FD-nieuwsquiz: Warren Buffett, Dilan Yeşilgöz en Johan Cruijff](https://fd.nl/samenleving/1621331/peil-uw-kennis-met-de-fd-nieuwsquiz-warren-buffett-dilan-yesilgoz-en-johan-cruijff)
-  > Volgde u deze week het financieel-economische nieuws op de voet? Test uzelf met de nieuwsquiz van het FD.
-- [Wat maakte Warren Buffett zo iconisch? En hoe streng zijn de nieuwe ECB-bestuurders?](https://fd.nl/economie/1621677/wat-maakte-warren-buffett-zo-iconisch-en-hoe-streng-zijn-de-nieuwe-ecb-bestuurders)
-  > In deze aflevering van Toegevoegde Waarde: aandacht voor de nalatenschap van Warren Buffett en een analyse van de nieuwe gezichten bij de ECB, onder...
-- [AI is de nieuwe baas in de groeiende hackersindustrie van helden en boeven](https://fd.nl/tech-en-innovatie/1620982/ai-is-de-nieuwe-baas-in-de-groeiende-hackersindustrie-van-helden-en-boeven)
-  > De grijze randjes blijven in het ethisch hacken, een serieuze bedrijfstak waar miljoenen mee worden verdiend. Nu AI-modellen krachtige hackers...
-- [Voor een echte elektrische revolutie op de weg, moet ook de particulier worden overtuigd](https://fd.nl/politiek/1621610/voor-een-echte-elektrische-revolutie-op-de-weg-moet-ook-de-particulier-worden-overtuigd)
-  > De elektrische auto is doorgebroken, maar alleen op de zakelijke markt. Hoe valt ook de particulier te overtuigen? Columnist Mathijs Bouman heeft wel...
-- [Elvis leeft. Hij verkoopt chips](https://fd.nl/opinie/1621523/elvis-leeft-hij-verkoopt-chips)
-  > Eerst wilde iedereen een selfie met ‘het genie’ Jensen Huang. Nu wissen politici die selfies en excelleren ze in beledigingen, schrijft columnist Han...
+- [‘Duitse economie groeit volgend jaar met 1%’](https://fd.nl/economie/1621754/duitse-economie-groeit-volgend-jaar-met-1)
+  > Economen van het Duitse instituut IW verwachten voor 2027 een lagere groei dan voor dit jaar.
+- [Bitcoin zakt verder weg na zorgen over versleuteling](https://fd.nl/financiele-markten/1621631/binance-trekt-10-mln-uit-voor-betere-beveiliging-van-cryptobedrijven)
+  > Vrijdag zakte de bitcoin door de grens van $50.000, en zaterdag ging de daling verder. Zorgen om de versleuteling liggen daaraan ten grondslag.
+- [‘Hackers drongen met Chinese AI binnen bij Amerikaanse overheidsdiensten’](https://fd.nl/politiek/1621753/hackers-drongen-met-chinese-ai-binnen-bij-amerikaanse-overheidsdiensten)
+  > Volgens Amerikaanse functionarissen zijn er sterke aanwijzingen dat de hackers de Chinese AI-tool Artex hebben ingezet.
+- [Amerikaanse F-16 stort neer bij Straat van Hormuz, straaljager mogelijk neergehaald](https://fd.nl/politiek/1621752/amerikaanse-f-16-stort-neer-bij-straat-van-hormuz-straaljager-mogelijk-neergehaald)
+  > De piloot van het gevechtsvliegtuig werd gered door een zeedrone en is volgens president Trump ongedeerd.
+- [Trump benoemt Mike Waltz tot nieuwe perschef](https://fd.nl/politiek/1621751/trump-benoemt-mike-waltz-tot-nieuwe-perschef)
+  > Vorig jaar ontsloeg Trump zijn nieuwe perschef nog als nationaal veiligheidsadviseur na een groot lekschandaal.
 
 ### Meest gelezen
 
