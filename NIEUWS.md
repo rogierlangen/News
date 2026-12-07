@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 07-12-2026 om 03:07*
+*Laatst bijgewerkt: 07-12-2026 om 14:52*
 
 ---
 
@@ -8,17 +8,16 @@
 
 ### Laatste nieuws
 
-- [Brand door lek in waterstofleiding op Maasvlakte, brandweer kan niet blussen](https://nos.nl/l/2642655)
-  > Op de Maasvlakte in Rotterdam is brand ontstaan door een lek in een waterstofleiding. De directe omgeving van het gebied is afgesloten en de...
-- [500 tips binnengekomen in cold case over vermoorde Antoinette Bont](https://nos.nl/l/2642654)
-  > Sinds de politie en het OM een week geleden extra aandacht vroegen voor de decennia oude moord op Antoinette Bont, zijn er 500 tips binnengekomen....
-- [Bij Straat van Hormuz neergestorte Amerikaanse F-16 werd geraakt door eigen vuur](https://nos.nl/l/2642651)
-  > De Amerikaanse F-16 die twee dagen geleden neerstortte in het Midden-Oosten, is neergeschoten door een ander Amerikaans gevechtsvliegtuig. Dat blijkt...
-- [Drie gewonden bij steekincident bij azc in Dronten](https://nos.nl/l/2642643)
-  > Bij een steekincident in het azc in Dronten zijn drie personen gewond geraakt. Volgens de politie zijn hun verwondingen niet levensbedreigend.
-      ...
-- [Eisenkot heeft Israëlisch minderheidskabinet rond, einde premierschap Netanyahu dichtbij](https://nos.nl/l/2642642)
-  > In Israël heeft formateur Eisenkot vlak voor het aflopen van zijn mandaat aan president Herzog gemeld dat hij erin is geslaagd een regering te...
+- [Trein vernield na wedstrijd Heerenveen-Cambuur, NS doet aangifte](https://nos.nl/l/2642746)
+  > Na de voetbalwedstrijd tussen sc Heerenveen en SC Cambuur is gisteravond een trein vernield. De NS zegt dat de schade in de tienduizenden euro's...
+- [Meerderheid in zicht om verbod van AfD te onderzoeken, hoe kansrijk is dat?](https://nos.nl/l/2642745)
+  > Moet de Duitse partij AfD verboden worden? Sinds de monsterzege van de rechts-radicale en deels extreemrechtse partij in Saksen-Anhalt is deze...
+- [Podcast De Dag: een politieke partij verbieden?](https://nos.nl/l/2642744)
+  > Wordt de AfD verboden? Die vraag ligt deze week op tafel in Duitsland, nu de partij voor het eerst een deelstaatpremier zou kunnen gaan leveren in...
+- [Auto rijdt winkel tankstation binnen langs de A32, twee zwaargewonden](https://nos.nl/l/2642743)
+  > Bij een tankstation langs de A32 bij Oldeholtwolde (Friesland) is een auto de winkel in gereden. Twee mensen zijn zwaargewond geraakt, meldt de...
+- [Bijna jaar na spectaculaire Duitse kluisjesroof wordt schade op 150 miljoen geschat](https://nos.nl/l/2642740)
+  > Bijna een jaar na de spectaculaire bankroof in het Duitse Gelsenkirchen wordt door onderzoekers de schade op ongeveer 150 miljoen euro geschat. Dat...
 
 ### Meest gelezen
 
@@ -28,16 +27,16 @@
 
 ### Laatste nieuws
 
-- [Forse waterlekkage in jeugdgevangenis in Spijkenisse, water stroomt door de gangen](https://www.ad.nl/binnenland/forse-waterlekkage-in-jeugdgevangenis-in-spijkenisse-water-stroomt-door-de-gangen~a8f7b67e/)
-  > In de jeugdinrichting De Hartelborgt aan de Borgtweg in Spijkenisse is zondagavond wateroverlast ontstaan. Het water stroomt door de gangen en loopt...
-- [Grote brand door kapotte waterstofleiding Maasvlakte, gebied tot 650 meter ontruimd](https://www.ad.nl/in-herinnering-rotterdam/grote-brand-door-kapotte-waterstofleiding-maasvlakte-gebied-tot-650-meter-ontruimd~a7f49ed9/)
-  > Door een lek in een waterstofleiding op de Prinses Maximaweg op de Maasvlakte in het Rotterdamse havengebied is brand ontstaan. Het gebied is tot 650...
-- [LIVE Oorlog Oekraïne | Nieuwe Oekraïense legerchef: aantal dode en vermiste soldaten met kwart gedaald sinds zijn aantreden](https://www.ad.nl/buitenland/live-oorlog-oekraine-nieuwe-oekraiense-legerchef-aantal-dode-en-vermiste-soldaten-met-kwart-gedaald-sinds-zijn-aantreden~adfb97be/)
-  > Het aantal Oekraïense militairen dat sneuvelt of vermist raakt, is sinds juli met een kwart gedaald. Dat zei de Oekraïense legerchef Mychajlo Drapaty...
-- [10cc-drummer en videoclippionier Kevin Godley (81) overleden](https://www.ad.nl/show/10cc-drummer-en-videoclippionier-kevin-godley-81-overleden~ac684bea/)
-  > Kevin Godley, de drummer van rockband 10cc en een pionier op het gebied van muziekvideo’s, is op 81-jarige leeftijd overleden. Dat meldt de BBC.
-- [Vrouw die celstraf van 30 jaar uitzit, wandelt gevangenis bij Brussel uit na wisseltruc met dochter (15)](https://www.ad.nl/buitenland/vrouw-die-celstraf-van-30-jaar-uitzit-wandelt-gevangenis-bij-brussel-uit-na-wisseltruc-met-dochter-15~a5a293f89/)
-  > Een gevangene die een celstraf van dertig jaar uitzit, is zondagmiddag ontsnapt uit een gevangenis in Haren, bij Brussel. De vrouw zou tijdens het...
+- [Smalle selectie, vermoeide spelers en geen plan B: Feyenoord onder hoogspanning voor duel met Viking](https://www.ad.nl/voetbal/smalle-selectie-vermoeide-spelers-en-geen-plan-b-feyenoord-onder-hoogspanning-voor-duel-met-viking~a91ea7d7/)
+  > Na het deprimerende optreden tegen Willem II (1-0) trekt Feyenoord wankelend naar het Noorse Viking. De nieuwe afslag die deze zomer werd genomen –...
+- [The Odyssey met negen nominaties grote favoriet bij Golden Globes](https://www.ad.nl/show/the-odyssey-met-negen-nominaties-grote-favoriet-bij-golden-globes~af642b08/)
+  > The Odyssey is met negen nominaties de grootste kanshebber bij de 84e editie van de Golden Globes. De nominaties voor de Amerikaanse film- en...
+- [OM gelooft verklaring van corrupte medewerker die videobelde met Bolle Jos vlak na aanslag Overasselt](https://www.ad.nl/binnenland/om-gelooft-verklaring-van-corrupte-medewerker-die-videobelde-met-bolle-jos-vlak-na-aanslag-overasselt~afc89171/)
+  > Het Openbaar Ministerie (OM) noemt de verklaring die ‘Bolle Jos’ Leijdekkers linkt aan de aanslag in Overasselt betrouwbaar. Een corrupte...
+- [Martijn is in een ‘jolly’ bui en het leven van Douwe is een ‘puinhoop’](https://www.ad.nl/show/martijn-is-in-een-jolly-bui-en-het-leven-van-douwe-is-een-puinhoop~af1d2601/)
+  > Korte updates van de sterren op sociale media: wij smullen ervan. In de rubriek Showbytes struint de showredactie het web voor je af voor de gekste,...
+- [Mensen met thuisbatterij kunnen vanaf 2027 dubbele belasting voorkomen](https://www.ad.nl/economie/mensen-met-thuisbatterij-kunnen-vanaf-2027-dubbele-belasting-voorkomen~ad270f81/)
+  > Mensen met een thuisbatterij kunnen vanaf 1 januari 2027 voorkomen dat ze energiebelasting moeten betalen over stroom uit het net die ze later weer...
 
 ### Meest gelezen
 
@@ -47,16 +46,16 @@
 
 ### Laatste nieuws
 
-- [AI-financier SoftBank halveert in waarde, maar blijft gokken met miljarden](https://fd.nl/financiele-markten/1620980/ai-financier-softbank-halveert-in-waarde-maar-blijft-gokken-met-miljarden)
-  > Beleggers zijn kritisch over de torenhoge schulden bij de Japanse techinvesteerder, maar ceo Masayoshi Son stelt dat AI alles gaat oplossen.
-- [Generaties](https://fd.nl/opinie/1621637/generaties)
-  > Op de column van Mathijs Bouman over gen Z volgden heftige discussies op LinkedIn. De meeste mensen namen het op voor de jongeren.
-- [Cadeaukaartenhack versterkt zorgen over kwetsbaarheid van betaalinstellingen](https://fd.nl/economie/1621614/cadeaukaartenhack-versterkt-zorgen-over-kwetsbaarheid-van-betaalinstellingen)
-  > Al sinds woensdag zijn cadeaukaarten van marktleider Intersolve niet te verzilveren. Het is de eerste hack van een Nederlandse betaalinstelling met...
-- [Effectief altruïsten koketteren met de toekomst](https://fd.nl/opinie/1621508/effectief-altruisten-koketteren-met-de-toekomst)
-  > Wie dagdroomt over allerlei hypothetische AI-doemscenario’s hoeft niet te praten over de hedendaagse negatieve gevolgen van AI, schrijft columnist...
-- [Personalia maandag 7 december](https://fd.nl/bedrijfsleven/1621636/personalia-maandag-7-december)
-  > Nieuwe baan? Mail personalia@fd.nl, met een foto in hoge resolutie en een functieomschrijving in het Nederlands.
+- [ABN Amro ontloopt impasse: akkoord over cao, ondanks verzet andere bonden](https://fd.nl/financiele-markten/1621770/abn-amro-ontloopt-impasse-akkoord-over-cao-ondanks-verzet-andere-bonden)
+  > Door een akkoord met vakbond De Unie lijkt ABN Amro na maanden van onderhandelingen een nieuwe cao te hebben. Al worden nieuwe acties niet...
+- [De vastgoedbijtelling in het voorstel voor box 3 rammelt aan alle kanten](https://fd.nl/opinie/1621419/de-vastgoedbijtelling-in-het-voorstel-voor-box-3-rammelt-aan-alle-kanten)
+  > De Eerste Kamer debatteert over de nieuwe box 3 en de daarin opgenomen vastgoedbijtelling, waarin een juridisch onhoudbare ontwerpfout lijkt te...
+- [Accenture ontslaat ceo Amerikaanse tak om verhouding met medewerker](https://fd.nl/bedrijfsleven/1621876/accenture-ontslaat-ceo-amerikaanse-tak-om-verhouding-met-medewerker)
+  > Walsh wordt opgevolgd door Manish Sharma, die eerder ook al ceo was van de Amerikaanse activiteiten van Accenture.
+- [Minister Sjoerdsma naar VS in ultieme poging omstreden wet tegen te houden](https://fd.nl/bedrijfsleven/1621792/minister-sjoerdsma-naar-vs-in-ultieme-poging-omstreden-wet-tegen-te-houden)
+  > Het kabinet wil met man en macht voorkomen dat Match Act, die de export van Nederlandse chipmachines naar China kan beperken, wordt ingevoerd.
+- [Omzet wapenproducenten naar nieuw record](https://fd.nl/bedrijfsleven/1621787/omzet-wapenproducenten-naar-nieuw-record)
+  > De gezamenlijke omzet van de honderd grootste defensieconcerns ter wereld groeide vorig jaar met bijna 8%, naar $766 mrd.
 
 ### Meest gelezen
 
