@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 12-12-2026 om 07:28*
+*Laatst bijgewerkt: 12-12-2026 om 23:50*
 
 ---
 
@@ -8,16 +8,16 @@
 
 ### Laatste nieuws
 
-- [Slachtoffers en veel schade door explosie van Servische munitiefabriek](https://nos.nl/l/2643453)
-  > Een explosie van een munitiefabriek heeft in Servië veel schade veroorzaakt. Er wordt gesproken over tientallen slachtoffers, onder wie...
-- [Congres VS weet ternauwernood sluiting van overheid te voorkomen](https://nos.nl/l/2643450)
-  > Het Amerikaanse Congres heeft ternauwernood voorkomen dat grote delen van de overheid op slot gaan wegens geldgebrek. Enkele uren voordat een...
-- [Wekdienst 12/12: Puigdemont terug naar Spanje • Spoorlijn Coevorden-Bad Bentheim heropent](https://nos.nl/l/2643447)
-  > Goedemorgen! De voormalige Catalaanse regiopremier Puigdemont keert terug naar Spanje en voor het eerst in bijna 90 jaar rijdt er weer een trein...
-- [Herstel stroomvoorziening Raalte duurt langer, nog 3000 huishoudens zonder stroom](https://nos.nl/l/2643446)
-  > Na een nacht vol herstelwerkzaamheden zitten in de omgeving van Raalte nog steeds zo'n 3000 huishoudens zonder stroom. Netbeheerder Enexis verwachtte...
-- [Grote zorgen bij ouders en instellingen: medische kindzorg staat onder druk](https://nos.nl/l/2643442)
-  > Er zijn grote zorgen bij ouders van kinderen die dagelijks verpleegkundige zorg nodig hebben. Het gaat om kinderen die thuis wonen, maar vaak overdag...
+- [Baby'tje gered uit buik dode moeder na Israëlische luchtaanval in Gaza](https://nos.nl/l/2643572)
+  > In Gaza is een baby'tje via een keizersnede uit de buik van zijn dode moeder gered. Dat vertellen dokters in Gaza aan persbureau Reuters. De ouders...
+- [Stroomvoorziening in Raalte en omgeving na ruim 40 uur volledig hersteld](https://nos.nl/l/2643564)
+  > Heel Raalte en omgeving zijn weer voorzien van stroom. Sinds zaterdagavond 18.30 uur zaten nog 200 aansluitingen in het dorp Heino te wachten op...
+- [Canadees tankstation krijgt boete voor tienduizenden liters gelekte brandstof](https://nos.nl/l/2643553)
+  > Een tankstation in het binnenland van de Canadese provincie British Columbia heeft een boete gekregen van 800.000 Canadese dollar (ongeveer 515.000...
+- [Zeker 55 doden bij Saudische luchtaanval op gevangenis in Jemen](https://nos.nl/l/2643550)
+  > In Jemen zijn zeker 55 mensen om het leven gekomen en minstens 27 gewond geraakt door Saudische luchtaanvallen op een gevangenis. Dat meldt een...
+- [Gotye eist miljoenen van zangeres Doechii voor sample uit megahit](https://nos.nl/l/2643541)
+  > Zanger Gotye, bekend van het nummer Somebody That I Used to Know, sleept de Amerikaanse zangeres Doechii en haar platenlabel voor de rechter. Zij zou...
 
 ### Meest gelezen
 
@@ -27,16 +27,16 @@
 
 ### Laatste nieuws
 
-- [Honderden gewonden bij ontploffing in explosievenfabriek Servië](https://www.ad.nl/buitenland/honderden-gewonden-bij-ontploffing-in-explosievenfabriek-servie~a783dd5d/)
-  > Door een zware explosie gevolgd door meerdere ontploffingen in een explosievenfabriek ten zuidwesten van Belgrado zijn ongeveer driehonderd gewonden...
-- [Gemeenten zetten tientallen bewakingscamera’s in tegen rellen tijdens oud en nieuw](https://www.ad.nl/binnenland/gemeenten-zetten-tientallen-bewakingscameras-in-tegen-rellen-tijdens-oud-en-nieuw~a5cb43de/)
-  > Gemeenten in het hele land zetten op meer dan twintig plekken bewakingscamera’s in om de komende jaarwisseling in goede banen te leiden. Dat blijkt...
-- [3000 huishoudens in Raalte en Heino zitten nog altijd zonder stroom, herstel duurt langer dan verwacht](https://www.ad.nl/binnenland/3000-huishoudens-in-raalte-en-heino-zitten-nog-altijd-zonder-stroom-herstel-duurt-langer-dan-verwacht~a1baba74/)
-  > Ook vanochtend nog zitten ongeveer 3000 huishoudens in Raalte en Heino en omgeving zonder stroom. Dat kan nog duren tot het middaguur. Vrijdag brak...
-- [Zes dagen na de moord op Henk (52) belt de dader naar zijn zoon: ‘Ik heb dit niet gedaan’](https://www.ad.nl/binnenland/zes-dagen-na-de-moord-op-henk-52-belt-de-dader-naar-zijn-zoon-ik-heb-dit-niet-gedaan~adc1ec55/)
-  > Lichtflitsen. Tientallen knallen. Het is oudejaarsavond, dus niemand kijkt ervan op in de Zwolse volksbuurt. Maar even later ligt Henk Wolters (52)...
-- [Xavi spreekt voor het eerst na afgang in Berlijn en daagt spelers uit: laat maar zien dat hiërarchie op de schop moet](https://www.ad.nl/voetbal/xavi-spreekt-voor-het-eerst-na-afgang-in-berlijn-en-daagt-spelers-uit-laat-maar-zien-dat-hierarchie-op-de-schop-moet~afb45836/)
-  > Xavi Hernández wil bij Oranje dezelfde cultuuromslag afdwingen als destijds als international van Spanje. Van ‘net niet’ naar ‘net wel’: hij kent het...
+- [Sensatie op WK darts: Beau Greaves zet Ally Pally op stelten en wint als tweede vrouw ooit](https://www.ad.nl/darts/sensatie-op-wk-darts-beau-greaves-zet-ally-pally-op-stelten-en-wint-als-tweede-vrouw-ooit~abe09cbe/)
+  > Beau Greaves heeft geschiedenis geschreven op het WK darts. De 22-jarige Engelse treedt in de voetsporen van Fallon Sherrock als tweede vrouw ooit...
+- [Kromah overleeft slijtageslag tegen Plazibat in kolkend GelreDome en behoudt zwaargewichttitel](https://www.ad.nl/vechtsport/kromah-overleeft-slijtageslag-tegen-plazibat-in-kolkend-gelredome-en-behoudt-zwaargewichttitel~a6fe469a/)
+  > Mory Kromah heeft zijn titel in het zwaargewicht bij Glory met succes verdedigd. De opvolger van Rico Verhoeven was over vijf ronden te sterk voor de...
+- [Excelsior krabbelt op na virusuitbraak en wint na bewogen week van PEC Zwolle](https://www.ad.nl/voetbal/excelsior-krabbelt-op-na-virusuitbraak-en-wint-na-bewogen-week-van-pec-zwolle~a7637fde/)
+  > Na een bewogen week heeft Excelsior misschien wel de beste wedstrijd van dit seizoen gespeeld. De ploeg van Thomas Verhaar, de vervanger van de nog...
+- [George Russell beleeft ook tijdens FIA-gala vervelende avond: prijsuitreiking moet opnieuw](https://www.ad.nl/formule-1/george-russell-beleeft-ook-tijdens-fia-gala-vervelende-avond-prijsuitreiking-moet-opnieuw~a570a162/)
+  > De Formule 1-coureurs en teams hebben hun prijzen mogen ophalen tijdens het FIA-gala in Shanghai. Voor één iemand liep dat allesbehalve soepel. Dat...
+- [Dit is de winnaar van Nederlands Domste: ‘Had het nooit verwacht’](https://www.ad.nl/show/dit-is-de-winnaar-van-nederlands-domste-had-het-nooit-verwacht~a69bb365/)
+  > Zanger Brace is zaterdagavond uitgeroepen tot Nederlands Domste. In de finale van het RTL-programma, waarin BN’ers quizvragen, raadsels en fysieke...
 
 ### Meest gelezen
 
@@ -46,16 +46,16 @@
 
 ### Laatste nieuws
 
-- [Peil uw kennis met de FD-nieuwsquiz: Kerncentrales, waterstof en een unique selling point](https://fd.nl/samenleving/1621906/peil-uw-kennis-met-de-fd-nieuwsquiz)
-  > Volgde u deze week het financieel-economische nieuws op de voet? Test uzelf met de nieuwsquiz van het FD.
-- [Wat hebben we aan de digitale euro? En loopt Europa echt zo achter met AI?](https://fd.nl/economie/1622288/wat-hebben-we-aan-de-digitale-euro-en-loopt-europa-echt-zo-achter-met-ai)
-  > Er is sinds deze week een akkoord over de digitale euro. Wat kun je ermee, en wie wil het eigenlijk? En: volgens Morgan Stanley is Europa in de...
-- [‘O, is dat fiekun? Gatver.’ Tafeltips voor zes veelvoorkomende types aan de kerstdis](https://fd.nl/samenleving/1622154/o-is-dat-fiekun-gatver-tafeltips-voor-zes-veelvoorkomende-types-aan-de-kerstdis)
-  > Wat te doen met je rechtse oom en je tante die net AI heeft ontdekt? Sanne Kloosterboer geeft advies. (Wees gerust: wappies komen voor in de beste...
-- [Vervalst en gevaarlijk: ongelijke strijd Luikse douane tegen pakjestsunami](https://fd.nl/economie/1622042/vervalst-en-gevaarlijk-de-ongelijke-strijd-van-de-luikse-douane-tegen-de-pakjestsunami)
-  > Europa wil strenger optreden tegen ondeugdelijke producten uit China. Maar hoe hou je greep op miljarden pakketjes?  Deel 1 van een tweeluik over de...
-- [25 jaar na toetreding WTO is China rijker, maar onzekerder](https://fd.nl/samenleving/1621790/25-jaar-na-toetreding-wto-is-china-rijker-maar-onzekerder)
-  > Sinds de toetreding van China tot de Wereldhandelsorganisatie nam de gemiddelde welvaart van Chinezen flink toe. Toch hebben zij niet meer vertrouwen...
+- [Leider Catalaanse separatisten na negen jaar terug in Spanje en daar begint hij zijn strijd opnieuw](https://fd.nl/politiek/1622377/leider-catalaanse-separatisten-is-na-9-jaar-terug-in-spanje-en-begint-zijn-strijd-opnieuw)
+  > Hij kwam uit ballingschap in België na garanties dat hij niet wordt vervolgd.
+- [Nieuw financieringspakket van €70 mln voor funderingenbouwer Sif](https://fd.nl/bedrijfsleven/1622335/nieuw-financieringspakket-van-70-mln-voor-funderingenbouwer-sif)
+  > Met de financiering kan het bedrijf naar eigen zeggen door tot in ieder geval medio 2027.
+- [Belgisch kabinet gevallen na mislukt begrotingsoverleg](https://fd.nl/politiek/1622376/belgisch-kabinet-gevallen-na-mislukte-begrotingsonderhandelingen)
+  > De koning heeft het ontslag aanvaard. ‘Mijn ontgoocheling is groot’, zei De Wever.
+- [Amerikaanse Senaat keurt noodwet goed, shutdown VS afgewend](https://fd.nl/politiek/1622275/amerikaanse-senaat-keurt-noodwet-goed-shutdown-vs-afgewend)
+  > De noodwet verlengt de financiering van overheidsinstanties tot 19 maart. Het voorstel werd aangenomen met 82 stemmen voor en 14 tegen.
+- [Meer dan 1600 gewonden bij explosies Servische munitiefabriek, Belgrado onderzoekt mogelijke sabotage](https://fd.nl/samenleving/1622274/explosie-in-servische-munitiefabriek-bij-belgrado-verwondt-honderden-mensen)
+  > Een industriegebied nabij Belgrado is volgens de autoriteiten verwoest. Duizenden mensen zijn geëvacueerd.
 
 ### Meest gelezen
 
