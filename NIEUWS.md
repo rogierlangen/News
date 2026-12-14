@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 14-12-2026 om 04:13*
+*Laatst bijgewerkt: 14-12-2026 om 22:06*
 
 ---
 
@@ -8,16 +8,18 @@
 
 ### Laatste nieuws
 
-- [Nigeria is wereldwijd het dodelijkste land na Oekraïne, blijkt uit rapport](https://nos.nl/l/2643746)
-  > Elke 34 minuten komt er in Nigeria iemand om het leven door gewelddadige conflicten. Dat blijkt uit een rapport van vandaag van het Armed Conflict...
-- [Tientallen doden en gewonden bij aardbeving in noorden van China](https://nos.nl/l/2643745)
-  > In het noorden van China zijn zeker 39 doden gevallen en 88 mensen gewond geraakt door een aardbeving. Dat melden Chinese staatsmedia. Het aantal...
-- [Tientallen mijnwerkers vast in Indiase kolenmijn na explosie](https://nos.nl/l/2643742)
-  > In India zitten tientallen mijnwerkers vast in een ondergrondse kolenmijn na een explosie. Ook is een persoon om het leven gekomen, schrijven Indiase...
-- [Winterfonds geeft 200.000 euro voor verborgen energiearmoede](https://nos.nl/l/2643741)
-  > Voor een grote groep Nederlanders kan de winter niet gauw genoeg voorbij zijn. Sommigen blijven deze dagen langer op hun werk, omdat het daar warmer...
-- [Eeuwenoude, dikke zomereik in Laren omgevallen: 'Wortels konden hem niet meer dragen'](https://nos.nl/l/2643719)
-  > De Dikke Boom in het Gelderse Laren is niet meer. De zomereik, die stamt uit de tijd van Willem van Oranje en Shakespeare, viel afgelopen nacht om....
+- [Cryptofraudenetwerk op Cyprus opgerold, 2600 slachtoffers in Europa](https://nos.nl/l/2643871)
+  > Op Cyprus is begin deze maand een internationaal crimineel netwerk opgerold dat mensen oplichtte met beleggingen in cryptomunten. In Europa zijn...
+- [Anthropic-topman Amodei: collega's als Huang en Zuckerberg zien risico's AI niet](https://nos.nl/l/2643870)
+  > Anthropic-topman Dario Amodei is in het Amerikaanse actualiteitenprogramma 60 Minutes uitgebreid ingegaan op de gevaren van AI. Anthropic is de...
+- [Braziliaanse inheemse leider Raoni (94) overleden, waarschuwde tegen roofbouw](https://nos.nl/l/2643869)
+  > De invloedrijke en internationaal erkende Braziliaanse inheemse leider en natuurbeschermer Raoni Metuktire is op 94-jarige leeftijd overleden.
+      ...
+- [Partner van ontsnapte Belgische moordenaar ook gezocht door politie](https://nos.nl/l/2643862)
+  > De Belgische politie heeft ook een opsporingsbericht verspreid voor de partner van de ontsnapte gevangene Jessica Lancini (44). Het gaat om de...
+- [Automobilist overlijdt door aanrijding met landbouwvoertuig in Limburg](https://nos.nl/l/2643860)
+  > In het Noord-Limburgse dorp Broekhuizenvorst is de bestuurder van een auto overleden na een botsing met een landbouwvoertuig. Dat meldt de politie.
+ ...
 
 ### Meest gelezen
 
@@ -27,16 +29,16 @@
 
 ### Laatste nieuws
 
-- [Brandweer vraagt om hulp bij chaotisch oud en nieuw: ‘Bel alleen 112 bij spoed’](https://www.ad.nl/binnenland/brandweer-vraagt-om-hulp-bij-chaotisch-oud-en-nieuw-bel-alleen-112-bij-spoed~a6165a265/)
-  > De brandweer zet zich schrap voor een hectische jaarwisseling. Veiligheidsregio’s doen een dringende oproep om alleen 112 te bellen als er echt spoed...
-- [Noodtoestand in Noors vliegtuig door rook in cabine; alle passagiers naar ziekenhuis](https://www.ad.nl/buitenland/noodtoestand-in-noors-vliegtuig-door-rook-in-cabine-alle-passagiers-naar-ziekenhuis~aa87a49c/)
-  > Door blootstelling aan rook in de cabine tijdens een binnenlandse vlucht in Noorwegen zijn zondagavond 54 passagiers en enkele bemanningsleden...
-- [Aardbeving met kracht van 5.8 in noordwesten van China eist vooralsnog 39 levens](https://www.ad.nl/buitenland/aardbeving-met-kracht-van-5-8-in-noordwesten-van-china-eist-vooralsnog-39-levens~aec4c9d5/)
-  > Een aardbeving met een kracht van 5.8 heeft maandag in de Chinese provincie Gansu, in het noordwesten van het land, vooralsnog aan 39 mensen het...
-- [Xi Jinping had voorafgaand aan G20 ontmoeting met EU-leiders over handelsrelatie en AI-beveiliging](https://www.ad.nl/buitenland/xi-jinping-had-voorafgaand-aan-g20-ontmoeting-met-eu-leiders-over-handelsrelatie-en-ai-beveiliging~ae5d89a8/)
-  > De Chinese president Xi Jinping heeft zondag EU-leiders Ursula von der Leyen en António Costa ontmoet. Dat melden Chinese staatsmedia. Het gesprek...
-- [Gian van Veen beseft na flitsstart op WK pas écht hoe bijzonder vorig jaar was: ‘Hier veranderde mijn leven’](https://www.ad.nl/darts/gian-van-veen-beseft-na-flitsstart-op-wk-pas-echt-hoe-bijzonder-vorig-jaar-was-hier-veranderde-mijn-leven~aae5dd43/)
-  > Gian van Veen is uit de startblokken gevlogen op het WK darts. De verliezend finalist van vorig jaar overrompelde de Amerikaan Fred Krueger met een...
+- [Emmen laat zich op eigen veld verrassen door Helmond Sport, FC Volendam boekt ruime zege](https://www.ad.nl/voetbal/emmen-laat-zich-op-eigen-veld-verrassen-door-helmond-sport-fc-volendam-boekt-ruime-zege~a4a22f98/)
+  > In de Keuken Kampioen Divisie liet FC Emmen zich op eigen veld verrassen door Helmond Sport, dat voor het eerst in dik tien maanden een uitwedstrijd...
+- [Voor 165.000 euro aan videokaarten verdwenen, Rijkswaterstaat doet aangifte](https://www.ad.nl/binnenland/voor-165-000-euro-aan-videokaarten-verdwenen-rijkswaterstaat-doet-aangifte~ae0c4aa06/)
+  > Rijkswaterstaat is voor 165.000 euro aan videokaarten kwijt. Een videokaart zorgt in een computer voor scherp beeld. De kaarten waren nog niet in...
+- [Ross Smith en Rob Cross ronde verder, Huybrechts hard voor zichzelf na uitschakeling](https://www.ad.nl/darts/ross-smith-en-rob-cross-ronde-verder-huybrechts-hard-voor-zichzelf-na-uitschakeling~aae7fbfd/)
+  > Op dag vier van het WK darts geen middagsessie, maar wel een avondsessie in Alexandra Palace. Geen Nederlanders in actie vanavond, maar wel een paar...
+- [Burgemeester na fatale steekpartij: ‘Er waren op deze school geen signalen van spanningen’](https://www.ad.nl/dordrecht/burgemeester-na-fatale-steekpartij-er-waren-op-deze-school-geen-signalen-van-spanningen~aae7d79f/)
+  > Het ROC Da Vinci College stond vóór de steekpartij van maandagmorgen, waarbij een 17-jarige scholier uit Langerak overleed, niet bekend als school...
+- [Braziliaanse inheemse leider en Amazone-activist Raoni (94) overleden](https://www.ad.nl/buitenland/braziliaanse-inheemse-leider-en-amazone-activist-raoni-94-overleden~a25e9807/)
+  > De Braziliaanse inheemse leider Raoni Metuktire is op 94-jarige leeftijd overleden, meldt zijn familie. Hij werd internationaal bekend als activist...
 
 ### Meest gelezen
 
@@ -46,16 +48,16 @@
 
 ### Laatste nieuws
 
-- [COA-opvanggeld met honderden miljoenen verbrast](https://fd.nl/economie/1622294/coa-opvanggeld-met-honderden-miljoenen-verbrast)
-  > Vandaag in Dagkoers: honderden miljoenen aan COA-opvanggeld werden verbrast, wat zijn de gevolgen van de stijgende rentes & het FD liep een jaar lang...
-- [Mannenpanel](https://fd.nl/opinie/1622341/mannenpanel)
-  > Het standaard rijtje mannen in pak, op barkrukken of in chesterfields is terug van weggeweest, signaaleert Mathijs Bouman.
-- [Toenemende zorgen over gevolgen renteverhogingen voor investeringen in AI](https://fd.nl/financiele-markten/1622252/toenemende-zorgen-over-gevolgen-renteverhogingen-voor-investeringen-in-ai)
-  > Beleggers krijgen deze week een reeks renteverhogingen te verstouwen. Volgend jaar volgen er meer. De vrees neemt toe dat centrale banken de...
-- [Toezichthouder eist €21 mln van Verpact vanwege getreuzel met statiegeldloterij](https://fd.nl/bedrijfsleven/1622135/toezichthouder-eist-21-mln-van-verpact-vanwege-getreuzel-met-statiegeldloterij)
-  > De ILT en het bedrijfsleven liggen al jaren overhoop vanwege het niet halen van de inzameldoelen voor flesjes en blikjes met statiegeld.
-- [ASML-partner Trumpf breidt uit in Eindhoven: ‘Zelfs zonder AI is de vraag naar chips groot’](https://fd.nl/bedrijfsleven/1622072/asml-partner-trumpf-breidt-uit-in-eindhoven-zelfs-zonder-ai-is-de-vraag-naar-chips-groot)
-  > Het bedrijf wil een grotere rol in het ecosysteem rond ASML spelen, zegt cto Berthold Schmidt. Hij verwacht dat de boom op de chipmarkt nog zeker...
+- [Rode cijfers op Wall Street door risicomijdende handelaren](https://fd.nl/bedrijfsleven/1622462/rode-cijfers-op-wall-street-door-risicomijdende-handelaren)
+  > Ondanks een groene opening op Wall Street, eindigden de belangrijkste indices in New York maandag in het rood. Onder beleggers heerste een...
+- [Stellantis pauzeert productie in Noord-Amerika voor een aantal weken](https://fd.nl/bedrijfsleven/1622498/stellantis-pauzeert-productie-in-noord-amerika-voor-een-aantal-weken)
+  > Automaker Stellantis pauzeert in de eerste weken van het nieuwe jaar de productie in verschillende assemblagefabrieken in de Verenigde Staten, Canada...
+- [Over één ding is de senaat het eens: politiek is nog niet klaar met box 3](https://fd.nl/politiek/1622425/over-een-ding-is-de-senaat-het-eens-politiek-is-nog-niet-klaar-met-box-3)
+  > Senatoren zien nog volop reden voor aanpassing van de box 3-plannen van het kabinet. Toch stemt de Eerste Kamer dinsdag waarschijnlijk voor, met de...
+- [Na ‘Terneuzen’ liever kleinere centrales](https://fd.nl/opinie/1622419/na-terneuzen-liever-kleinere-centrales)
+  > De keuze van het kabinet voor Terneuzen als locatie voor de kerncentrales leert vooral dat Nederland niet geschikt is voor megalocaties.
+- [Staat en omwonenden Schiphol opnieuw tegenover elkaar om geluidshinder](https://fd.nl/bedrijfsleven/1622486/staat-en-omwonenden-schiphol-opnieuw-tegenover-elkaar-om-geluidshinder)
+  > Heeft de staat in zijn Schipholbeleid de mensenrechten van omwonenden geschonden? Ja, zei de rechter ruim twee jaar geleden. Ditmaal buigt het...
 
 ### Meest gelezen
 
