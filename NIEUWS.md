@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 15-12-2026 om 16:31*
+*Laatst bijgewerkt: 16-12-2026 om 07:54*
 
 ---
 
@@ -8,16 +8,17 @@
 
 ### Laatste nieuws
 
-- [Gebruik warmtenet wordt fors duurder voor klanten Vattenfall en Ennatuurlijk](https://nos.nl/l/2644048)
-  > Zoals verwacht gaan huishoudens met een warmtenetaansluiting volgend jaar fors meer betalen. Voor klanten van Vattenfall met een gemiddeld verbruik...
-- [Drie jaar cel voor moord op zieke schoonvader, veel lager dan geëist](https://nos.nl/l/2644047)
-  > Een 36-jarige man uit Oss moet drie jaar de cel in voor het doden van zijn ernstig zieke schoonvader in een verzorgingstehuis in Deurne. Hoewel de...
-- [Ruime steun voor vuurwerkverbod, een op de tien blijft afsteken](https://nos.nl/l/2644043)
-  > De meeste Nederlanders (62 procent) staan achter het vuurwerkverbod dat deze jaarwisseling voor het eerst geldt. Het leeuwendeel is van plan zich...
-- [Drugsbaron Piet S. in hoger beroep veroordeeld tot ruim twaalf jaar cel](https://nos.nl/l/2644041)
-  > Drugsbaron Piet S. is in hoger beroep veroordeeld tot een celstraf van twaalf jaar en drie maanden. De straf is een stuk lager dan de zeventien jaar...
-- [Na uitstel nu alle begrotingen aangenomen, ook die van Landbouw](https://nos.nl/l/2644038)
-  > Ook de laatste begroting van dit minderheidskabinet is aangenomen door de Tweede Kamer. Een ruime meerderheid van de Kamerleden stemde voor de...
+- [Woningkopers Lisse mogen niet klagen over Schiphol en bollenteelt](https://nos.nl/l/2644115)
+  > Wie een woning wil kopen in een nieuwbouwwijk in Lisse moet z'n mond houden over mogelijke gezondheidsschade door de bollenteelt of Schiphol.
+       ...
+- [Na jaren discussie gaat plan voor 'bijna gratis kinderopvang' naar de Tweede Kamer](https://nos.nl/l/2644112)
+  > Goedkopere kinderopvang komt vandaag een belangrijke stap dichterbij. Minister Aartsen (Werk en Participatie) stuurt zijn voorstel voor de wet die de...
+- [Vier gewonden bij brand in binnenstad Leeuwarden](https://nos.nl/l/2644109)
+  > Bij een brand in een appartementencomplex in Leeuwarden zijn vanochtend vroeg vier mensen gewond geraakt. Zo'n dertig omwonenden moesten tijdelijk...
+- [Meeste aan Oekraïne gegeven F-16's vliegen niet door gebrek aan onderhoud](https://nos.nl/l/2644107)
+  > Veruit de meeste F-16's die Nederland en Denemarken aan Oekraïne hebben gegeven, kunnen momenteel niet vliegen. Er is een grote achterstand in het...
+- [Wekdienst 16/12: Verdeelbesluit spreidingswet • Hoger beroep Erasmusschutter](https://nos.nl/l/2644106)
+  > Goedemorgen! Minister van den Brink van Asiel en Migratie komt met een besluit over de uitvoering van de spreidingswet en in Rotterdam doet het hof...
 
 ### Meest gelezen
 
@@ -27,16 +28,16 @@
 
 ### Laatste nieuws
 
-- [‘Nog drie ontslagen trainers en de klusjesman van de Kuip heeft er een probleem bij’](https://www.ad.nl/sport/nog-drie-ontslagen-trainers-en-de-klusjesman-van-de-kuip-heeft-er-een-probleem-bij~af592adb/)
-  > Het begint krap te worden in de eregalerij van Feyenoord-trainers. AD-columnist en -journalist Sjoerd Mossou laat dagelijks zijn licht schijnen over...
-- [Zoë Sedney zag het niet meer zitten na dat ene filmpje, nu staat ze weer op de baan: ‘Ik kan eindelijk weer door’](https://www.ad.nl/andere-sporten/zoe-sedney-zag-het-niet-meer-zitten-na-dat-ene-filmpje-nu-staat-ze-weer-op-de-baan-ik-kan-eindelijk-weer-door~a074283b/)
-  > Zoë Sedney (24) zag het niet meer zitten, nadat een trainingsgenoot hun vrijpartij stiekem had gefilmd en gedeeld. Nu is de topsprintster terug en is...
-- [Handbalsters vechten zich overtuigend terug tegen gastland Polen en houden zicht op halve finales EK](https://www.ad.nl/andere-sporten/handbalsters-vechten-zich-overtuigend-terug-tegen-gastland-polen-en-houden-zicht-op-halve-finales-ek~ae5f3474/)
-  > De Nederlandse handbalsters hebben in de hoofdfase van het EK Polen verslagen. De ploeg van bondscoach Henrik Signell was met 34-26 te sterk voor het...
-- [Anouk uit De Bondgenoten verlaat loods: ‘Heb de strijd met mezelf gewonnen’](https://www.ad.nl/show/anouk-uit-de-bondgenoten-verlaat-loods-heb-de-strijd-met-mezelf-gewonnen~a83c6b11/)
-  > Ze keerde begin november terug in de loods, maar het lijkt er sterk op dat Anouk Tijsen De Bondgenoten nu definitief verlaat. In een teaser op...
-- [Verschuilt Jessica Lancini zich in Thailand? ‘Immigratiedienst verzocht om aankomstregisters te controleren’](https://www.ad.nl/buitenland/verschuilt-jessica-lancini-zich-in-thailand-immigratiedienst-verzocht-om-aankomstregisters-te-controleren~a0f3601b/)
-  > Volgens Thaise media zit de Belgische Jessica Lancini (44) mogelijk in Thailand, nadat ze uit de gevangenis van Haren ontsnapte via een wisseltruc...
+- [Voorlopig geen soa-tests in veel regio’s vanwege datalek](https://www.ad.nl/binnenland/voorlopig-geen-soa-tests-in-veel-regios-vanwege-datalek~a38ff799c/)
+  > In grote delen van het land kunnen mensen zich voorlopig niet laten testen op een seksueel overdraagbare aandoening (soa). De ggd’en hebben het...
+- [Onderzoek naar mogelijke sabotage: deel van waterstofleiding dat de Maasvlakte lamlegde opgegraven](https://www.ad.nl/rotterdam/onderzoek-naar-mogelijke-sabotage-deel-van-waterstofleiding-dat-de-maasvlakte-lamlegde-opgegraven~ab06f8057/)
+  > Specialisten van de Gasunie zijn woensdagochtend begonnen met het uitzagen van de mogelijk gesaboteerde waterstofleiding in de Rotterdamse haven....
+- [Kapotte ruiten na bekogeling spelersbus Barcelona voor bekerduel: ‘Bedankt voor het warme welkom’](https://www.ad.nl/voetbal/kapotte-ruiten-na-bekogeling-spelersbus-barcelona-voor-bekerduel-bedankt-voor-het-warme-welkom~ac14c140/)
+  > De selectie van FC Barcelona is dinsdagavond vijandig onthaald bij de Copa del Rey-wedstrijd tegen Real Zaragoza. De spelersbus werd door lokale...
+- [Veelbesproken Algerijnse boksster wint eerste duel als prof](https://www.ad.nl/andere-sporten/veelbesproken-algerijnse-boksster-wint-eerste-duel-als-prof~a4d715dd/)
+  > De Algerijnse olympisch kampioene boksen Imane Khelif heeft dinsdag in Parijs haar eerste duel als prof gewonnen. Ze heeft sinds het behalen van haar...
+- [Meghan deelt kersverse kerstkaart: eerste familiefoto sinds terugkeer VK](https://www.ad.nl/show/meghan-deelt-kersverse-kerstkaart-eerste-familiefoto-sinds-terugkeer-vk~a2634d3a/)
+  > Prins Harry en zijn gezin hebben een nieuwe familiefoto laten maken voor de jaarlijkse kerstkaart. Meghan deelt de foto op Instagram, waarop ze samen...
 
 ### Meest gelezen
 
@@ -46,16 +47,16 @@
 
 ### Laatste nieuws
 
-- [De ‘kanarie in de AI-mijn’ Oracle is nog niet buiten westen](https://fd.nl/financiele-markten/1622475/de-kanarie-in-de-ai-mijn-oracle-is-nog-niet-buiten-westen)
-  > Als het misgaat met AI-aandelen, worden de barsten als eerste zichtbaar bij Oracle. Voorlopig waren de kwartaalcijfers van het cloud- en...
-- [Trendbreuk in Amsterdam: niet meer, maar minder eisen bij nieuwbouw](https://fd.nl/politiek/1622494/trendbreuk-in-amsterdam-niet-meer-maar-minder-eisen-bij-nieuwbouw)
-  > Het progressieve college van Pro en D66 tapt na jaren van steeds meer bouweisen uit een ander vaatje: minder regels voor bouwers, ontwikkelaars en...
-- [Wachtlijst bij UWV loopt verder op, minister Vijlbrief grijpt in: ‘Fundamentele verandering nodig’](https://fd.nl/politiek/1622778/wachtlijst-bij-uwv-loopt-verder-op-minister-vijlbrief-grijpt-in-fundamentele-verandering-nodig)
-  > De wachtlijsten voor keuringen bij arbeidsongeschiktheid lopen hard op. Minister Vijlbrief wil bij UWV organisatorische verbeteringen doorvoeren.
-- [Gasmarkt schrikt een beetje van aanval op lng-tanker](https://fd.nl/financiele-markten/1622783/gasmarkt-schrikt-een-beetje-van-aanval-op-lng-tanker)
-  > Ondanks de aanval op een Qatarese lng-tanker blijft de aanvoer uit de Golf toenemen en zet de neerwaartse trend in Europese gasprijzen door.
-- [Belastingdienst schaart loten onder ‘overige bezittingen’ in box 3](https://fd.nl/politiek/1622518/belastingdienst-schaart-loten-onder-overige-bezittingen-in-box-3)
-  > Loten zijn volgens de fiscus geen consumptiegoederen maar vermogensrechten. Wie in de prijzen valt, moet goed opletten bij het al dan niet kiezen...
+- [Bouwer Wessels Stevin neemt onderhoudsbedrijf Nok.5 over](https://fd.nl/bedrijfsleven/1622732/bouwbedrijf-wessels-stevin-neemt-onderhoudsbedrijf-nok-5-over)
+  > Nok.5 is een collectief van regionale onderhouds- en renovatiebedrijven met ongeveer tweeduizend medewerkers.
+- [Helft mkb-ondernemingen werd afgelopen jaar slachtoffer van fraude](https://fd.nl/bedrijfsleven/1622731/helft-mkb-ondernemingen-werd-afgelopen-jaar-slachtoffer-van-fraude)
+  > Het gemiddelde schadebedrag per fraudeslachtoffer bedroeg zo’n €18.000.
+- [Jetten spreekt Xi Jinping over handel en chips](https://fd.nl/politiek/1622730/jetten-spreekt-xi-jinping-over-handel-en-chips)
+  > De twee ontmoetten elkaar nog niet eerder. Jetten spreekt van ‘open dialoog’ met de Chinese president
+- [CBS: Nederland in 2070 voller, internationaler en grijzer](https://fd.nl/samenleving/1622729/cbs-nederland-in-2070-voller-internationaler-en-grijzer)
+  > De bevolkingsgroei komt vooral door migratie en doordat mensen langer leven.
+- [Vanaf €10.000 in AI-bedrijf Mistral: ING opent durfkapitaalfonds voor particulieren](https://fd.nl/financiele-markten/1622788/vanaf-10-000-in-ai-bedrijf-mistral-ing-opent-durfkapitaalfonds-voor-particulieren)
+  > Met partner EQT verstrekt ING zijn private wealth klanten directe toegang tot Europese groeibedrijven in AI, deeptech en zorg. De bank deelt mee in...
 
 ### Meest gelezen
 
