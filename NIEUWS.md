@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 16-12-2026 om 07:54*
+*Laatst bijgewerkt: 16-12-2026 om 18:44*
 
 ---
 
@@ -8,17 +8,16 @@
 
 ### Laatste nieuws
 
-- [Woningkopers Lisse mogen niet klagen over Schiphol en bollenteelt](https://nos.nl/l/2644115)
-  > Wie een woning wil kopen in een nieuwbouwwijk in Lisse moet z'n mond houden over mogelijke gezondheidsschade door de bollenteelt of Schiphol.
-       ...
-- [Na jaren discussie gaat plan voor 'bijna gratis kinderopvang' naar de Tweede Kamer](https://nos.nl/l/2644112)
-  > Goedkopere kinderopvang komt vandaag een belangrijke stap dichterbij. Minister Aartsen (Werk en Participatie) stuurt zijn voorstel voor de wet die de...
-- [Vier gewonden bij brand in binnenstad Leeuwarden](https://nos.nl/l/2644109)
-  > Bij een brand in een appartementencomplex in Leeuwarden zijn vanochtend vroeg vier mensen gewond geraakt. Zo'n dertig omwonenden moesten tijdelijk...
-- [Meeste aan Oekraïne gegeven F-16's vliegen niet door gebrek aan onderhoud](https://nos.nl/l/2644107)
-  > Veruit de meeste F-16's die Nederland en Denemarken aan Oekraïne hebben gegeven, kunnen momenteel niet vliegen. Er is een grote achterstand in het...
-- [Wekdienst 16/12: Verdeelbesluit spreidingswet • Hoger beroep Erasmusschutter](https://nos.nl/l/2644106)
-  > Goedemorgen! Minister van den Brink van Asiel en Migratie komt met een besluit over de uitvoering van de spreidingswet en in Rotterdam doet het hof...
+- [Meer dan honderd schildpadden en hagedissen onderschept op vliegveld Brussel](https://nos.nl/l/2644229)
+  > Op het vliegveld van Brussel heeft de douane 85 schildpadden en 30 hagedissen in beslag genomen. De zeldzame reptielen zaten in de koffers van twee...
+- [Gestolen chips Nvidia teruggevonden na achtervolging gestolen vrachtwagen](https://nos.nl/l/2644212)
+  > De politie van Californië heeft in de buurt van Los Angeles gestolen chips van Nvidia gevonden. De chips hebben een waarde van meer dan 200 miljoen...
+- [Oekraïense krijgsgevangenen keren terug: 'Het was onmenselijk'](https://nos.nl/l/2644210)
+  > "Onze families wachten op ons", vertelt de Oekraïense ex-krijgsgevangene Vasyl Dymtsjr. "Nu zijn we terug. Sommigen heel, sommigen missen een...
+- [Griepgolf in Nederland eerder begonnen dan in voorgaande jaren](https://nos.nl/l/2644204)
+  > De griepgolf is in Nederland eerder begonnen dan in voorgaande jaren, meldt het Rijksinstituut voor Volksgezondheid en Milieu (RIVM). De afgelopen...
+- [Jaar voorwaardelijk voor Britse extreemrechtse activist na intimidatie journalisten](https://nos.nl/l/2644202)
+  > De Britse extreemrechtse activist Tommy Robinson (44) is veroordeeld tot een voorwaardelijke celstraf van een jaar. Hij kreeg de straf voor...
 
 ### Meest gelezen
 
@@ -28,16 +27,16 @@
 
 ### Laatste nieuws
 
-- [Voorlopig geen soa-tests in veel regio’s vanwege datalek](https://www.ad.nl/binnenland/voorlopig-geen-soa-tests-in-veel-regios-vanwege-datalek~a38ff799c/)
-  > In grote delen van het land kunnen mensen zich voorlopig niet laten testen op een seksueel overdraagbare aandoening (soa). De ggd’en hebben het...
-- [Onderzoek naar mogelijke sabotage: deel van waterstofleiding dat de Maasvlakte lamlegde opgegraven](https://www.ad.nl/rotterdam/onderzoek-naar-mogelijke-sabotage-deel-van-waterstofleiding-dat-de-maasvlakte-lamlegde-opgegraven~ab06f8057/)
-  > Specialisten van de Gasunie zijn woensdagochtend begonnen met het uitzagen van de mogelijk gesaboteerde waterstofleiding in de Rotterdamse haven....
-- [Kapotte ruiten na bekogeling spelersbus Barcelona voor bekerduel: ‘Bedankt voor het warme welkom’](https://www.ad.nl/voetbal/kapotte-ruiten-na-bekogeling-spelersbus-barcelona-voor-bekerduel-bedankt-voor-het-warme-welkom~ac14c140/)
-  > De selectie van FC Barcelona is dinsdagavond vijandig onthaald bij de Copa del Rey-wedstrijd tegen Real Zaragoza. De spelersbus werd door lokale...
-- [Veelbesproken Algerijnse boksster wint eerste duel als prof](https://www.ad.nl/andere-sporten/veelbesproken-algerijnse-boksster-wint-eerste-duel-als-prof~a4d715dd/)
-  > De Algerijnse olympisch kampioene boksen Imane Khelif heeft dinsdag in Parijs haar eerste duel als prof gewonnen. Ze heeft sinds het behalen van haar...
-- [Meghan deelt kersverse kerstkaart: eerste familiefoto sinds terugkeer VK](https://www.ad.nl/show/meghan-deelt-kersverse-kerstkaart-eerste-familiefoto-sinds-terugkeer-vk~a2634d3a/)
-  > Prins Harry en zijn gezin hebben een nieuwe familiefoto laten maken voor de jaarlijkse kerstkaart. Meghan deelt de foto op Instagram, waarop ze samen...
+- [Opsteker voor Feyenoord op slag van rust: Borges schiet schitterend raak tegen amateurclub GVVV](https://www.ad.nl/voetbal/opsteker-voor-feyenoord-op-slag-van-rust-borges-schiet-schitterend-raak-tegen-amateurclub-gvvv~a0165b40/)
+  > Feyenoord verkeert in diepe sportieve crisis. Dinsdag stapte Giovanni van Bronckhorst op. Vanavond moet er voor het eerst in elf wedstrijden weer...
+- [Nederlandse handbalsters strijdend ten onder tegen Duitsland en missen halve finales](https://www.ad.nl/andere-sporten/nederlandse-handbalsters-strijdend-ten-onder-tegen-duitsland-en-missen-halve-finales~a83a99b5/)
+  > De Nederlandse handbalsters zijn er niet in geslaagd de halve finales van het EK te bereiken. Ondanks een sterke eerste helft tegen Duitsland (16-14)...
+- [Josje neemt opnieuw afscheid van K3 en Johnny annuleert shows door slechte verkoop](https://www.ad.nl/show/josje-neemt-opnieuw-afscheid-van-k3-en-johnny-annuleert-shows-door-slechte-verkoop~a453d9f4b/)
+  > Korte updates van de sterren op sociale media: wij smullen ervan. In de rubriek Showbytes struint de showredactie het web voor je af voor de gekste,...
+- [Niet filmen, maar in het moment zijn: steeds meer artiesten weren de smartphone bij hun concerten](https://www.ad.nl/binnenland/niet-filmen-maar-in-het-moment-zijn-steeds-meer-artiesten-weren-de-smartphone-bij-hun-concerten~a994f0f4/)
+  > Steeds meer artiesten eisen dat het publiek de smartphone in de broekzak houdt. Waar vroeger talloze armen omhoog gingen om de show vast te leggen,...
+- [Deze sporters zien de lezers als Sportman en Sportvrouw van het jaar, maar wie gaat er straks met die prijs van door?](https://www.ad.nl/andere-sporten/deze-sporters-zien-de-lezers-als-sportman-en-sportvrouw-van-het-jaar-maar-wie-gaat-er-straks-met-die-prijs-van-door~a0432532/)
+  > Vanavond wordt bekend wie zich de beste Sportman en Sportvrouw van 2026 mogen noemen. Dan worden op het NOC*NSF Sportgala de winnaars bekengemaakt....
 
 ### Meest gelezen
 
@@ -47,16 +46,16 @@
 
 ### Laatste nieuws
 
-- [Bouwer Wessels Stevin neemt onderhoudsbedrijf Nok.5 over](https://fd.nl/bedrijfsleven/1622732/bouwbedrijf-wessels-stevin-neemt-onderhoudsbedrijf-nok-5-over)
-  > Nok.5 is een collectief van regionale onderhouds- en renovatiebedrijven met ongeveer tweeduizend medewerkers.
-- [Helft mkb-ondernemingen werd afgelopen jaar slachtoffer van fraude](https://fd.nl/bedrijfsleven/1622731/helft-mkb-ondernemingen-werd-afgelopen-jaar-slachtoffer-van-fraude)
-  > Het gemiddelde schadebedrag per fraudeslachtoffer bedroeg zo’n €18.000.
-- [Jetten spreekt Xi Jinping over handel en chips](https://fd.nl/politiek/1622730/jetten-spreekt-xi-jinping-over-handel-en-chips)
-  > De twee ontmoetten elkaar nog niet eerder. Jetten spreekt van ‘open dialoog’ met de Chinese president
-- [CBS: Nederland in 2070 voller, internationaler en grijzer](https://fd.nl/samenleving/1622729/cbs-nederland-in-2070-voller-internationaler-en-grijzer)
-  > De bevolkingsgroei komt vooral door migratie en doordat mensen langer leven.
-- [Vanaf €10.000 in AI-bedrijf Mistral: ING opent durfkapitaalfonds voor particulieren](https://fd.nl/financiele-markten/1622788/vanaf-10-000-in-ai-bedrijf-mistral-ing-opent-durfkapitaalfonds-voor-particulieren)
-  > Met partner EQT verstrekt ING zijn private wealth klanten directe toegang tot Europese groeibedrijven in AI, deeptech en zorg. De bank deelt mee in...
+- [Boskalis haalt contract binnen voor baggeren in de Elbe](https://fd.nl/bedrijfsleven/1622987/boskalis-haalt-contract-binnen-voor-baggeren-in-de-elbe)
+  > Bij de tweejarige overeenkomst zal Boskalis samenwerken met het Belgische DEME om de vaargeul bij Hamburg op de vereiste diepte te houden.
+- [Cyberbedrijven waarschuwen overheid: ‘We kunnen niet iedereen meer helpen’](https://fd.nl/tech-en-innovatie/1622886/cyberbedrijven-waarschuwen-politiek-den-haag-we-kunnen-niet-iedereen-meer-helpen)
+  > Niet alle slachtoffers van hacks kunnen meer rekenen op hulp. Bestaande klanten bijstaan ‘lukt nog net’, aldus Branchevereniging Cyberveilig...
+- [Winstplafond in de kinderopvang wisselend ontvangen](https://fd.nl/bedrijfsleven/1622747/winstplafond-in-de-kinderopvang-wisselend-ontvangen)
+  > De sector reageert verdeeld over de plannen om de toegestane winsten te beperken als de overheid meer kinderopvangkosten gaat betalen.
+- [Samsung verhoogt investeringen in chipfabrieken in VS naar $133 mrd](https://fd.nl/bedrijfsleven/1622883/samsung-verhoogt-investeringen-in-chipfabrieken-in-vs-naar-133-mrd)
+  > Zuid-Koreaanse geheugenchipfabrikant wil productie dichter bij grote Amerikaanse klanten brengen.
+- [Audi krijgt zijn fabriek in de VS, Volkswagen-bestuur akkoord](https://fd.nl/bedrijfsleven/1622984/audi-krijgt-zijn-fabriek-in-de-vs-volkswagen-bestuur-akkoord)
+  > De nieuwe vestiging in de staat Georgia moet de worstelende Zuid-Duitse dochter van VW Group betere resultaten opleveren.
 
 ### Meest gelezen
 
