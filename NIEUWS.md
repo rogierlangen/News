@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 17-12-2026 om 00:47*
+*Laatst bijgewerkt: 17-12-2026 om 06:57*
 
 ---
 
@@ -8,16 +8,16 @@
 
 ### Laatste nieuws
 
-- [Zweedse juf beboet voor het dichtplakken van monden van 6-jarige leerlingen](https://nos.nl/l/2644286)
-  > Een lerares in het basisonderwijs in de Zweedse stad Göteborg zat het duidelijk erg hoog toen zij overging tot een opmerkelijke stap: de 54-jarige...
-- [Voor verkrachting veroordeelde rij-instructeur weer opgepakt na nieuwe aangiftes](https://nos.nl/l/2644284)
-  > Een rij-instructeur uit Rhenen, die eind vorige maand al was veroordeeld tot drie jaar cel voor verkrachting en aanranding van leerlingen die les bij...
-- [Helft Nederlanders ervaart hybride oorlog, maar angstgevoel is 'gematigd'](https://nos.nl/l/2644274)
-  > Bijna de helft van de bevolking vindt dat Nederland betrokken is bij een oorlog zonder wapens. Er leeft oorlogsangst, maar die is relatief beperkt....
-- [Onderzoek Eurovisie Songfestival: fans maken zich grote zorgen over toekomst](https://nos.nl/l/2644270)
-  > Bijna acht op de tien songfestivalfans maken zich zorgen over de toekomst van het Eurovisie Songfestival. Ook wil een meerderheid meer openheid over...
-- [Kabinet brengt Belastingtelefoon met tegenzin onder bij clouddienst VS](https://nos.nl/l/2644267)
-  > De ICT-diensten die nodig zijn voor de Belastingtelefoon worden vanaf 2028 ondergebracht bij een Amerikaanse clouddienst. Staatssecretaris Eerenberg...
+- [Nederlanders bestellen fors minder bij Chinese webshops sinds hogere tarieven](https://nos.nl/l/2644294)
+  > Black Friday en Sinterklaas zijn achter de rug, dus het is nu tijd voor de kerstinkopen. Waar er tussen al die cadeautjes vroeger veel pakketten uit...
+- [Trump blokkeert wet die openbaarmaking Epstein-documenten verplicht](https://nos.nl/l/2644293)
+  > De Amerikaanse president Trump heeft zijn veto uitgesproken over een wet die hem dwingt meer informatie naar buiten te brengen over kindermisbruiker...
+- [Staatssecretaris Erkens wil verplichte elektrakeuring tegen stalbranden](https://nos.nl/l/2644290)
+  > Boeren moeten de elektrische installatie in hun stallen verplicht om de drie tot vijf jaar laten keuren. Dat heeft staatssecretaris Erkens van...
+- [Wekdienst 17/12: Schoonmakers staken in Utrecht • ECB neemt rentebesluit](https://nos.nl/l/2644289)
+  > Goedemorgen! In Utrecht is een landelijke actiedag van schoonmakers waar gestaakt wordt voor een betere cao en de Europese Centrale Bank neemt een...
+- [Tweede keer explosie in week tijd in centrum Schiedam, brandweer rukt uit](https://nos.nl/l/2644288)
+  > In een winkelstraat in het centrum van Schiedam is afgelopen nacht een explosie geweest, meldt de politie op sociale media. Dit gebeurde rond 03.00...
 
 ### Meest gelezen
 
@@ -27,16 +27,16 @@
 
 ### Laatste nieuws
 
-- [Rijksmuseum ontvangt scheking tekeningen Fiep Westendorp](https://www.ad.nl/binnenland/rijksmuseum-ontvangt-scheking-tekeningen-fiep-westendorp~ad00296c/)
-  > Het Rijksmuseum heeft 176 iconische tekeningen van illustrator Fiep Westendorp gekregen, waaronder de eerste versies van Jip en Janneke en tekeningen...
-- [AD Voetbalpodcast | Vanuit de trainerskamer van Hoek: ‘Tot de goal hadden we niet veel te duchten van AZ’](https://www.ad.nl/voetbal/ad-voetbalpodcast-vanuit-de-trainerskamer-van-hoek-tot-de-goal-hadden-we-niet-veel-te-duchten-van-az~a42af5cd9/)
-  > De AD Voetbalpodcast komt deze aflevering vanuit de trainerskamer van Hoek. De ploeg, getraind door oud-speler Gerard de Nooijer, speelde in de beker...
-- [WK darts is in volle gang! Bekijk het programma en wanneer alle Nederlanders in actie komen in eerste ronde](https://www.ad.nl/darts/wk-darts-is-in-volle-gang-bekijk-het-programma-en-wanneer-alle-nederlanders-in-actie-komen-in-eerste-ronde~a67d3fee/)
-  > Het WK darts in het Alexandra Palace in Londen is in volle gang. Op zondag 3 januari weten we wie zich de wereldkampioen van 2027 mag noemen. Pakt...
-- [Moeder en zus doodgestoken Abi (17) vragen om rust: ‘Ze willen de jongen begraven’](https://www.ad.nl/binnenland/moeder-en-zus-doodgestoken-abi-17-vragen-om-rust-ze-willen-de-jongen-begraven~a7627bfa/)
-  > De moeder en zus van de 17-jarige Abi, die maandag werd doodgestoken op het Da Vinci College in Dordrecht, willen de rust en ruimte krijgen om te...
-- [Matchwinner Quinten Timber loodst Crystal Palace naar halve finale League Cup](https://www.ad.nl/voetbal/matchwinner-quinten-timber-loodst-crystal-palace-naar-halve-finale-league-cup~a05450dc/)
-  > Quinten Timber heeft Crystal Palace woensdagavond met zijn eerste doelpunt voor de club aan een plek in de halve finale van de League Cup geholpen....
+- [Barend van Deelen voor de vijfde keer het Glazen Huis in: ‘Liever zeven dagen een 7 dan twee dagen een 9’](https://www.ad.nl/show/barend-van-deelen-voor-de-vijfde-keer-het-glazen-huis-in-liever-zeven-dagen-een-7-dan-twee-dagen-een-9~a14090a77/)
+  > Hij was er in 2023 al bij in Nijmegen, toen 3FM Serious Request succesvol ‘gereanimeerd’ werd. In Arnhem gaat Barend van Deelen voor de vijfde keer...
+- [Twee mannen opgepakt in Californië na diefstal van Nvidia-chips ter waarde van ruim 200 miljoen dollar](https://www.ad.nl/buitenland/twee-mannen-opgepakt-in-californie-na-diefstal-van-nvidia-chips-ter-waarde-van-ruim-200-miljoen-dollar~ab3f6e37/)
+  > In de Amerikaanse staat Californië zijn twee mannen opgepakt op verdenking van betrokkenheid bij de diefstal van opleggers met Nvidia-chips ter...
+- [Nederlanders kopen veel minder bij Chinese webshops: aantal bestellingen daalt 43 procent](https://www.ad.nl/economie/nederlanders-kopen-veel-minder-bij-chinese-webshops-aantal-bestellingen-daalt-43-procent~a72fa014/)
+  > Nederlandse consumenten hebben in het derde kwartaal van 2026 aanzienlijk minder aankopen gedaan bij Chinese webshops. Het aantal bestellingen daalde...
+- [Daniël Taihutu knipt mensen in nood gratis: ‘Zijn zus kwam me bedanken, hij had zich laten opnemen’](https://www.ad.nl/binnenland/daniel-taihutu-knipt-mensen-in-nood-gratis-zijn-zus-kwam-me-bedanken-hij-had-zich-laten-opnemen~a9370412/)
+  > Sommige mensen die bij Daniël Taihutu in de stoel zitten, hebben dagen niet goed geslapen. Anderen zijn aan het afkicken. En soms zit er een kind dat...
+- [‘Gelderland en Groningen genoemd als locatie voor kleine, moderne kerncentrales in 2040’](https://www.ad.nl/politiek/gelderland-en-groningen-genoemd-als-locatie-voor-kleine-moderne-kerncentrales-in-2040~a65c124e/)
+  > Zowel Gelderland als Groningen komen in aanmerking voor de bouw van kleinere, moderne kerncentrales. Dat meldt RTL Nieuws op basis van ingewijden. De...
 
 ### Meest gelezen
 
@@ -46,16 +46,16 @@
 
 ### Laatste nieuws
 
-- [Nederlanders kopen stuk minder bij Chinese webshops](https://fd.nl/bedrijfsleven/1622876/nederlanders-kopen-stuk-minder-bij-chinese-webshops)
-  > De aankopen bij winkels als Shein, AliExpress en Temu daalden in het derde kwartaal van 3,6 miljoen naar 2,1 miljoen.
-- [Recht op een betere overheid? De overheid verdient – zeker met oudjaar – betere burgers](https://fd.nl/opinie/1622523/overheid-verdient-betere-burgers-met-oudjaar)
-  > Vorig jaar raakte 112 overbelast door 1450 telefoontjes per kwartier. Maar vuurwerkminnende burgers zullen ook nu niet kritisch naar hun eigen...
-- [Elk nadeel…](https://fd.nl/opinie/1622989/elk-nadeel)
-  > Bij de bouw en ontwikkeling van AI hobbelde Europa achteraan. Maar die zwakte kan nu een voordeel worden.
-- [Een glasvezelnetwerk in flat hoort straks bij het gebouw in plaats van de aanbieders](https://fd.nl/opinie/1622888/glasvezelnetwerk-in-flat-hoort-straks-bij-het-gebouw)
-  > In nieuwe appartementengebouwen zouden de kabels voor supersnel internet niet van verschillende aanbieders moeten komen. Een centraal netwerk zorgt...
-- [Overheid neemt gouden aandeel in dronesoftwaremaker Intelic](https://fd.nl/bedrijfsleven/1622748/overheid-neemt-gouden-aandeel-in-dronesoftwaremaker-intelic)
-  > Het onderwerp staat vrijdag op de agenda van de laatste ministerraad van het jaar, zo bevestigen meerdere bronnen op voorwaarde van anonimiteit.
+- [Trump houdt wet voor vrijgave Epstein-documenten op het nippertje tegen](https://fd.nl/politiek/1623007/trump-houdt-wet-voor-vrijgave-epstein-documenten-op-het-nippertje-tegen)
+  > Twintig minuten voordat de wet van kracht zou gaan worden, hield Trump de ‘Epstein Files Transparency Act II’ tegen.
+- [CBS: Werkloosheid stijgt in november naar 4,2%](https://fd.nl/samenleving/1622917/cbs-werkloosheid-stijgt-in-november-naar-4-2)
+  > Afgelopen maand telde Nederland 425.000 werklozen. Dat meldt het Centraal Bureau voor de Statistiek (CBS).
+- [Live: Beleggers duiken weer op techaandelen](https://fd.nl/financiele-markten/1623006/live-beleggers-duiken-weer-op-techaandelen)
+  > Allerlei chipdeals, én Donald Trump, zorgen voor optimisme. De vraag is hoe lang dit aanhoudt. Europese en Amerikaanse  futurecontracten staan in...
+- [Meerderheid in zicht voor stikstofwet: ‘eerste’ maar ‘belangrijke’ stap](https://fd.nl/politiek/1622916/meerderheid-in-zicht-voor-stikstofwet-eerste-maar-belangrijke-stap)
+  > Voor de kerstvakantie lijkt het minderheidskabinet een belangrijke stikstofwet door de Tweede Kamer te loodsen. De wet heeft een symbolische...
+- [Rabo-topman Decraene: ‘Nederland moet oppassen niet rijk te sterven’](https://fd.nl/bedrijfsleven/1620485/rabo-topman-decraene-nederland-moet-oppassen-niet-rijk-te-sterven)
+  > De eerste buitenlander aan het hoofd van Rabobank, de Belg Stefaan Decraene, vindt het hoog tijd dat de Hollanders de handen uit de mouwen steken en...
 
 ### Meest gelezen
 
