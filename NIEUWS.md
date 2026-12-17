@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 17-12-2026 om 06:57*
+*Laatst bijgewerkt: 17-12-2026 om 14:09*
 
 ---
 
@@ -8,16 +8,16 @@
 
 ### Laatste nieuws
 
-- [Nederlanders bestellen fors minder bij Chinese webshops sinds hogere tarieven](https://nos.nl/l/2644294)
-  > Black Friday en Sinterklaas zijn achter de rug, dus het is nu tijd voor de kerstinkopen. Waar er tussen al die cadeautjes vroeger veel pakketten uit...
-- [Trump blokkeert wet die openbaarmaking Epstein-documenten verplicht](https://nos.nl/l/2644293)
-  > De Amerikaanse president Trump heeft zijn veto uitgesproken over een wet die hem dwingt meer informatie naar buiten te brengen over kindermisbruiker...
-- [Staatssecretaris Erkens wil verplichte elektrakeuring tegen stalbranden](https://nos.nl/l/2644290)
-  > Boeren moeten de elektrische installatie in hun stallen verplicht om de drie tot vijf jaar laten keuren. Dat heeft staatssecretaris Erkens van...
-- [Wekdienst 17/12: Schoonmakers staken in Utrecht • ECB neemt rentebesluit](https://nos.nl/l/2644289)
-  > Goedemorgen! In Utrecht is een landelijke actiedag van schoonmakers waar gestaakt wordt voor een betere cao en de Europese Centrale Bank neemt een...
-- [Tweede keer explosie in week tijd in centrum Schiedam, brandweer rukt uit](https://nos.nl/l/2644288)
-  > In een winkelstraat in het centrum van Schiedam is afgelopen nacht een explosie geweest, meldt de politie op sociale media. Dit gebeurde rond 03.00...
+- [Onderzoekers zien wel meerwaarde van 13-wekenecho bij zwangeren](https://nos.nl/l/2644359)
+  > Hoewel minister Hermans van Volksgezondheid recentelijk heeft besloten de 13-wekenecho af te schaffen, blijkt nu uit onderzoek van Amsterdam UMC dat...
+- [Medewerkers waterzuivering ziek na dumping chemische stof, twee mannen opgepakt](https://nos.nl/l/2644356)
+  > Verschillende medewerkers van de rioolwaterzuiveringsinstallatie in Oostburg (Zeeuws-Vlaanderen) zijn ziek geworden, nadat een chemische stof was...
+- [ECB verhoogt opnieuw de rente, inflatie nog altijd niet onder controle](https://nos.nl/l/2644353)
+  > De Europese Centrale Bank (ECB) grijpt verder in om de hoge prijsstijgingen in de Eurozone tegen te gaan. Dat gebeurt door de rente opnieuw te...
+- [Kabinet wil af van m/v/x op nieuwe identiteitskaarten](https://nos.nl/l/2644346)
+  > Over een paar jaar komt er geen m/v/x meer op je identiteitskaart. Dat schrijft staatssecretaris Van der Burg van Binnenlandse Zaken aan de Tweede...
+- [Speciale politieteams mogen nieuw luchtdrukwapen gebruiken bij jaarwisseling](https://nos.nl/l/2644341)
+  > Speciale politieteams die bij de jaarwisseling klaarstaan op verschillende plekken mogen een nieuw luchtdrukwapen gebruiken. Minister Van Weel van...
 
 ### Meest gelezen
 
@@ -27,16 +27,16 @@
 
 ### Laatste nieuws
 
-- [Barend van Deelen voor de vijfde keer het Glazen Huis in: ‘Liever zeven dagen een 7 dan twee dagen een 9’](https://www.ad.nl/show/barend-van-deelen-voor-de-vijfde-keer-het-glazen-huis-in-liever-zeven-dagen-een-7-dan-twee-dagen-een-9~a14090a77/)
-  > Hij was er in 2023 al bij in Nijmegen, toen 3FM Serious Request succesvol ‘gereanimeerd’ werd. In Arnhem gaat Barend van Deelen voor de vijfde keer...
-- [Twee mannen opgepakt in Californië na diefstal van Nvidia-chips ter waarde van ruim 200 miljoen dollar](https://www.ad.nl/buitenland/twee-mannen-opgepakt-in-californie-na-diefstal-van-nvidia-chips-ter-waarde-van-ruim-200-miljoen-dollar~ab3f6e37/)
-  > In de Amerikaanse staat Californië zijn twee mannen opgepakt op verdenking van betrokkenheid bij de diefstal van opleggers met Nvidia-chips ter...
-- [Nederlanders kopen veel minder bij Chinese webshops: aantal bestellingen daalt 43 procent](https://www.ad.nl/economie/nederlanders-kopen-veel-minder-bij-chinese-webshops-aantal-bestellingen-daalt-43-procent~a72fa014/)
-  > Nederlandse consumenten hebben in het derde kwartaal van 2026 aanzienlijk minder aankopen gedaan bij Chinese webshops. Het aantal bestellingen daalde...
-- [Daniël Taihutu knipt mensen in nood gratis: ‘Zijn zus kwam me bedanken, hij had zich laten opnemen’](https://www.ad.nl/binnenland/daniel-taihutu-knipt-mensen-in-nood-gratis-zijn-zus-kwam-me-bedanken-hij-had-zich-laten-opnemen~a9370412/)
-  > Sommige mensen die bij Daniël Taihutu in de stoel zitten, hebben dagen niet goed geslapen. Anderen zijn aan het afkicken. En soms zit er een kind dat...
-- [‘Gelderland en Groningen genoemd als locatie voor kleine, moderne kerncentrales in 2040’](https://www.ad.nl/politiek/gelderland-en-groningen-genoemd-als-locatie-voor-kleine-moderne-kerncentrales-in-2040~a65c124e/)
-  > Zowel Gelderland als Groningen komen in aanmerking voor de bouw van kleinere, moderne kerncentrales. Dat meldt RTL Nieuws op basis van ingewijden. De...
+- [‘Drievoudig wereldkampioen en ex-renner Rabobank Oscar Freire aangehouden na aanvallen ex-vrouw’](https://www.ad.nl/wielrennen/drievoudig-wereldkampioen-en-ex-renner-rabobank-oscar-freire-aangehouden-na-aanvallen-ex-vrouw~a4cc7e52/)
+  > Oud-wielrenner Óscar Freire is aangehouden voor het aanvallen van zijn ex-vrouw en een man bij het huis van zijn ex. Dat schrijven Spaanse media...
+- [Inkomen van veel boeren fors gedaald, vooral bij varkens- en melkveehouders](https://www.ad.nl/binnenland/inkomen-van-veel-boeren-fors-gedaald-vooral-bij-varkens-en-melkveehouders~ad62aea9/)
+  > Het inkomen van veel Nederlandse boeren en tuinders is dit jaar fors gedaald. Dat blijkt uit een eerste raming van het Centraal Bureau voor de...
+- [Kaasboer Lucas (20) gaat na bijzondere vraag van klant de hele wereld over: 40 miljoen views](https://www.ad.nl/binnenland/kaasboer-lucas-20-gaat-na-bijzondere-vraag-van-klant-de-hele-wereld-over-40-miljoen-views~a908783c/)
+  > Vanuit het niets gaat de 20-jarige kaasverkoper Lucas Bijl de wereld over. Een video op Instagram waarin iemand de Driebruggenaar om lekkere kaas...
+- [Nederlands onderonsje in voorprogramma Jake Paul: Alistair Overeem krijgt last-minute nieuwe tegenstander](https://www.ad.nl/vechtsport/nederlands-onderonsje-in-voorprogramma-jake-paul-alistair-overeem-krijgt-last-minute-nieuwe-tegenstander~a38a77a8/)
+  > Er komt een Nederlands onderonsje in het voorprogramma van het gevecht van Jake Paul en Cédric Doumbé op kerstavond. Alistair Overeem neemt het in de...
+- [Verkleed als kerstman hoort Erling Haaland lastige wens van jonge United-fan: ‘Denk je dat Haaland dat zou doen?’](https://www.ad.nl/voetbal/verkleed-als-kerstman-hoort-erling-haaland-lastige-wens-van-jonge-united-fan-denk-je-dat-haaland-dat-zou-doen~a4578702/)
+  > Erling Haaland verraste enkele jonge voetbalfans door zich te verkleden als de kerstman. Al wist de topspits van Manchester City toch even niet wat...
 
 ### Meest gelezen
 
@@ -46,16 +46,16 @@
 
 ### Laatste nieuws
 
-- [Trump houdt wet voor vrijgave Epstein-documenten op het nippertje tegen](https://fd.nl/politiek/1623007/trump-houdt-wet-voor-vrijgave-epstein-documenten-op-het-nippertje-tegen)
-  > Twintig minuten voordat de wet van kracht zou gaan worden, hield Trump de ‘Epstein Files Transparency Act II’ tegen.
-- [CBS: Werkloosheid stijgt in november naar 4,2%](https://fd.nl/samenleving/1622917/cbs-werkloosheid-stijgt-in-november-naar-4-2)
-  > Afgelopen maand telde Nederland 425.000 werklozen. Dat meldt het Centraal Bureau voor de Statistiek (CBS).
-- [Live: Beleggers duiken weer op techaandelen](https://fd.nl/financiele-markten/1623006/live-beleggers-duiken-weer-op-techaandelen)
-  > Allerlei chipdeals, én Donald Trump, zorgen voor optimisme. De vraag is hoe lang dit aanhoudt. Europese en Amerikaanse  futurecontracten staan in...
-- [Meerderheid in zicht voor stikstofwet: ‘eerste’ maar ‘belangrijke’ stap](https://fd.nl/politiek/1622916/meerderheid-in-zicht-voor-stikstofwet-eerste-maar-belangrijke-stap)
-  > Voor de kerstvakantie lijkt het minderheidskabinet een belangrijke stikstofwet door de Tweede Kamer te loodsen. De wet heeft een symbolische...
-- [Rabo-topman Decraene: ‘Nederland moet oppassen niet rijk te sterven’](https://fd.nl/bedrijfsleven/1620485/rabo-topman-decraene-nederland-moet-oppassen-niet-rijk-te-sterven)
-  > De eerste buitenlander aan het hoofd van Rabobank, de Belg Stefaan Decraene, vindt het hoog tijd dat de Hollanders de handen uit de mouwen steken en...
+- [‘Humanwashing’: bedrijven pronken met handwerk in AI-tijdperk](https://fd.nl/bedrijfsleven/1623088/humanwashing-bedrijven-pronken-met-handwerk-in-ai-tijdperk)
+  > Op sociale media kreeg een kerstvideo van Dior veel kritiek wegens ‘humanwashing’. Wat houdt dat in en waar komt deze discussie vandaan?
+- [Omstreden Match Act schuift hoogstwaarschijnlijk door naar 2027](https://fd.nl/bedrijfsleven/1623198/omstreden-match-act-schuift-hoogstwaarschijnlijk-door-naar-2027)
+  > De wet, die de export van ASML-machines naar China zal beperken, strandde opnieuw in Huis van Afgevaardigden. Gesteggel over andere punten in een...
+- [Mysterie: de grote remedie tegen miserie](https://fd.nl/samenleving/1622798/mysterie-de-grote-remedie-tegen-miserie)
+  > In onze tijd ontbreekt iets wat de lelijkheid van de wereld maskeert en ons transporteert naar een oudere, magischere plek, stelt Joris van Os vast.
+- [ECB verhoogt rente naar 2,75%](https://fd.nl/financiele-markten/1623189/ecb-verhoogt-rente-naar-2-75)
+  > De centrale bank rekent erop dat hogere inflatie langer dan verwacht aanhoudt. Ook in 2027 komt die boven de 3% uit.
+- [Bank of England ziet verrassend af van renteverhoging](https://fd.nl/financiele-markten/1623082/bank-of-england-ziet-verrassend-af-van-renteverhoging)
+  > Het Britse pond verliest een half procent ten opzichte van de euro na keuze om de Britse rente ongewijzigd te houden op 4%.
 
 ### Meest gelezen
 
