@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 17-12-2026 om 23:26*
+*Laatst bijgewerkt: 18-12-2026 om 04:40*
 
 ---
 
@@ -8,16 +8,16 @@
 
 ### Laatste nieuws
 
-- [Geen steun in Kamer om Palestijnse jongen (6) voor ingreep naar Nederland te halen](https://nos.nl/l/2644432)
+- [Bronnen in VS zeggen dat leiders Cuba weg willen, Cuba hamert juist op defensie](https://nos.nl/l/2644438)
+  > Cubaanse leiders hebben de Amerikaanse regering benaderd voor hulp bij hun vertrek uit Cuba, schrijft persbureau AFP op basis van een Amerikaanse...
+- [Moskeebestuur stelt bouwceremonie in Enschede uit om aangekondigde demonstraties](https://nos.nl/l/2644437)
+  > Wat na jarenlang politiek gesteggel een feestelijke dag had moeten worden voor de islamitische gemeenschap in Enschede, draait uit op een...
+- [Tweede Kamer stemt voor inkomensafhankelijke bijdrage voor hulp aan huis](https://nos.nl/l/2644436)
+  > Honderdduizenden mensen die thuis ondersteuning krijgen gaan daar na volgend jaar waarschijnlijk fors meer voor betalen. De Tweede Kamer heeft...
+- [Geen Kamersteun om Palestijnse jongen (6) voor ingreep naar Nederland te halen](https://nos.nl/l/2644432)
   > Een voorstel van de SP om meer te doen om de 6-jarige Ghaith uit Gaza naar Nederland te halen voor medische hulp heeft in de Tweede Kamer geen...
 - [Miljoenen Nigerianen zonder stroom door landelijke stroomuitval](https://nos.nl/l/2644425)
   > Een groot deel van Nigeria heeft voor de tweede dag op rij te maken met een landelijke stroomuitval. Daardoor zitten miljoenen Nigerianen zonder...
-- [Eerste stikstofwet aangenomen door Tweede Kamer na debat van ruim 16 uur](https://nos.nl/l/2644424)
-  > De eerste stikstofwet van het kabinet is vlak voor de kerstvakantie nog door de Tweede Kamer gekomen, na een pittig debat van in totaal meer dan...
-- [Sicilië geeft jongeren 500 euro per maand om te voorkomen dat ze het eiland verlaten](https://nos.nl/l/2644423)
-  > Jongeren op het Italiaanse eiland Sicilië krijgen 500 euro als ze ervoor kiezen te blijven. Die maatregel hebben lokale autoriteiten genomen om een...
-- [Elf gewonden door ongeluk met paardenkoets in Oostenrijk](https://nos.nl/l/2644420)
-  > Bij een ongeluk met een paardenkoets in de Oostenrijkse provincie Tirol zijn elf mensen gewond geraakt. Onder de gewonden zijn een baby van 10...
 
 ### Meest gelezen
 
@@ -27,16 +27,16 @@
 
 ### Laatste nieuws
 
-- [AD Voetbalpodcast | ‘Ajax heeft de obsessie met Getafe in stand gehouden op basis van een wedstrijd zes jaar geleden’](https://www.ad.nl/voetbal/ad-voetbalpodcast-ajax-heeft-de-obsessie-met-getafe-in-stand-gehouden-op-basis-van-een-wedstrijd-zes-jaar-geleden~a42af5cd9/)
-  > FC Twente en Ajax waren al door de Conference League. De laatste speelronde bepaalde dat FC Twente een tussenronde kan overslaan en Ajax niet.
-- [Speelschema WK darts | Bekijk hier het programma van de eerste en tweede ronde in Ally Pally](https://www.ad.nl/darts/speelschema-wk-darts-bekijk-hier-het-programma-van-de-eerste-en-tweede-ronde-in-ally-pally~a67d3fee/)
-  > Het WK darts in het Alexandra Palace in Londen is in volle gang. Op zondag 3 januari weten we wie zich de wereldkampioen van 2027 mag noemen. Pakt...
-- [Eerbetoon aan overleden Spaanse spits Jesus de Miguel bij beladen bekerduel, Ajax-huurling trefzeker](https://www.ad.nl/voetbal/eerbetoon-aan-overleden-spaanse-spits-jesus-de-miguel-bij-beladen-bekerduel-ajax-huurling-trefzeker~a0ec1d4f/)
-  > Een beladen wedstrijd in de Spaanse Copa Del Rey: Tenerife en FC Andorra stonden tegenover elkaar. Bij de wedstrijd tussen die clubs eerder dit...
-- [Denzel Dumfries maakt eerste goal voor Real Madrid en draagt bij aan zuinige bekerzege op vierdeklasser](https://www.ad.nl/voetbal/denzel-dumfries-maakt-eerste-goal-voor-real-madrid-en-draagt-bij-aan-zuinige-bekerzege-op-vierdeklasser~a786afd8/)
-  > Het ging niet vanzelf, maar Real Madrid is een ronde verder gekomen in de Spaanse beker. Tegen Real Ávila, een club die uitkomt op het vierde niveau...
-- [Zoontje van Roxeanne Hazes is een echte kerstbink en Gerard Joling heeft nieuwe ‘toppers’](https://www.ad.nl/show/zoontje-van-roxeanne-hazes-is-een-echte-kerstbink-en-gerard-joling-heeft-nieuwe-toppers~a453d9f4b/)
-  > Korte updates van de sterren op sociale media: wij smullen ervan. In de rubriek Showbytes struint de showredactie het web voor je af voor de gekste,...
+- [Robert Pattinson wordt ‘rocksterachtige’ James Bond, zegt regisseur Denis Villeneuve](https://www.ad.nl/show/robert-pattinson-wordt-rocksterachtige-james-bond-zegt-regisseur-denis-villeneuve~a9e7e4a9/)
+  > Robert Pattinson wordt volgens regisseur Denis Villeneuve een rocksterachtige James Bond. „Hij zal iemand zijn met een enorme uitstraling, iemand met...
+- [Hartverwarmend: schaapje Benny houdt verweesde babyneushoorn Newari gezelschap](https://www.ad.nl/buitenland/hartverwarmend-schaapje-benny-houdt-verweesde-babyneushoorn-newari-gezelschap~af7c85c7/)
+  > Babyneushoorn Newari verloor na tweeënhalf maanden haar moeder. De Franse dierentuin waar ze verblijft, zette daarom tijdelijk schaapje Benny bij...
+- [Paul (61) en zijn vrouw zijn vaak op pad met hun Rover: ‘Een auto om samen van te genieten’](https://www.ad.nl/auto/paul-61-en-zijn-vrouw-zijn-vaak-op-pad-met-hun-rover-een-auto-om-samen-van-te-genieten~a62e06ff/)
+  > Een auto om samen van te genieten, dat is de Rover P5b van Paul Schimmel (61) uit Nijkerk en zijn vrouw. Samen gaan ze dan ook regelmatig op pad met...
+- [Collega’s over Rob Trip: ‘De hele wereld kon achter hem instorten, maar hij bleef gewoon rustig’](https://www.ad.nl/show/collegas-over-rob-trip-de-hele-wereld-kon-achter-hem-instorten-maar-hij-bleef-gewoon-rustig~a31370173/)
+  > Beheerst, intelligent, betrouwbaar én verantwoordelijk voor het toegankelijker maken van het NOS Achtuurjournaal. Anchor Rob Trip neemt vrijdag...
+- [Iran: vier olietankers op mijnen gevaren in Straat van Hormuz](https://www.ad.nl/buitenland/liveblog-oorlog-midden-oosten~ac528ac3/)
+  > Vier olietankers zijn donderdag in de Straat van Hormuz op zeemijnen gevaren, meldt de Iraanse Revolutionaire Garde volgens staatspersbureau IRNA. De...
 
 ### Meest gelezen
 
@@ -46,16 +46,16 @@
 
 ### Laatste nieuws
 
-- [Chips zorgen voor knalgroene dag op Amerikaanse beurzen](https://fd.nl/financiele-markten/1623236/chips-zorgen-voor-knalgroene-dag-op-amerikaanse-beurzen)
-  > Op de dag dat handelsminister Howard Lutnick op de pijnbank werd gelegd vanwege de manier waarop hij is omgegaan met de export van Nvidia-chips naar...
-- [IHC Defence gaat landingsvaartuigen bouwen voor het Korps Mariniers](https://fd.nl/bedrijfsleven/1623205/ihc-defence-gaat-landingsvaartuigen-bouwen-voor-het-korps-mariniers)
-  > Tot dusver was scheepsbouwer Damen uit Gorinchem de enige werf in Nederland die zelfstandig marineschepen bouwt.
-- [Amerikaanse handelsminister Lutnick onder vuur bij hoorzitting chipsmokkel Nvidia](https://fd.nl/politiek/1623107/amerikaanse-handelsminister-lutnick-onder-vuur-bij-hoorzitting-chipsmokkel-nvidia)
-  > De minister moest zich donderdag verantwoorden voor het Nvidia-schandaal. Hij wees vooral naar andere kabinetsleden.
-- [Box 3: einde van de begrotingsdiscipline](https://fd.nl/opinie/1623195/box-3-einde-van-de-begrotingsdiscipline)
-  > Het kon wel: nog voor het einde van het jaar de vermogensbelasting verbouwen. Maar de schade is te groot.
-- [VS blokkeren toegang Chinese auto’s tot de Amerikaanse markt](https://fd.nl/politiek/1623113/vs-blokkeren-toegang-chinese-autos-tot-de-amerikaanse-markt)
-  > De Amerikaanse markt was al lastig voor Chinese producenten, onder meer vanwege een bestaande importheffing van 100% op Chinese elektrische auto’s.
+- [Monsterboete voor ‘verslavend’ TikTok](https://fd.nl/economie/1623202/monsterboete-voor-verslavend-tiktok)
+  > Vandaag in Dagkoers: TikTok krijgt megaboete van Brussel, het COA was bakken met geld kwijt voor slechte opvang op een tennisbaan & ASML kan nog even...
+- [Drachten en Heerenveen](https://fd.nl/opinie/1623100/drachten-en-heerenveen)
+  > Leuk hoor, de Brainport. Maar de gemiddelde regio kan wellicht meer leren van het boomende Friesland, denkt columnist Mathijs Bouman.
+- [Waarom journalisten links zijn](https://fd.nl/opinie/1623095/waarom-journalisten-links-zijn)
+  > De staatsomroep een links clubhuis? Aan de talkshowtafel schuift radicaal-links (SP, PvdD, Denk) zelden aan naast BBB of Raymond Mens, schrijft...
+- [Europees arrest scheelt miljoenen aan btw voor projectontwikkelaars](https://fd.nl/bedrijfsleven/1623093/europees-arrest-scheelt-miljoenen-aan-btw-voor-projectontwikkelaars)
+  > Kortstondige verhuur van nieuwe huurwoningen vrijwaart projectontwikkelaar van btw-afdracht bij verkoop, oordeelt het Europees Gerecht.
+- [Personalia vrijdag 18 december](https://fd.nl/bedrijfsleven/1623079/personalia-vrijdag-18-december)
+  > Nieuwe baan? Mail personalia@fd.nl, met een foto in hoge resolutie en een functieomschrijving in het Nederlands.
 
 ### Meest gelezen
 
