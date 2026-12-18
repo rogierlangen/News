@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 18-12-2026 om 10:59*
+*Laatst bijgewerkt: 18-12-2026 om 16:42*
 
 ---
 
@@ -8,17 +8,16 @@
 
 ### Laatste nieuws
 
-- [Militairen verdacht van rol bij brand na ontspoord feest met konijnenpakken](https://nos.nl/l/2644486)
-  > Justitie verdenkt twee militairen van betrokkenheid bij een grote brand die eind 2024 woedde op een kazerne in Wezep, Gelderland. Dat blijkt uit een...
-- [Economie trekt zich weinig aan van energiecrisis: hogere groei dan verwacht](https://nos.nl/l/2644485)
-  > De prijzen blijven maar hard doorstijgen en de politieke onzekerheid houdt aan, in binnen- en buitenland. Maar toch doet de economie het een stuk...
-- [Advies aan Hoge Raad: Shell hoeft niet verplicht uitstoot terug te dringen](https://nos.nl/l/2644484)
-  > Shell is verplicht om de CO2-uitstoot te verminderen, maar de rechter hoeft geen bindend percentage op te leggen. Dat adviseren de advocaat-generaal...
-- [Politie kijkt mee in verkoopgroepen en vindt honderden kilo's vuurwerk in Twente](https://nos.nl/l/2644476)
-  > De politie in Twente heeft 776 kilo illegaal vuurwerk in beslag genomen na een maandenlang online onderzoek naar kopers van verboden vuurwerk. Via...
-- [Baggeraar Boskalis vertrekt na 116 jaar uit Nederland](https://nos.nl/l/2644474)
-  > Baggerbedrijf Boskalis vertrekt uit Nederland. Dat is te lezen in de Staatscourant. Het bedrijf verplaatst het hoofdkantoor naar Luxemburg.
-       ...
+- [Stilgezette roltrappen op zes stations blijven tot zeker eind januari buiten gebruik](https://nos.nl/l/2644539)
+  > Tientallen roltrappen op zes treinstations in Nederland staan de komende weken nog stil. Dat meldt ProRail. De roltrappen werden de afgelopen weken...
+- [Serious Request van start in Arnhem: 3FM-dj's sluiten zich voor een week op](https://nos.nl/l/2644535)
+  > De 3FM-dj's Nellie Benner (PowNed), Wijnand Speelman (KRO-NCRV) en Barend van Deelen (PowNed) hebben zich zojuist laten opsluiten in het Glazen Huis...
+- [Moeder en zus van Bolle Jos schuldig aan witwassen, maar hoeven niet de cel in](https://nos.nl/l/2644529)
+  > De moeder en zus van de voortvluchtige crimineel Jos Leijdekkers, ook wel bekend als Bolle Jos, zijn schuldig bevonden aan witwassen, maar hoeven...
+- [Jetten over vertrek baggerbedrijf Boskalis: politiek heeft te lang te weinig gedaan](https://nos.nl/l/2644528)
+  > De aankondiging van Boskalis vandaag is een "wake-upcall". Dat zei premier Jetten in zijn laatste wekelijkse persconferentie van dit jaar. Het...
+- [Vanaf vandaag nieuwe 'dienstregeling' NPO-zenders: 'Even zoeken waar je moet zijn'](https://nos.nl/l/2644526)
+  > Het zal even wennen zijn voor kijkers van de publieke omroep: vanaf vandaag is de programma-indeling van zenders NPO1, NPO2 en NPO3 veranderd. Het...
 
 ### Meest gelezen
 
@@ -28,16 +27,16 @@
 
 ### Laatste nieuws
 
-- [Justin Timberlake zegt dat hij als peuter is misbruikt: ‘Sterk gevoel van verdriet’](https://www.ad.nl/show/justin-timberlake-zegt-dat-hij-als-peuter-is-misbruikt-sterk-gevoel-van-verdriet~a457b2d6/)
-  > Justin Timberlake zegt dat hij als kind is misbruikt. Dat vertelt de zanger in zijn nieuwe documentaireserie Timberlake, die sinds deze maand te zien...
-- [Verdachte (15) van mishandeling van Chinese kok ‘Jacky’ in New Yorkse metro onder voorwaarden vrij](https://www.ad.nl/buitenland/verdachte-15-van-mishandeling-van-chinese-kok-jacky-in-new-yorkse-metro-onder-voorwaarden-vrij~abd183a2/)
-  > Een van de drie verdachten van de fatale mishandeling van ‘Jacky’ Jie Cai Liang in de metro van New York is vrijgelaten. Het 15-jarige meisje mag...
-- [Onrust bij Ferrari houdt aan: na teambaas vertrekt ook volgende kopstuk](https://www.ad.nl/formule-1/onrust-bij-ferrari-houdt-aan-na-teambaas-vertrekt-ook-volgende-kopstuk~a80427c7/)
-  > Na het vertrek van teambaas Frédéric Vasseur is ook het volgende kopstuk vertrokken bij Ferrari. Engineer Matteo Togninalli moet ook weg bij het...
-- [Nederlandse economie blijft verrassen: meer groei, meer belastinginkomsten](https://www.ad.nl/economie/nederlandse-economie-blijft-verrassen-meer-groei-meer-belastinginkomsten~a819cac0/)
-  > De groei van onze economie blijft vriend en vijand verbazen. De Nederlandsche Bank (DNB) stelt de ramingen voor komend jaar opnieuw naar boven bij....
-- [Letschert dreigt 1,2 miljard te moeten inleveren, Hermans haalt haar bezuinigingen niet en Heinen zit klem](https://www.ad.nl/politiek/letschert-dreigt-1-2-miljard-te-moeten-inleveren-hermans-haalt-haar-bezuinigingen-niet-en-heinen-zit-klem~a2b77523/)
-  > Het kabinet gaat met reces. Een paar weken geleden was het nog de vraag of de ministersploeg de kerst wel zou halen, maar de dreiging van een...
+- [Een jaar van crisisberaad voor het kabinet-Jetten, maar ook van deze doorbraken](https://www.ad.nl/politiek/een-jaar-van-crisisberaad-voor-het-kabinet-jetten-maar-ook-van-deze-doorbraken~a00d98f9/)
+  > Het kabinet Jetten had het begin dit jaar zo beloofd: de politiek moest weer saai worden. Maar saai werd het allerminst.
+- [Duits parlement onderzoekt of verbod op extreemrechtse partij AfD mogelijk is](https://www.ad.nl/buitenland/duits-parlement-onderzoekt-of-verbod-op-extreemrechtse-partij-afd-mogelijk-is~a9c13b02/)
+  > De Bondsraad, de vertegenwoordiging van de Duitse deelstaten op federaal niveau, heeft vrijdag ingestemd met de oprichting van een werkgroep die moet...
+- [Hollands glorie Boskalis legde tropische eilanden aan en trok gestrand schip uit Suezkanaal](https://www.ad.nl/binnenland/hollands-glorie-boskalis-legde-tropische-eilanden-aan-en-trok-gestrand-schip-uit-suezkanaal~ab68aa6e/)
+  > Het is Hollands glorie in optima forma, die zijn rood-wit-blauwe vlag aan de wilgen hangt. Boskalis: Omzet 4,5 miljard euro, winst in het afgelopen...
+- [Ex-wereldkampioen Peter Wright uitgeschakeld door Engels talent, Ryan Joyce voltooit knappe comeback](https://www.ad.nl/darts/ex-wereldkampioen-peter-wright-uitgeschakeld-door-engels-talent-ryan-joyce-voltooit-knappe-comeback~a4f2281f/)
+  > Peter Wright is uitgeschakeld op het WK darts. De excentrieke Schot, die in het verleden twee keer wereldkampioen werd (in 2020 en 2022), verloor in...
+- [Theo Janssen wordt toch geen trainer van Vitesse, Duitse coach in onzekerheid over toekomst](https://www.ad.nl/voetbal/theo-janssen-wordt-toch-geen-trainer-van-vitesse-duitse-coach-in-onzekerheid-over-toekomst~adeec88d/)
+  > Theo Janssen wordt toch geen trainer van Vitesse. De Arnhemse club was al ver in de gesprekken met de oud-middenvelder, die samen met Tim Cornelisse...
 
 ### Meest gelezen
 
@@ -47,16 +46,16 @@
 
 ### Laatste nieuws
 
-- [Argentinië belandt in recessie aan vooravond van verkiezingsjaar](https://fd.nl/economie/1623141/argentinie-belandt-in-recessie-aan-vooravond-van-verkiezingsjaar)
-  > De krimp is een tegenvaller voor de libertaire econoom Javier Milei, die in oktober herkozen wil worden als president. De regering ging in haar...
-- [Ontspanning op stand: zes luxe wellnessverblijven met een imposante architectuur](https://fd.nl/samenleving/1622415/ontspanning-op-stand-zes-luxe-wellnessverblijven-met-een-imposante-architectuur)
-  > Om na het skiën of boarden de vermoeide spieren te ontspannen, of de lange latten gewoon helemaal te laten zitten.
-- [Miljardairsfamilie Strikwerda doet nieuwe overname in vermogensbeheerland](https://fd.nl/financiele-markten/1623139/miljardairsfamilie-strikwerda-doet-nieuwe-overname-in-vermogensbeheerland)
-  > De krachtenbundeling past binnen een golf van overnames en samenwerkingsverbanden die de afgelopen jaren zijn gesloten in de vermogensbeheersector.
-- [Verkleed als Luxemburg wil Montenegro de EU in](https://fd.nl/politiek/1623136/verkleed-als-luxemburg-wil-montenegro-de-eu-in)
-  > Het Balkanland moet zich in allerlei opmerkelijke bochten wringen om zijn ambitie om in 2028 toe te treden tot het landenblok overeind te houden.
-- [DNB: Nederlandse economie groeit harder dan verwacht, met dank aan AI en de consument](https://fd.nl/economie/1623137/dnb-nederlandse-economie-groeit-harder-dan-verwacht-met-dank-aan-ai-en-de-consument)
-  > De energiecrisis ten spijt laat de economie dit en volgend jaar prima groeicijfers zien, stelt De Nederlandsche Bank. Zowel de uitvoer van...
+- [Tsjechisch defensieconcern CSG komt opnieuw met winstwaarschuwing](https://fd.nl/bedrijfsleven/1623294/tsjechisch-defensieconcern-csg-komt-opnieuw-met-winstwaarschuwing)
+  > CSG heeft zijn financiële verwachtingen voor 2026 opnieuw verlaagd, na een aardbeving bij een toeleverancier in Turkije.
+- [Rheinmetall plant eigen scheepswerf in de VS](https://fd.nl/bedrijfsleven/1623292/rheinmetall-plant-eigen-scheepswerf-in-de-vs)
+  > Het Duitse defensieconcern Rheinmetall heeft een intentieverklaring getekend voor de bouw van zijn eerste Amerikaanse scheepswerf, in Florida.
+- [‘Gouden aandeel in Intelic moest vanwege bescherming informatie en leveringszekerheid’](https://fd.nl/bedrijfsleven/1622812/gouden-aandeel-in-intelic-moest-vanwege-bescherming-informatie-en-leveringszekerheid)
+  > Minister Yeşilgöz en staatssecretaris Boswijk bevestigen dat de overheid een gouden aandeel neemt in de Amsterdamse scale-up die software voor...
+- [In Europa kunnen beleggers de AI-onzekerheid ontvluchten](https://fd.nl/financiele-markten/1623246/in-europa-kunnen-beleggers-de-ai-volatiliteit-ontvluchten)
+  > Hoewel de week eindigde met positieve berichten van AI-bedrijven, blijven de markten onvoorspelbaar. Beleggen in de minder van AI doortrokken...
+- [Aalberts groeit uit tot stille kracht achter de AI-hausse in de AEX](https://fd.nl/financiele-markten/1623289/aalberts-groeit-uit-tot-stille-kracht-achter-de-ai-hausse-in-de-aex)
+  > Aalberts was het bedrijf van de fittingen en ventielen. Nu bouwt het mee aan de infrastructuur voor de AI-revolutie, al staat het in de schaduw van...
 
 ### Meest gelezen
 
