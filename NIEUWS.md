@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 18-12-2026 om 16:42*
+*Laatst bijgewerkt: 18-12-2026 om 20:59*
 
 ---
 
@@ -8,16 +8,17 @@
 
 ### Laatste nieuws
 
-- [Stilgezette roltrappen op zes stations blijven tot zeker eind januari buiten gebruik](https://nos.nl/l/2644539)
-  > Tientallen roltrappen op zes treinstations in Nederland staan de komende weken nog stil. Dat meldt ProRail. De roltrappen werden de afgelopen weken...
-- [Serious Request van start in Arnhem: 3FM-dj's sluiten zich voor een week op](https://nos.nl/l/2644535)
-  > De 3FM-dj's Nellie Benner (PowNed), Wijnand Speelman (KRO-NCRV) en Barend van Deelen (PowNed) hebben zich zojuist laten opsluiten in het Glazen Huis...
-- [Moeder en zus van Bolle Jos schuldig aan witwassen, maar hoeven niet de cel in](https://nos.nl/l/2644529)
-  > De moeder en zus van de voortvluchtige crimineel Jos Leijdekkers, ook wel bekend als Bolle Jos, zijn schuldig bevonden aan witwassen, maar hoeven...
-- [Jetten over vertrek baggerbedrijf Boskalis: politiek heeft te lang te weinig gedaan](https://nos.nl/l/2644528)
-  > De aankondiging van Boskalis vandaag is een "wake-upcall". Dat zei premier Jetten in zijn laatste wekelijkse persconferentie van dit jaar. Het...
-- [Vanaf vandaag nieuwe 'dienstregeling' NPO-zenders: 'Even zoeken waar je moet zijn'](https://nos.nl/l/2644526)
-  > Het zal even wennen zijn voor kijkers van de publieke omroep: vanaf vandaag is de programma-indeling van zenders NPO1, NPO2 en NPO3 veranderd. Het...
+- [Rotterdammer (54) geeft interview over illegaal vuurwerk en krijgt politie op bezoek](https://nos.nl/l/2644569)
+  > Een man uit Rotterdam die in België zwaar vuurwerk kocht en daarover vertelde in een online video, is al zijn aankopen weer kwijt. De politie zag het...
+- [Gegevens van 600.000 Belgen gestolen na hack bij Belgische belastingdienst](https://nos.nl/l/2644567)
+  > Bij een cyberaanval op de Belgische belastingdienst, de FOD Financiën, zijn persoonsgegevens van 600.000 mensen gestolen. Dat meldt de dienst zelf.
+ ...
+- [Nederland vond Caribische eilanden raadplegen voor slavernij-resolutie niet nodig](https://nos.nl/l/2644566)
+  > Nederland vond het niet nodig om de Caribische eilanden te raadplegen voorafgaand aan de stemming over de gevoelige VN-resolutie over slavenhandel,...
+- [Buurt verrast pakketbezorger met duizenden euro's voor bezoek aan zoon](https://nos.nl/l/2644564)
+  > Rond de kerstperiode krijgen post- en pakketbezorgers wel vaker een extraatje toegestopt van tevreden bewoners, maar pakketbezorger Irma Harks uit...
+- [Zeeuwse Statenleden willen veel terug voor komst kerncentrales: 'Voor wat, hoort wat'](https://nos.nl/l/2644563)
+  > "Wij gooien Zeeuws-Vlaanderen niet te grabbel voor wat spiegeltjes en kraaltjes." Hij gaat misschien wat korter door de bocht dan zijn collega's,...
 
 ### Meest gelezen
 
@@ -27,16 +28,16 @@
 
 ### Laatste nieuws
 
-- [Een jaar van crisisberaad voor het kabinet-Jetten, maar ook van deze doorbraken](https://www.ad.nl/politiek/een-jaar-van-crisisberaad-voor-het-kabinet-jetten-maar-ook-van-deze-doorbraken~a00d98f9/)
-  > Het kabinet Jetten had het begin dit jaar zo beloofd: de politiek moest weer saai worden. Maar saai werd het allerminst.
-- [Duits parlement onderzoekt of verbod op extreemrechtse partij AfD mogelijk is](https://www.ad.nl/buitenland/duits-parlement-onderzoekt-of-verbod-op-extreemrechtse-partij-afd-mogelijk-is~a9c13b02/)
-  > De Bondsraad, de vertegenwoordiging van de Duitse deelstaten op federaal niveau, heeft vrijdag ingestemd met de oprichting van een werkgroep die moet...
-- [Hollands glorie Boskalis legde tropische eilanden aan en trok gestrand schip uit Suezkanaal](https://www.ad.nl/binnenland/hollands-glorie-boskalis-legde-tropische-eilanden-aan-en-trok-gestrand-schip-uit-suezkanaal~ab68aa6e/)
-  > Het is Hollands glorie in optima forma, die zijn rood-wit-blauwe vlag aan de wilgen hangt. Boskalis: Omzet 4,5 miljard euro, winst in het afgelopen...
-- [Ex-wereldkampioen Peter Wright uitgeschakeld door Engels talent, Ryan Joyce voltooit knappe comeback](https://www.ad.nl/darts/ex-wereldkampioen-peter-wright-uitgeschakeld-door-engels-talent-ryan-joyce-voltooit-knappe-comeback~a4f2281f/)
-  > Peter Wright is uitgeschakeld op het WK darts. De excentrieke Schot, die in het verleden twee keer wereldkampioen werd (in 2020 en 2022), verloor in...
-- [Theo Janssen wordt toch geen trainer van Vitesse, Duitse coach in onzekerheid over toekomst](https://www.ad.nl/voetbal/theo-janssen-wordt-toch-geen-trainer-van-vitesse-duitse-coach-in-onzekerheid-over-toekomst~adeec88d/)
-  > Theo Janssen wordt toch geen trainer van Vitesse. De Arnhemse club was al ver in de gesprekken met de oud-middenvelder, die samen met Tim Cornelisse...
+- [Koploper Heracles en NAC denderen door, RKC trakteert Jong Ajax op ruime nederlaag](https://www.ad.nl/voetbal/koploper-heracles-en-nac-denderen-door-rkc-trakteert-jong-ajax-op-ruime-nederlaag~afb5e3e4f/)
+  > Heracles Almelo en NAC Breda blijven hun wedstrijden in de Keuken Kampioen Divisie met overtuiging winnen. De koploper won in Doetinchem met 0-3 bij...
+- [Jan Versteegh toont opvallend vangtalent en Gerard Joling gaat in duet met Edwin Evers](https://www.ad.nl/show/jan-versteegh-toont-opvallend-vangtalent-en-gerard-joling-gaat-in-duet-met-edwin-evers~a453d9f4b/)
+  > Korte updates van de sterren op sociale media: wij smullen ervan. In de rubriek Showbytes struint de showredactie het web voor je af voor de gekste,...
+- [Telstar wint dankzij uitblinkers Patrick Brouwer en Rui Mendes simpel van hekkensluiter Willem II](https://www.ad.nl/voetbal/telstar-wint-dankzij-uitblinkers-patrick-brouwer-en-rui-mendes-simpel-van-hekkensluiter-willem-ii~a48fe1344/)
+  > Telstar heeft goede zaken gedaan in de strijd tegen degradatie. De ploeg van trainer Henk Brugge won vrijdagavond in Velsen-Zuid met 2-0 van...
+- [Uitschakeling dreigt voor ‘Queen of the Palace’, Michael van Gerwen met nieuw shirt klaar voor zijn partij](https://www.ad.nl/darts/uitschakeling-dreigt-voor-queen-of-the-palace-michael-van-gerwen-met-nieuw-shirt-klaar-voor-zijn-partij~a3a7afa0/)
+  > Michael van Gerwen speelt vanavond zijn partij in de eerste ronde van het WK darts. De drievoudig wereldkampioen (2014, 2017, 2019) treft de...
+- [Hennie van der Most zit er toch warmpjes bij met de kerst in Gorssel: ‘Dit is gewoon niet te filmen’](https://www.ad.nl/binnenland/hennie-van-der-most-zit-er-toch-warmpjes-bij-met-de-kerst-in-gorssel-dit-is-gewoon-niet-te-filmen~a21e8b9b/)
+  > Vorig jaar liep Hennie van der Most (76) nog over zijn landgoed, tussen de kerstbomen die hij ieder jaar ruim voor Sinterklaas optuigde. Nu viert hij...
 
 ### Meest gelezen
 
@@ -46,16 +47,16 @@
 
 ### Laatste nieuws
 
-- [Tsjechisch defensieconcern CSG komt opnieuw met winstwaarschuwing](https://fd.nl/bedrijfsleven/1623294/tsjechisch-defensieconcern-csg-komt-opnieuw-met-winstwaarschuwing)
-  > CSG heeft zijn financiële verwachtingen voor 2026 opnieuw verlaagd, na een aardbeving bij een toeleverancier in Turkije.
-- [Rheinmetall plant eigen scheepswerf in de VS](https://fd.nl/bedrijfsleven/1623292/rheinmetall-plant-eigen-scheepswerf-in-de-vs)
-  > Het Duitse defensieconcern Rheinmetall heeft een intentieverklaring getekend voor de bouw van zijn eerste Amerikaanse scheepswerf, in Florida.
-- [‘Gouden aandeel in Intelic moest vanwege bescherming informatie en leveringszekerheid’](https://fd.nl/bedrijfsleven/1622812/gouden-aandeel-in-intelic-moest-vanwege-bescherming-informatie-en-leveringszekerheid)
-  > Minister Yeşilgöz en staatssecretaris Boswijk bevestigen dat de overheid een gouden aandeel neemt in de Amsterdamse scale-up die software voor...
-- [In Europa kunnen beleggers de AI-onzekerheid ontvluchten](https://fd.nl/financiele-markten/1623246/in-europa-kunnen-beleggers-de-ai-volatiliteit-ontvluchten)
-  > Hoewel de week eindigde met positieve berichten van AI-bedrijven, blijven de markten onvoorspelbaar. Beleggen in de minder van AI doortrokken...
-- [Aalberts groeit uit tot stille kracht achter de AI-hausse in de AEX](https://fd.nl/financiele-markten/1623289/aalberts-groeit-uit-tot-stille-kracht-achter-de-ai-hausse-in-de-aex)
-  > Aalberts was het bedrijf van de fittingen en ventielen. Nu bouwt het mee aan de infrastructuur voor de AI-revolutie, al staat het in de schaduw van...
+- [‘Je bent er niet trots op dat dit oer-Hollandse bedrijf naar het buitenland verdwijnt’](https://fd.nl/bedrijfsleven/1623379/je-bent-er-niet-trots-op-dat-dit-oer-hollandse-bedrijf-naar-het-buitenland-verdwijnt)
+  > Al tijden zinspeelde Boskalis op vertrek naar het buitenland. Vrijdag was het zover: na 116 jaar verhuist de baggeraar statutair naar Luxemburg. ‘We...
+- [Liever geen gouden aandeel](https://fd.nl/opinie/1623286/liever-geen-gouden-aandeel)
+  > Het is goed dat Nederland zijn naïviteit over buitenlandse investeerders in technologie kwijt is. We moeten voorkomen dat we nu het kind met het...
+- [Heinen haalde zijn box 3-zege binnen, maar loopt wel krassen op](https://fd.nl/politiek/1623206/de-krassen-voor-heinen-na-zijn-box-3-zege)
+  > Vlak voor kerst kreeg VVD-minister van Financiën Eelco Heinen waarvoor hij zich het hele jaar heeft ingezet: een vermogenswinstbelasting in box 3....
+- [‘Kering-topman geeft personeel de schuld van problemen bij Gucci’](https://fd.nl/bedrijfsleven/1623378/kering-topman-geeft-personeel-de-schuld-van-problemen-bij-gucci)
+  > Luca de Meo noemde het Gucci-personeel ‘depressief’ en ‘niet in staat zichzelf te herpakken’, schrijft de Financial Times.
+- [Het toverwoord bij Adobe is ‘freemium’](https://fd.nl/financiele-markten/1622882/het-toverwoord-bij-adobe-is-freemium)
+  > Het softwarebedrijf wil zo veel mogelijk gratis gebruikers verzamelen in de hoop dat ze later een betaald abonnement nemen. Maar halen ze het...
 
 ### Meest gelezen
 
