@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 19-12-2026 om 20:06*
+*Laatst bijgewerkt: 19-12-2026 om 23:46*
 
 ---
 
@@ -8,7 +8,9 @@
 
 ### Laatste nieuws
 
-- [Serious Request haalt na één dag ruim 4,2 miljoen op voor Brandwonden Stichting](https://nos.nl/l/2644701)
+- ['Inlichtingendiensten VS beschuldigen Rusland van sabotage munitiedepot Servië'](https://nos.nl/l/2644704)
+  > Volgens Amerikaanse inlichtingendiensten zat Rusland achter de ontploffing van een Servische munitiefabriek vorig weekend, schrijft The New York...
+- [3FM Serious Request haalt na één dag ruim 4,2 miljoen op voor Brandwonden Stichting](https://nos.nl/l/2644701)
   > De 3FM-actie Serious Request in Arnhem heeft na één dag ruim 4,2 miljoen euro opgehaald voor de Nederlandse Brandwonden Stichting. Dat werd vanavond...
 - [Ontsnapte Duitse tbs'er voor wie in Nederland gewaarschuwd werd, opgepakt in Bonn](https://nos.nl/l/2644696)
   > De 53-jarige Duitse gedetineerde die gisteren ontsnapte tijdens een begeleid verlof in Keulen, is vanmiddag weer gearresteerd. De man werd rond 15.30...
@@ -16,8 +18,6 @@
   > Een Fransman die in oktober bij verstek tot vijf jaar celstraf werd veroordeeld voor zijn rol bij de diefstal van historische munten, heeft vanuit...
 - [Nieuwe Franse protestdag verloopt grotendeels vreedzaam, enkele honderden arrestaties](https://nos.nl/l/2644690)
   > In Frankrijk zijn vandaag opnieuw tienduizenden mensen de straat op gegaan om te demonstreren tegen bezuinigingen en de hoge kosten van het...
-- [Winkels liggen vol met 'licht' vuurwerk, maar experts maken zich grote zorgen](https://nos.nl/l/2644674)
-  > Oogarts Willem Birkhoff zag ze van de week nog 's avonds door zijn woonwijk trekken in Den Haag: jonge jongens met legaal vuurwerk. Sierfonteinen,...
 
 ### Meest gelezen
 
@@ -27,16 +27,16 @@
 
 ### Laatste nieuws
 
-- [Vitesse vervolgt jacht op openingstreffer tegen Almere City](https://www.ad.nl/voetbal/vitesse-vervolgt-jacht-op-openingstreffer-tegen-almere-city~a5b4bb8e/)
-  > De tweede wedstrijd van de dag staat op het programma in de Keuken Kampioen Divisie. Vitesse gaat deze avond, met trainer Rüdiger Rehm, op bezoek bij...
-- [Let maar op: straks is iedereen teleurgesteld over die ‘bijna gratis’ kinderopvang](https://www.ad.nl/politiek/let-maar-op-straks-is-iedereen-teleurgesteld-over-die-bijna-gratis-kinderopvang~a07382bf/)
-  > Een voorspelling voor de komende tijd: de kinderopvang wordt minder ‘gratis’ dan mensen hopen en ingewikkelder dan politici wensen. En dat komt door...
-- [Sven Botman heeft genoeg van uitzichtloze situatie bij Newcastle: ‘Ik moet aan mezelf gaan denken’](https://www.ad.nl/voetbal/sven-botman-heeft-genoeg-van-uitzichtloze-situatie-bij-newcastle-ik-moet-aan-mezelf-gaan-denken~a311241f/)
-  > Sven Botman (26) denkt na over zijn toekomst bij Newcastle United, waar de centrale verdediger dit seizoen nauwelijks speeltijd krijgt. „Ik wil...
-- [Twee minderjarigen gewond bij steekincident na ruzie in Den Bosch, ook 69-jarige man aangehouden](https://www.ad.nl/binnenland/twee-minderjarigen-gewond-bij-steekincident-na-ruzie-in-den-bosch-ook-69-jarige-man-aangehouden~a63e823ac/)
-  > Twee minderjarigen zijn zaterdag aan het einde van de middag gewond geraakt bij een steekincident in Den Bosch. Volgens de politie hebben ze elkaar...
-- [LIVE La Liga | Raphinha zet FC Barcelona al na halve minuut op voorsprong tegen Real Sociedad](https://www.ad.nl/voetbal/live-la-liga-raphinha-zet-fc-barcelona-al-na-halve-minuut-op-voorsprong-tegen-real-sociedad~aece0c348/)
-  > FC Barcelona scoorde er in 2026 lustig op los en staat fier bovenaan in Spanje. Vanavond komt Real Sociedad op bezoek in Camp Nou. Volg hier ons...
+- [Helft van de Nederlanders door in Ally Pally: bekijk hier het programma van de tweede ronde](https://www.ad.nl/darts/helft-van-de-nederlanders-door-in-ally-pally-bekijk-hier-het-programma-van-de-tweede-ronde~a67d3fee/)
+  > Nog negen van de achttien Nederlanders zijn over in Ally Pally. Het WK darts is in volle gang en op zondag 3 januari weten we wie zich de...
+- [Melania Trump noemt insinuaties congreslid over haar rol in Epstein-files ‘onbewezen leugens’](https://www.ad.nl/buitenland/melania-trump-noemt-insinuaties-congreslid-over-haar-rol-in-epstein-files-onbewezen-leugens~a9f460c7/)
+  > De Amerikaanse first lady Melania Trump heeft ongewoon fel uitgehaald naar een Republikeins parlementslid. Hij suggereerde, zonder concreet bewijs,...
+- [Aanhangers Netanyahu slaags met politie in Tel Aviv, oud-premier via videoverbinding: ‘Ons voortbestaan is in gevaar’](https://www.ad.nl/buitenland/aanhangers-netanyahu-slaags-met-politie-in-tel-aviv-oud-premier-via-videoverbinding-ons-voortbestaan-is-in-gevaar~a4f1b3e59/)
+  > Bij een betoging in Tel Aviv is het uitgelopen op confrontaties tussen de politie en aanhangers van oud-premier Benjamin Netanyahu. Daarbij zijn 29...
+- [Debutant Jimmy van Schie laat Nathan Aspinall zweten, maar grijpt naast stunt in ‘beste wedstrijd van het WK’](https://www.ad.nl/darts/debutant-jimmy-van-schie-laat-nathan-aspinall-zweten-maar-grijpt-naast-stunt-in-beste-wedstrijd-van-het-wk~a7c791af/)
+  > ‘De beste wedstrijd van de eerste ronde op het WK’, zo klonk het Engelse commentaar bij de kraker tussen Jimmy van Schie en Nathan Aspinall. De...
+- [Nu al op 24 goals in La Liga: Raphinha ligt in dit tempo op koers voor record van Lionel Messi](https://www.ad.nl/voetbal/nu-al-op-24-goals-in-la-liga-raphinha-ligt-in-dit-tempo-op-koers-voor-record-van-lionel-messi~aece0c348/)
+  > FC Barcelona heeft in La Liga weer goede zaken gedaan. De koploper won zaterdagavond in Camp Nou met 3-0 van nummer zeven Real Sociedad, met weer een...
 
 ### Meest gelezen
 
