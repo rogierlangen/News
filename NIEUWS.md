@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 19-12-2026 om 11:52*
+*Laatst bijgewerkt: 19-12-2026 om 16:45*
 
 ---
 
@@ -8,16 +8,16 @@
 
 ### Laatste nieuws
 
-- [Oud-deelnemers Britse Married at First Sight eisen onderzoek naar verkrachtingen](https://nos.nl/l/2644619)
-  > Twaalf oud-deelnemers van het populaire Britse programma Married at First Sight UK vragen om een onafhankelijk onderzoek. Ze hebben een gezamenlijke...
-- [Ook UMCG komt er niet uit, patiënten Menzis moeten mogelijk deel vergoeding betalen](https://nos.nl/l/2644618)
-  > Het Universitair Medisch Centrum Groningen (UMCG) waarschuwt dat het voor volgend jaar nog geen contract heeft afgesloten met zorgverzekeraar...
-- [Nog maar één TNT-fabriek in Europa na explosie, terwijl vraag naar munitie stijgt](https://nos.nl/l/2644617)
-  > De ontploffing van de explosievenfabriek Prva Iskra van vorige week in het Servische dorp Baric legt een grote kwetsbaarheid in de Europese...
-- [Noord-Koreaanse hackers boekten in 2026 record met cryptodiefstal](https://nos.nl/l/2644613)
-  > Crypto-diefstal bereikte in 2026 een record van 10 miljard dollar. Ruim een verdubbeling vergeleken met vorig jaar. Volgens onderzoeksbedrijf...
-- [Duizenden nep-merktassen in beslag genomen in een loods in België](https://nos.nl/l/2644612)
-  > De politie in België heeft bij een inval in een loods bijna 13.000 namaak-luxegoederen gevonden. Twee vrouwen van 38 en 40 jaar zijn opgepakt, meldt...
+- [19 lichamen gevonden na zinken migrantenboot bij Lampedusa](https://nos.nl/l/2644665)
+  > Het dodental na het zinken van een rubberboot voor de kust van Lampedusa is opgelopen tot negentien. De brandweer heeft onder andere de lichamen...
+- [Vermoedelijk dronken man rijdt honderden meters met auto door tramtunnel Stuttgart](https://nos.nl/l/2644660)
+  > Een vermoedelijk dronken automobilist is vannacht in de Duitse stad Stuttgart een ondergrondse tramtunnel in gereden. Na het passeren van meerdere...
+- [Verbazing over maandenlang kerstreces van de gemeenteraad in Tholen](https://nos.nl/l/2644659)
+  > Een kerstvakantie van twee weken is voor de meeste mensen gebruikelijk, maar in de gemeenteraad van Tholen doen ze het iets anders. Daar duurt het...
+- [Belgisch postplatform Bpost gehackt, PostNL neemt deel service over](https://nos.nl/l/2644654)
+  > Het Belgische postbedrijf Bpost is gehackt. Daardoor kunnen veel webshops in België op dit moment geen verzendlabels maken. Dat zegt een woordvoerder...
+- [Smokkelballonnen met sigaretten raken geparkeerd Ryanair-vliegtuig in Litouwen](https://nos.nl/l/2644652)
+  > Smokkelballonnen met meer dan 3000 pakjes sigaretten hebben een geparkeerd vliegtuig van Ryanair geraakt in Litouwen. Het toestel stond op het...
 
 ### Meest gelezen
 
@@ -27,16 +27,16 @@
 
 ### Laatste nieuws
 
-- [Zilveren Kruis komt met nieuws na onrust: contracten afgesloten met meer dan helft van alle ziekenhuizen](https://www.ad.nl/binnenland/zilveren-kruis-komt-met-nieuws-na-onrust-contracten-afgesloten-met-meer-dan-helft-van-alle-ziekenhuizen~ad3d097f/)
-  > Zorgverzekeraar Zilveren Kruis heeft inmiddels een contract afgesloten met ruim de helft van de Nederlandse ziekenhuizen. Vrijdag zijn er veel nieuwe...
-- [Winkeliers zetten zich schrap voor nieuwe protesten in Frankrijk](https://www.ad.nl/buitenland/winkeliers-zetten-zich-schrap-voor-nieuwe-protesten-in-frankrijk~a428839a/)
-  > Frankrijk zet zich schrap voor nieuwe protesten. Van Marseille tot Parijs worden winkelramen dichtgetimmerd en de autoriteiten zetten 70.000...
-- [De halfparasiet die we allemaal ophangen om de boze geesten buiten te houden](https://www.ad.nl/wonen/de-halfparasiet-die-we-allemaal-ophangen-om-de-boze-geesten-buiten-te-houden~a1847b71/)
-  > Parasieten veroorzaken allerlei ziektes en zorgen voor frustratie onder tuiniers. Dan heb je ook nog halfparasieten, die wel hun eigen kleur hebben...
-- [Tooske Ragas heeft nog geen plannen na vertrek bij Shownieuws: ‘Heb mijn hart gevolgd’](https://www.ad.nl/show/tooske-ragas-heeft-nog-geen-plannen-na-vertrek-bij-shownieuws-heb-mijn-hart-gevolgd~adf2bbc31/)
-  > Tooske Ragas weet nog niet wat ze in het nieuwe jaar gaat doen nu ze haar baan als presentatrice van Shownieuws heeft opgezegd. Ze gaat eerst...
-- [Mourinho blokkeert transfer Endrick, Pascal Jansen in beeld bij Royal Antwerp](https://www.ad.nl/voetbal/mourinho-blokkeert-transfer-endrick-pascal-jansen-in-beeld-bij-royal-antwerp~abfbf81f/)
-  > De transfermarkt gaat op 1 januari weer open, maar geruchten zijn er al genoeg. Volg al het transfernieuws hier.
+- [Britse politie zoekt acht vermiste Tunesische scholieren: kinderen verschenen dinsdag niet bij ontbijt](https://www.ad.nl/buitenland/britse-politie-zoekt-acht-vermiste-tunesische-scholieren-kinderen-verschenen-dinsdag-niet-bij-ontbijt~af7e3813/)
+  > De Britse politie zoekt acht Tunesische kinderen die vermist zijn geraakt tijdens een schoolreis naar Londen. De kinderen, tussen de 13 en 17 jaar,...
+- [Drie Nederlanders aan de aftrap op Anfield, Van Dijk en Gravenberch geblesseerd](https://www.ad.nl/voetbal/drie-nederlanders-aan-de-aftrap-op-anfield-van-dijk-en-gravenberch-geblesseerd~ae35afac/)
+  > Een mooi affiche in de Premier League vanavond: Liverpool neemt het op Anfield op tegen Tottenham Hotspur. Welke club pakt de punten? Volg hier ons...
+- [Jong FC Utrecht draait wedstrijd tegen VVV binnen vijf minuten na rust helemaal om](https://www.ad.nl/voetbal/jong-fc-utrecht-draait-wedstrijd-tegen-vvv-binnen-vijf-minuten-na-rust-helemaal-om~a5b4bb8e/)
+  > Twee duels vandaag in de Keuken Kampioen Divisie. VVV-Venlo krijgt bezoek van Jong FC Utrecht, terwijl het in crisis verkerende Vitesse tegen Almere...
+- [Enzo Knol is week na snowboardongeluk in Oostenrijk weer thuis: ‘Nergens liever dan hier’](https://www.ad.nl/show/enzo-knol-is-week-na-snowboardongeluk-in-oostenrijk-weer-thuis-nergens-liever-dan-hier~ae3e555b/)
+  > Enzo Knol is weer thuis nadat hij een week heeft doorgebracht in het ziekenhuis van Innsbruck na een snowboardval. Dat deelt de youtuber zaterdag op...
+- [Claudia verloor bij de explosies in Utrechtse binnenstad haar huis en alle dierbare spullen, alleen een vest gaf haar troost](https://www.ad.nl/binnenland/claudia-verloor-bij-de-explosies-in-utrechtse-binnenstad-haar-huis-en-alle-dierbare-spullen-alleen-een-vest-gaf-haar-troost~a5557e1f/)
+  > Een paar maanden voor de explosies in de Visscherssteeg kocht Claudia Hoejenbos (76) een blauwgroen gebreid vest op de Utrechtse Lijnmarkt. Ze had...
 
 ### Meest gelezen
 
@@ -46,16 +46,16 @@
 
 ### Laatste nieuws
 
+- [Tussenpaus uit Guyana moet machtsvacuüm bij VN voorkomen](https://fd.nl/politiek/1623290/tussenpaus-uit-guyana-moet-machtsvacuum-bij-vn-voorkomen)
+  > Een tijdelijke baas is nodig nu de leden van de VN-veiligheidsraad er maar niet in slagen een opvolger aan te wijzen voor secretaris-generaal António...
+- [‘Nederland wil achterstallig onderhoud van Oekraïense F-16’s deels overnemen van België’](https://fd.nl/politiek/1623383/nederland-wil-achterstallig-onderhoud-van-oekraiense-f-16s-deels-overnemen-van-belgie)
+  > Nederland wil een deel van de werkzaamheden op zich nemen omdat de achterstanden bij het Belgische bedrijf Sabena aanhouden.
 - [Franse telecomtrio tekent voor overname concurrent SFR voor €20,4 mrd](https://fd.nl/bedrijfsleven/1623352/franse-telecomtrio-tekent-voor-overname-concurrent-sfr-voor-20-4-mrd)
   > Na het bereiken van een principeakkoord in juni, hebben de telecombedrijven nu een bindende overeenkomst getekend.
 - [AkzoNobel wil autolakdivisie verkopen aan private equity in aanloop naar fusie met Axalta](https://fd.nl/bedrijfsleven/1623351/akzonobel-wil-autolakdivisie-verkopen-aan-private-equity-in-aanloop-naar-fusie-met-axalta)
   > Om de deadline voor de fusie te halen, acht ceo Greg Poux-Guillaume de verkoop aan een branchegenoot niet haalbaar.
 - [Luigi Mangione veroordeeld tot ruim 35 jaar celstraf voor doden ceo UnitedHealthCare](https://fd.nl/samenleving/1623326/luigi-mangione-veroordeeld-tot-ruim-35-jaar-celstraf-voor-doden-ceo-unitedhealthcare)
   > Het doden van de verzekeringsbaas door de 28-jarige student ging gepaard met kritiek op het Amerikaanse zorgverzekeringsstelsel.
-- [Peil uw kennis met de FD-nieuwsquiz: Unilever, VNO-NCW en een TikTok-boete](https://fd.nl/economie/1622516/peil-uw-kennis-met-de-fd-nieuwsquiz)
-  > Volgde u deze week het financieel-economische nieuws op de voet? Test uzelf met de nieuwsquiz van het FD.
-- [De glazen bol voor 2027: daalt de inflatie? En wie verdient er aan AI?](https://fd.nl/economie/1623244/de-glazen-bol-voor-2027-daalt-de-inflatie-en-wie-verdient-er-aan-ai)
-  > In deze aflevering van Toegevoegde Waarde kijken Anna en Marijn vooruit naar 2027. Hoe zullen inflatie en rente zich ontwikkelen in het aankomende...
 
 ### Meest gelezen
 
