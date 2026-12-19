@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 19-12-2026 om 05:59*
+*Laatst bijgewerkt: 19-12-2026 om 11:52*
 
 ---
 
@@ -8,16 +8,16 @@
 
 ### Laatste nieuws
 
-- [Twee doden bij aanrijding op spoorwegovergang in Duitsland](https://nos.nl/l/2644593)
-  > Bij een ongeluk op een spoorwegovergang in Duitsland zijn twee mensen om het leven gekomen. Rond middernacht vond er een botsing plaats tussen een...
-- [Hubertustunnel Den Haag weer open na lange renovatie](https://nos.nl/l/2644592)
-  > De Hubertustunnel in Den Haag is in de nacht van vrijdag op zaterdag weer opengegaan voor verkeer. Eind juli 2025 werd de tunnel gesloten voor een...
-- [Twee tieners aangehouden na meerdere aanrandingen in Amsterdam](https://nos.nl/l/2644590)
-  > De politie heeft twee tieners aangehouden op verdenking van meerdere aanrandingen in Amsterdam-Oost. De afgelopen twee maanden deden elf vrouwen...
-- [OM onderzoekt in VS en Aruba of Van der Sloot kan worden vervolgd in zaak-Holloway](https://nos.nl/l/2644589)
-  > Het Openbaar Ministerie van Amsterdam heeft een onderzoeksteam naar de VS en Aruba gestuurd om te kijken of Joran van der Sloot in Nederland vervolgd...
-- [Franse regering krijgt begroting rond zonder parlementaire meerderheid](https://nos.nl/l/2644588)
-  > Frankrijk heeft zijn begroting voor 2027 rond. Premier Lecornu heeft in een week tijd veertien moties van wantrouwen overleefd om de begroting...
+- [Oud-deelnemers Britse Married at First Sight eisen onderzoek naar verkrachtingen](https://nos.nl/l/2644619)
+  > Twaalf oud-deelnemers van het populaire Britse programma Married at First Sight UK vragen om een onafhankelijk onderzoek. Ze hebben een gezamenlijke...
+- [Ook UMCG komt er niet uit, patiënten Menzis moeten mogelijk deel vergoeding betalen](https://nos.nl/l/2644618)
+  > Het Universitair Medisch Centrum Groningen (UMCG) waarschuwt dat het voor volgend jaar nog geen contract heeft afgesloten met zorgverzekeraar...
+- [Nog maar één TNT-fabriek in Europa na explosie, terwijl vraag naar munitie stijgt](https://nos.nl/l/2644617)
+  > De ontploffing van de explosievenfabriek Prva Iskra van vorige week in het Servische dorp Baric legt een grote kwetsbaarheid in de Europese...
+- [Noord-Koreaanse hackers boekten in 2026 record met cryptodiefstal](https://nos.nl/l/2644613)
+  > Crypto-diefstal bereikte in 2026 een record van 10 miljard dollar. Ruim een verdubbeling vergeleken met vorig jaar. Volgens onderzoeksbedrijf...
+- [Duizenden nep-merktassen in beslag genomen in een loods in België](https://nos.nl/l/2644612)
+  > De politie in België heeft bij een inval in een loods bijna 13.000 namaak-luxegoederen gevonden. Twee vrouwen van 38 en 40 jaar zijn opgepakt, meldt...
 
 ### Meest gelezen
 
@@ -27,16 +27,16 @@
 
 ### Laatste nieuws
 
-- [BMW achtergelaten midden op bouwterrein in Amsterdam, en hem daar wegkrijgen wordt nog lastig](https://www.ad.nl/binnenland/bmw-achtergelaten-midden-op-bouwterrein-in-amsterdam-en-hem-daar-wegkrijgen-wordt-nog-lastig~a0004fa4/)
-  > Op een bouwterrein aan de James Wattstraat in Amsterdam staat al dagen een verlaten BMW zonder kentekenplaten. Wie de eigenaar van de auto is, is een...
-- [Verrukking én teleurstelling op ‘Dunesday’ in Pathé: ‘Dit ga ik niet meer kijken’](https://www.ad.nl/show/verrukking-en-teleurstelling-op-dunesday-in-pathe-dit-ga-ik-niet-meer-kijken~a1b0f003/)
-  > De films Avengers: Doomsday en Dune: Part Three hebben woensdag voor volle bioscoopzalen gezorgd. Drommen fans verzamelden zich bij Pathé Arena om...
-- [Meghan Markle bewerkt kerstfoto met AI voor lifestylemerk: ‘Onherkenbaar en zielloos’](https://www.ad.nl/show/meghan-markle-bewerkt-kerstfoto-met-ai-voor-lifestylemerk-onherkenbaar-en-zielloos~ab216f0f/)
-  > Meghan Markle (45) ligt onder vuur om een nieuwe promotiefoto voor haar lifestylemerk ‘As Ever’. Volgers herkennen de hertogin van Sussex amper terug...
-- [Megafraude door voormalig F1-coureur: ook Nico Hülkenberg slachtoffer](https://www.ad.nl/auto/megafraude-door-voormalig-f1-coureur-ook-nico-hulkenberg-slachtoffer~a912d9b9/)
-  > Een Bugatti van bijna 1,8 miljoen euro, een verdwenen Koenigseggs-auto en een vermeende schade van bijna 48 miljoen euro. Voormalig Formule 1-coureur...
-- [Cybercriminelen vallen Nederland op volle kracht aan, nu fotospecialist en Topgeschenken de klos](https://www.ad.nl/tech/cybercriminelen-vallen-nederland-op-volle-kracht-aan-nu-fotospecialist-en-topgeschenken-de-klos~a19f4ad8/)
-  > De lijst met datalekken in Nederland groeit de afgelopen dagen in moordend tempo. Dit keer zijn Kamera Express, Topgeschenken en Dekbed Discounter...
+- [Zilveren Kruis komt met nieuws na onrust: contracten afgesloten met meer dan helft van alle ziekenhuizen](https://www.ad.nl/binnenland/zilveren-kruis-komt-met-nieuws-na-onrust-contracten-afgesloten-met-meer-dan-helft-van-alle-ziekenhuizen~ad3d097f/)
+  > Zorgverzekeraar Zilveren Kruis heeft inmiddels een contract afgesloten met ruim de helft van de Nederlandse ziekenhuizen. Vrijdag zijn er veel nieuwe...
+- [Winkeliers zetten zich schrap voor nieuwe protesten in Frankrijk](https://www.ad.nl/buitenland/winkeliers-zetten-zich-schrap-voor-nieuwe-protesten-in-frankrijk~a428839a/)
+  > Frankrijk zet zich schrap voor nieuwe protesten. Van Marseille tot Parijs worden winkelramen dichtgetimmerd en de autoriteiten zetten 70.000...
+- [De halfparasiet die we allemaal ophangen om de boze geesten buiten te houden](https://www.ad.nl/wonen/de-halfparasiet-die-we-allemaal-ophangen-om-de-boze-geesten-buiten-te-houden~a1847b71/)
+  > Parasieten veroorzaken allerlei ziektes en zorgen voor frustratie onder tuiniers. Dan heb je ook nog halfparasieten, die wel hun eigen kleur hebben...
+- [Tooske Ragas heeft nog geen plannen na vertrek bij Shownieuws: ‘Heb mijn hart gevolgd’](https://www.ad.nl/show/tooske-ragas-heeft-nog-geen-plannen-na-vertrek-bij-shownieuws-heb-mijn-hart-gevolgd~adf2bbc31/)
+  > Tooske Ragas weet nog niet wat ze in het nieuwe jaar gaat doen nu ze haar baan als presentatrice van Shownieuws heeft opgezegd. Ze gaat eerst...
+- [Mourinho blokkeert transfer Endrick, Pascal Jansen in beeld bij Royal Antwerp](https://www.ad.nl/voetbal/mourinho-blokkeert-transfer-endrick-pascal-jansen-in-beeld-bij-royal-antwerp~abfbf81f/)
+  > De transfermarkt gaat op 1 januari weer open, maar geruchten zijn er al genoeg. Volg al het transfernieuws hier.
 
 ### Meest gelezen
 
@@ -46,16 +46,16 @@
 
 ### Laatste nieuws
 
+- [Franse telecomtrio tekent voor overname concurrent SFR voor €20,4 mrd](https://fd.nl/bedrijfsleven/1623352/franse-telecomtrio-tekent-voor-overname-concurrent-sfr-voor-20-4-mrd)
+  > Na het bereiken van een principeakkoord in juni, hebben de telecombedrijven nu een bindende overeenkomst getekend.
+- [AkzoNobel wil autolakdivisie verkopen aan private equity in aanloop naar fusie met Axalta](https://fd.nl/bedrijfsleven/1623351/akzonobel-wil-autolakdivisie-verkopen-aan-private-equity-in-aanloop-naar-fusie-met-axalta)
+  > Om de deadline voor de fusie te halen, acht ceo Greg Poux-Guillaume de verkoop aan een branchegenoot niet haalbaar.
+- [Luigi Mangione veroordeeld tot ruim 35 jaar celstraf voor doden ceo UnitedHealthCare](https://fd.nl/samenleving/1623326/luigi-mangione-veroordeeld-tot-ruim-35-jaar-celstraf-voor-doden-ceo-unitedhealthcare)
+  > Het doden van de verzekeringsbaas door de 28-jarige student ging gepaard met kritiek op het Amerikaanse zorgverzekeringsstelsel.
+- [Peil uw kennis met de FD-nieuwsquiz: Unilever, VNO-NCW en een TikTok-boete](https://fd.nl/economie/1622516/peil-uw-kennis-met-de-fd-nieuwsquiz)
+  > Volgde u deze week het financieel-economische nieuws op de voet? Test uzelf met de nieuwsquiz van het FD.
 - [De glazen bol voor 2027: daalt de inflatie? En wie verdient er aan AI?](https://fd.nl/economie/1623244/de-glazen-bol-voor-2027-daalt-de-inflatie-en-wie-verdient-er-aan-ai)
   > In deze aflevering van Toegevoegde Waarde kijken Anna en Marijn vooruit naar 2027. Hoe zullen inflatie en rente zich ontwikkelen in het aankomende...
-- [Beursveteraan Paul Jackson: ‘Het is zorgwekkend dat ceo’s zo'n cultstatus krijgen’](https://fd.nl/financiele-markten/1623101/beursveteraan-paul-jackson-het-is-zorgwekkend-dat-ceos-zo-n-cultstatus-krijgen)
-  > Beurshypes zijn een onuitroeibaar fenomeen, zegt de Britse beursveteraan Paul Jackson. Ook in een wereld met professionele beleggers. ‘Die zijn in...
-- [Door klimaatopwarming gelden oude lawineregels niet langer, met meer doden tot gevolg](https://fd.nl/samenleving/1622409/door-klimaatopwarming-gelden-oude-lawineregels-niet-langer-met-meer-doden-tot-gevolg)
-  > Met 146 doden gaat het skiseizoen van 2026 de boeken in als een van de dodelijkste ooit in de Alpen. ‘Winter en lente lopen door elkaar. Dat proces...
-- [China’s vitaminemacht legt pijnlijke Europese afhankelijkheid bloot](https://fd.nl/economie/1622058/chinas-vitaminemacht-legt-pijnlijke-europese-afhankelijkheid-bloot)
-  > De Europese veehouderij is in dertig jaar tijd sterk afhankelijk geworden van Chinese vitamines. Maar ook kunstmest en energie moeten van ver komen....
-- [Nieuwe bevolkingsprognose toont belang van migratie weer aan](https://fd.nl/politiek/1623245/nieuwe-bevolkingsprognose-toont-belang-van-migratie-weer-aan)
-  > Nederland vergrijst de komende decennia verder. Zonder migranten zou dat nog harder gaan en een groter probleem zijn, schrijft FD-columnist Mathijs...
 
 ### Meest gelezen
 
