@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 20-12-2026 om 04:18*
+*Laatst bijgewerkt: 20-12-2026 om 10:39*
 
 ---
 
@@ -8,18 +8,16 @@
 
 ### Laatste nieuws
 
-- ['Alcoholvrije' prosecco in Australië uit handel, bleek toch alcohol te bevatten](https://nos.nl/l/2644722)
-  > Een Australische wijnmaker heeft een alcoholvrije prosecco uit de handel genomen die toch niet alcoholvrij bleek te zijn.
-        Volgens het etiket...
-- [Aanhangers Netanyahu opnieuw de straat op in Israël, meerdere agenten gewond](https://nos.nl/l/2644721)
-  > Duizenden aanhangers van de voormalige Israëlische premier Netanyahu en van andere voormalige regeringspartijen zijn zaterdagavond de straat opgegaan...
-- ['Man opgepakt in Marokko voor aansturen aanval Overasselt'](https://nos.nl/l/2644720)
-  > In Marokko is een man aangehouden die volgens criminele bronnen een grote rol had bij het organiseren van de aanval in Overasselt, meldt Het Parool.
-...
-- [Familie mag 'vermiste' ontdekkingsreiziger mogelijk weer bezoeken na Brits vonnis](https://nos.nl/l/2644719)
-  > Familie van de 82-jarige Britse ontdekkingsreiziger Ranulph Fiennes mag hem waarschijnlijk na bijna twee jaar weer bezoeken na een uitspraak van een...
-- ['Inlichtingendiensten VS beschuldigen Rusland van sabotage munitiedepot Servië'](https://nos.nl/l/2644704)
-  > Volgens Amerikaanse inlichtingendiensten zat Rusland achter de ontploffing van een Servische munitiefabriek vorig weekend, schrijft The New York...
+- [Honderden demonstranten lopen lichtjestocht tegen komst kerncentrales Biervliet](https://nos.nl/l/2644755)
+  > Honderden mensen hebben gisteravond in Biervliet, in de gemeente Terneuzen, geprotesteerd tegen de komst van twee kerncentrales in de regio. Vorige...
+- [25 jaar na de crisis van 2001 staat Argentinië weer voor grote uitdagingen](https://nos.nl/l/2644754)
+  > Precies 25 jaar geleden, op 20 december 2001, ontvluchtte de Argentijnse president Fernando de la Rúa met een helikopter het presidentieel paleis,...
+- [Servië vraagt internationale hulp bij onderzoek naar ontploffing munitiefabriek](https://nos.nl/l/2644751)
+  > Servië heeft om internationale hulp gevraagd bij het onderzoek naar de oorzaak van de explosies vorige week in een munitiefabriek. Volgens...
+- [VS valt opnieuw boot aan in Caribisch gebied, vier doden](https://nos.nl/l/2644743)
+  > Opnieuw hebben de Verenigde Staten een boot aangevallen in de Caribische Zee. Bij de luchtaanval werden vier mensen gedood, meldt het Amerikaanse...
+- [Politie ontruimt nachtclub Den Haag vanwege 'grimmige sfeer'](https://nos.nl/l/2644740)
+  > De politie in Den Haag heeft vannacht een einde gemaakt aan een feest in een nachtclub. Dat gebeurde volgens de politie omdat er "een grimmige sfeer"...
 
 ### Meest gelezen
 
@@ -29,16 +27,16 @@
 
 ### Laatste nieuws
 
-- [Opnieuw vier doden bij aanval op vermeende drugsboot in Caribisch gebied](https://www.ad.nl/buitenland/opnieuw-vier-doden-bij-aanval-op-vermeende-drugsboot-in-caribisch-gebied~ae67dd9c/)
-  > Het Amerikaanse Southern Command heeft zaterdag opnieuw een aanval uitgevoerd op een boot in het Caribisch gebied, die volgens hen werd gebruikt voor...
-- [Nederlander in Marokko opgepakt ‘voor aansturen aanval Overasselt’ met ‘Bolle Jos’ Leijdekkers](https://www.ad.nl/binnenland/nederlander-in-marokko-opgepakt-voor-aansturen-aanval-overasselt-met-bolle-jos-leijdekkers~a5b6b96e/)
-  > De Nederlandse crimineel Said K. (34) is op verzoek van Nederland gearresteerd in Marokko. Hij wordt in het criminele milieu beschuldigd van het...
-- [Familieleden beroemde Britse ontdekkingsreiziger halen gelijk bij rechter; volmacht echtgenote opgeschort](https://www.ad.nl/buitenland/familieleden-beroemde-britse-ontdekkingsreiziger-halen-gelijk-bij-rechter-volmacht-echtgenote-opgeschort~aafbc90d/)
-  > Een Britse rechter heeft de volmacht van de echtgenote van de beroemde Britse ontdekkingsreiziger Sir Ranulph Fiennes tijdelijk opgeschort....
-- [Helft van de Nederlanders door in Ally Pally: bekijk hier het programma van de tweede ronde](https://www.ad.nl/darts/helft-van-de-nederlanders-door-in-ally-pally-bekijk-hier-het-programma-van-de-tweede-ronde~a67d3fee/)
-  > Nog negen van de achttien Nederlanders zijn over in Ally Pally. Het WK darts is in volle gang en op zondag 3 januari weten we wie zich de...
-- [Melania Trump noemt insinuaties congreslid over haar rol in Epstein-files ‘onbewezen leugens’](https://www.ad.nl/buitenland/melania-trump-noemt-insinuaties-congreslid-over-haar-rol-in-epstein-files-onbewezen-leugens~a9f460c7/)
-  > De Amerikaanse first lady Melania Trump heeft ongewoon fel uitgehaald naar een Republikeins parlementslid. Hij suggereerde, zonder concreet bewijs,...
+- [Na werkzame leven tijd voor vrijheid? Niet voor Frans en Kiek, die 4 dagen per week op hun 6 kleinkinderen passen](https://www.ad.nl/binnenland/na-werkzame-leven-tijd-voor-vrijheid-niet-voor-frans-en-kiek-die-4-dagen-per-week-op-hun-6-kleinkinderen-passen~a614de04/)
+  > Onze columniste Kitty Herweijer had het deze week in een veelbesproken artikel over ‘kille grootouders’ die niet willen oppassen. Nou, opa en oma...
+- [Nieuwe obesitaspil op Nederlandse markt, maar let op: ‘Niet bedoeld voor je aanstaande kerstkilo’s’](https://www.ad.nl/gezond/nieuwe-obesitaspil-op-nederlandse-markt-maar-let-op-niet-bedoeld-voor-je-aanstaande-kerstkilos~a1d5946b/)
+  > De Amerikaanse farmaceut Eli Lilly brengt komende week een obesitaspil naar Nederland. Directeur Marco Frenken is enthousiast, professor Liesbeth van...
+- [Maan maakt comeback in Glazen Huis met nieuwe muziek, maar gaat de mist in: ‘Ik heb de foute tekst gezongen’](https://www.ad.nl/show/maan-maakt-comeback-in-glazen-huis-met-nieuwe-muziek-maar-gaat-de-mist-in-ik-heb-de-foute-tekst-gezongen~a3c74be4/)
+  > Maan heeft zondagochtend in het Glazen Huis nieuwe muziek ten gehore gebracht. Dat ging overigens niet zonder slag of stoot: de 29-jarige zangeres...
+- [Thierry Henry (49) is gespierder dan ooit en onthult geheim achter zijn sixpack: ‘Mijn manier om te mediteren’](https://www.ad.nl/voetbal/thierry-henry-49-is-gespierder-dan-ooit-en-onthult-geheim-achter-zijn-sixpack-mijn-manier-om-te-mediteren~ac1b85dd/)
+  > Op het eerste gezicht lijkt het de zoveelste bodybuilder, maar het is wel degelijk Thierry Henry op de cover van het tijdschrift Men’s Health. De...
+- [Krimbrug weer aangevallen door Oekraïne, Rusland neemt Zaporizja onder vuur](https://www.ad.nl/buitenland/krimbrug-weer-aangevallen-door-oekraine-rusland-neemt-zaporizja-onder-vuur~adfb97be/)
+  > Het Oekraïense leger heeft in de nacht van zaterdag op zondag opnieuw de Krimbrug aangevallen met drones en raketten. Het treinverkeer op de brug...
 
 ### Meest gelezen
 
@@ -48,16 +46,16 @@
 
 ### Laatste nieuws
 
-- [Luisterverhaal: Vervalst en gevaarlijk: de ongelijke strijd van de Luikse douane tegen de pakjestsunami](https://fd.nl/samenleving/1623296/luisterverhaal-vervalst-en-gevaarlijk-de-ongelijke-strijd-van-de-luikse-douane-tegen-de-pakjestsunami)
-  > Deze week hoor je over de Europese strijd tegen de Aziatische pakjestsunami.
-- [Tussenpaus uit Guyana moet machtsvacuüm bij VN voorkomen](https://fd.nl/politiek/1623290/tussenpaus-uit-guyana-moet-machtsvacuum-bij-vn-voorkomen)
-  > Een tijdelijke baas is nodig nu de leden van de VN-veiligheidsraad er maar niet in slagen een opvolger aan te wijzen voor secretaris-generaal António...
-- [‘Nederland wil achterstallig onderhoud van Oekraïense F-16’s deels overnemen van België’](https://fd.nl/politiek/1623383/nederland-wil-achterstallig-onderhoud-van-oekraiense-f-16s-deels-overnemen-van-belgie)
-  > Nederland wil een deel van de werkzaamheden op zich nemen omdat de achterstanden bij het Belgische bedrijf Sabena aanhouden.
-- [Franse telecomtrio tekent voor overname concurrent SFR voor €20,4 mrd](https://fd.nl/bedrijfsleven/1623352/franse-telecomtrio-tekent-voor-overname-concurrent-sfr-voor-20-4-mrd)
-  > Na het bereiken van een principeakkoord in juni, hebben de telecombedrijven nu een bindende overeenkomst getekend.
-- [AkzoNobel wil autolakdivisie verkopen aan private equity in aanloop naar fusie met Axalta](https://fd.nl/bedrijfsleven/1623351/akzonobel-wil-autolakdivisie-verkopen-aan-private-equity-in-aanloop-naar-fusie-met-axalta)
-  > Om de deadline voor de fusie te halen, acht ceo Greg Poux-Guillaume de verkoop aan een branchegenoot niet haalbaar.
+- [Opnieuw gewelddadig protest in Israël tegen nieuwe premier Eisenkot](https://fd.nl/politiek/1623355/opnieuw-gewelddadig-protest-in-israel-tegen-nieuwe-premier-eisenkot)
+  > Duizenden demonstranten raakten zaterdagavond slaags met de politie in de Israëlische hoofdstad Tel Aviv.
+- [JD Vance uitgejouwd tijdens toespraak voor jonge republikeinen: ‘Never Vance!’](https://fd.nl/politiek/1623384/jd-vance-uitgejouwd-tijdens-toespraak-voor-jonge-republikeinen-never-vance)
+  > Tijdens de bijeenkomst in Phoenix probeerde Vance, die mogelijk een gooi naar het presidentschap overweegt, zijn koers uit te stippelen voor de...
+- [‘VS verdenken Rusland van betrokkenheid bij explosies Servische munitiefabriek’](https://fd.nl/politiek/1623354/vs-verdenken-rusland-van-betrokkenheid-bij-explosies-servische-munitiefabriek)
+  > Russische betrokkenheid zou het traditionele bondgenootschap tussen de twee landen zwaar onder druk zetten.
+- [De herbewapening van Europa komt misschien wel op het verkeerde moment](https://fd.nl/opinie/1623080/herbewapening-europa-komt-misschien-wel-op-een-verkeerd-moment)
+  > Extreemrechtse partijen rukken in verschillende Europese landen op in de peilingen. Dat bedreigt de stabiliteit van Europa, juist nu het continent op...
+- [Student ontsloot 3,2 miljard aan cryptomunten en schreef zo het doodvonnis van de libra](https://fd.nl/financiele-markten/1623239/student-ontsloot-3-2-miljard-aan-cryptomunten-en-schreef-zo-het-doodvonnis-van-de-libra)
+  > Een voormalige student aan de TU Delft werkte als ‘validator’ aan het Open Libra Network en verkreeg via een omweg een fortuin aan cryptomunten.
 
 ### Meest gelezen
 
