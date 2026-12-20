@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 20-12-2026 om 10:39*
+*Laatst bijgewerkt: 20-12-2026 om 15:59*
 
 ---
 
@@ -8,16 +8,16 @@
 
 ### Laatste nieuws
 
-- [Honderden demonstranten lopen lichtjestocht tegen komst kerncentrales Biervliet](https://nos.nl/l/2644755)
-  > Honderden mensen hebben gisteravond in Biervliet, in de gemeente Terneuzen, geprotesteerd tegen de komst van twee kerncentrales in de regio. Vorige...
-- [25 jaar na de crisis van 2001 staat Argentinië weer voor grote uitdagingen](https://nos.nl/l/2644754)
-  > Precies 25 jaar geleden, op 20 december 2001, ontvluchtte de Argentijnse president Fernando de la Rúa met een helikopter het presidentieel paleis,...
-- [Servië vraagt internationale hulp bij onderzoek naar ontploffing munitiefabriek](https://nos.nl/l/2644751)
-  > Servië heeft om internationale hulp gevraagd bij het onderzoek naar de oorzaak van de explosies vorige week in een munitiefabriek. Volgens...
-- [VS valt opnieuw boot aan in Caribisch gebied, vier doden](https://nos.nl/l/2644743)
-  > Opnieuw hebben de Verenigde Staten een boot aangevallen in de Caribische Zee. Bij de luchtaanval werden vier mensen gedood, meldt het Amerikaanse...
-- [Politie ontruimt nachtclub Den Haag vanwege 'grimmige sfeer'](https://nos.nl/l/2644740)
-  > De politie in Den Haag heeft vannacht een einde gemaakt aan een feest in een nachtclub. Dat gebeurde volgens de politie omdat er "een grimmige sfeer"...
+- [Doden en gewonden bij beschieting rond protest Hezbollah-aanhangers in Beiroet](https://nos.nl/l/2644792)
+  > Bij een beschieting in de Libanese hoofdstad Beiroet rond een demonstratie van aanhangers van Hezbollah zijn twee mensen om het leven gekomen en...
+- [Man in Berlijn opgepakt die mogelijk aanslag op kerstmarkt wilde plegen](https://nos.nl/l/2644784)
+  > In de Duitse hoofdstad Berlijn is een 23-jarige man gearresteerd en preventief vastgezet. Hij wordt verdacht van het voorbereiden van een...
+- [Man doet zich voor als boa en spoort mensen aan vuurwerk af te steken](https://nos.nl/l/2644776)
+  > De politie heeft een 63-jarige man uit Laarbeek aangehouden die zichzelf in een video voordeed als buitengewoon opsporingsambtenaar (boa). In de...
+- [Zeker vier doden bij Russische aanvallen op Oekraïne, Krimbrug weer geraakt](https://nos.nl/l/2644768)
+  > Bij Russische aanvallen op het zuidoosten van Oekraïne zijn zeker vier mensen gedood. Ook raakten 65 anderen gewond, zegt de Oekraïense president...
+- [Echtpaar dat grootste kerstshow van Europa opzette in Duiven, stopt na 40 jaar](https://nos.nl/l/2644767)
+  > Wat begon als een kerstafdeling van een paar vierkante meter, groeide in veertig jaar uit tot de grootste kerstshow van Europa. Maar Gerard Niesink...
 
 ### Meest gelezen
 
@@ -27,16 +27,16 @@
 
 ### Laatste nieuws
 
-- [Na werkzame leven tijd voor vrijheid? Niet voor Frans en Kiek, die 4 dagen per week op hun 6 kleinkinderen passen](https://www.ad.nl/binnenland/na-werkzame-leven-tijd-voor-vrijheid-niet-voor-frans-en-kiek-die-4-dagen-per-week-op-hun-6-kleinkinderen-passen~a614de04/)
-  > Onze columniste Kitty Herweijer had het deze week in een veelbesproken artikel over ‘kille grootouders’ die niet willen oppassen. Nou, opa en oma...
-- [Nieuwe obesitaspil op Nederlandse markt, maar let op: ‘Niet bedoeld voor je aanstaande kerstkilo’s’](https://www.ad.nl/gezond/nieuwe-obesitaspil-op-nederlandse-markt-maar-let-op-niet-bedoeld-voor-je-aanstaande-kerstkilos~a1d5946b/)
-  > De Amerikaanse farmaceut Eli Lilly brengt komende week een obesitaspil naar Nederland. Directeur Marco Frenken is enthousiast, professor Liesbeth van...
-- [Maan maakt comeback in Glazen Huis met nieuwe muziek, maar gaat de mist in: ‘Ik heb de foute tekst gezongen’](https://www.ad.nl/show/maan-maakt-comeback-in-glazen-huis-met-nieuwe-muziek-maar-gaat-de-mist-in-ik-heb-de-foute-tekst-gezongen~a3c74be4/)
-  > Maan heeft zondagochtend in het Glazen Huis nieuwe muziek ten gehore gebracht. Dat ging overigens niet zonder slag of stoot: de 29-jarige zangeres...
-- [Thierry Henry (49) is gespierder dan ooit en onthult geheim achter zijn sixpack: ‘Mijn manier om te mediteren’](https://www.ad.nl/voetbal/thierry-henry-49-is-gespierder-dan-ooit-en-onthult-geheim-achter-zijn-sixpack-mijn-manier-om-te-mediteren~ac1b85dd/)
-  > Op het eerste gezicht lijkt het de zoveelste bodybuilder, maar het is wel degelijk Thierry Henry op de cover van het tijdschrift Men’s Health. De...
-- [Krimbrug weer aangevallen door Oekraïne, Rusland neemt Zaporizja onder vuur](https://www.ad.nl/buitenland/krimbrug-weer-aangevallen-door-oekraine-rusland-neemt-zaporizja-onder-vuur~adfb97be/)
-  > Het Oekraïense leger heeft in de nacht van zaterdag op zondag opnieuw de Krimbrug aangevallen met drones en raketten. Het treinverkeer op de brug...
+- [Go Ahead via topscorer dreigend in openingsfase tegen Ajax, Dies Janse op plek van niet fitte Youri Baas](https://www.ad.nl/voetbal/go-ahead-via-topscorer-dreigend-in-openingsfase-tegen-ajax-dies-janse-op-plek-van-niet-fitte-youri-baas~abb3e6e0/)
+  > Blijft Ajax in het spoor van koploper PSV? De Amsterdammers spelen vanmiddag een uitwedstrijd tegen Go Ahead Eagles. Volg het hier live.
+- [Shaqueel van Persie bood excuses aan in kleedkamer na rode kaart: ‘Dit kan je hem wel kwalijk nemen’](https://www.ad.nl/voetbal/shaqueel-van-persie-bood-excuses-aan-in-kleedkamer-na-rode-kaart-dit-kan-je-hem-wel-kwalijk-nemen~a88f81fbb/)
+  > Shaqueel van Persie heeft zijn excuses aangeboden in de kleedkamer van Feyenoord na zijn knullige rode kaart tijdens Feyenoord-FC Twente (1-4). De...
+- [Gezin prins William duikt het bos in voor nieuwe reeks kerstfoto’s](https://www.ad.nl/show/gezin-prins-william-duikt-het-bos-in-voor-nieuwe-reeks-kerstfotos~aaa42b4b/)
+  > Prins William, prinses Catherine en hun drie kinderen zijn het bos ingegaan voor hun kerstfotoshoot van dit jaar. Op de beelden, die zondag zijn...
+- [Geen Nederlanders in basis bij Arsenal en ManUnited, Rashford voor het eerst in maanden aan de aftrap](https://www.ad.nl/voetbal/geen-nederlanders-in-basis-bij-arsenal-en-manunited-rashford-voor-het-eerst-in-maanden-aan-de-aftrap~ac4bc48b/)
+  > Arsenal en Manchester United, twee grootmachten met twee verschillende verhalen. Arsenal is koploper van de Premier League, ManUnited staat...
+- [LIVE WK darts | Cor Dekker stunt opnieuw op WK darts, Jeffrey de Graaf strandt tegen debutant Drayton](https://www.ad.nl/darts/live-wk-darts-cor-dekker-stunt-opnieuw-op-wk-darts-jeffrey-de-graaf-strandt-tegen-debutant-drayton~af258365/)
+  > Het was de middag van de Scandinavische Nederlanders op het WK Darts. Cor Dekker uit Noorwegen en Jeffrey de Graaf streden om een plekje in de derde...
 
 ### Meest gelezen
 
@@ -46,16 +46,16 @@
 
 ### Laatste nieuws
 
-- [Opnieuw gewelddadig protest in Israël tegen nieuwe premier Eisenkot](https://fd.nl/politiek/1623355/opnieuw-gewelddadig-protest-in-israel-tegen-nieuwe-premier-eisenkot)
-  > Duizenden demonstranten raakten zaterdagavond slaags met de politie in de Israëlische hoofdstad Tel Aviv.
-- [JD Vance uitgejouwd tijdens toespraak voor jonge republikeinen: ‘Never Vance!’](https://fd.nl/politiek/1623384/jd-vance-uitgejouwd-tijdens-toespraak-voor-jonge-republikeinen-never-vance)
-  > Tijdens de bijeenkomst in Phoenix probeerde Vance, die mogelijk een gooi naar het presidentschap overweegt, zijn koers uit te stippelen voor de...
-- [‘VS verdenken Rusland van betrokkenheid bij explosies Servische munitiefabriek’](https://fd.nl/politiek/1623354/vs-verdenken-rusland-van-betrokkenheid-bij-explosies-servische-munitiefabriek)
-  > Russische betrokkenheid zou het traditionele bondgenootschap tussen de twee landen zwaar onder druk zetten.
-- [De herbewapening van Europa komt misschien wel op het verkeerde moment](https://fd.nl/opinie/1623080/herbewapening-europa-komt-misschien-wel-op-een-verkeerd-moment)
-  > Extreemrechtse partijen rukken in verschillende Europese landen op in de peilingen. Dat bedreigt de stabiliteit van Europa, juist nu het continent op...
-- [Student ontsloot 3,2 miljard aan cryptomunten en schreef zo het doodvonnis van de libra](https://fd.nl/financiele-markten/1623239/student-ontsloot-3-2-miljard-aan-cryptomunten-en-schreef-zo-het-doodvonnis-van-de-libra)
-  > Een voormalige student aan de TU Delft werkte als ‘validator’ aan het Open Libra Network en verkreeg via een omweg een fortuin aan cryptomunten.
+- [Senaat alsnog akkoord met strengere exportregels voor chiptechnologie](https://fd.nl/tech-en-innovatie/1623361/senaat-alsnog-akkoord-met-strengere-exportregels-voor-chiptechnologie)
+  > Mogelijk consequenties voor Nederlandse chipbedrijven, maar tekst is nog niet openbaar.
+- [Bedrijf waardeert Nederland minder: ‘Misschien niet meer zo’n aantrekkelijke plek om te investeren’](https://fd.nl/bedrijfsleven/1623387/bedrijf-waardeert-nederland-minder-misschien-niet-meer-zon-aantrekkelijke-plek-om-te-investeren)
+  > De onvrede kreeg deze week een gezicht, toen maritiem dienstverlener Boskalis aankondigde uit Nederland te vertrekken.
+- [België leeft in geleende tijd](https://fd.nl/financiele-markten/1623353/belgie-leeft-in-geleende-tijd)
+  > Het lukt de Belgische politiek niet om het huis financieel op orde te krijgen. Daarmee verspeelt het land kostbare tijd. Nu is de staatsschuld nog...
+- [Het eerste jaar van het kabinet-Jetten: wat kon er wel, wat niet, en wat was moeilijk?](https://fd.nl/politiek/1623204/het-eerste-jaar-van-het-kabinet-jetten-wat-kon-er-wel-wat-niet-en-wat-was-moeilijk)
+  > De laatste weken regende het besluiten en initiatieven bij het kabinet.  Maar het overheersende beeld van het eerste jaar van Rob Jetten is: veel...
+- [Verkoop adviesbureau ontaardt in ruzie over €7,2 mln: ‘Ik voel me continu aan het lijntje gehouden’](https://fd.nl/bedrijfsleven/1623255/verkoop-adviesbureau-ontaardt-in-ruzie-over-7-2-mln-ik-voel-me-continu-aan-het-lijntje-gehouden)
+  > Sherief Abdalla verkocht zijn belang in het Franse bedrijf Epsa voor €7,2 mln. Maar hij is nimmer betaald.
 
 ### Meest gelezen
 
