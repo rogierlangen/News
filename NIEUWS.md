@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 20-12-2026 om 19:56*
+*Laatst bijgewerkt: 20-12-2026 om 23:19*
 
 ---
 
@@ -8,16 +8,16 @@
 
 ### Laatste nieuws
 
-- [Maastricht krijgt herdenkingsmonument voor zwarte Amerikaanse WO II-soldaten](https://nos.nl/l/2644811)
-  > Het verwachte herdenkingsmonument voor zwarte soldaten die hebben geholpen bij de bevrijding van Nederland in de Tweede Wereldoorlog, komt in...
-- [Witte kerst? Het wordt de komende dagen juist warmer en regenachtig](https://nos.nl/l/2644806)
-  > Voor iedereen die nog een beetje droomde van een witte kerst: het is deze kerstvakantie erg zacht en het wordt alleen maar warmer. De kans op sneeuw...
-- [Prins William en gezin delen reeks nieuwe kerstfoto's, inclusief honden en kerstboom](https://nos.nl/l/2644803)
-  > De Britse prins William en zijn vrouw prinses Kate hebben hun jaarlijkse kerstfoto gepubliceerd. In tegenstelling tot voorgaande jaren kozen zij...
-- [Twee tieners die plannen hadden om aanslagen te plegen opgepakt in Frankrijk](https://nos.nl/l/2644800)
-  > De Franse autoriteiten hebben twee tieners met extreemrechtse ideeën opgepakt omdat ze plannen zouden hebben om aanslagen te plegen op meerdere...
-- [Vader van Kees Momma, bekend van documentaires over autisme, overleden](https://nos.nl/l/2644794)
-  > Willem Carel Momma is deze week op 96-jarige leeftijd overleden. Hij was de vader van Kees Momma (61) uit Velp, die bekend werd van documentaires...
+- [Amerikaanse Senaat verbiedt seksuele relaties tussen senatoren en medewerkers](https://nos.nl/l/2644844)
+  > De Amerikaanse Senaat heeft een reglementswijziging goedgekeurd waardoor seksuele relaties tussen senatoren en medewerkers niet langer zijn...
+- [Thaise politie vindt 120 gevangengezette migranten op onbewoond eiland](https://nos.nl/l/2644841)
+  > De Thaise politie heeft op een onbewoond eiland voor de kust meer dan 120 migranten aangetroffen, voornamelijk van de Rohingya-minderheid uit...
+- [Spoor tussen Coevorden en Bad Bentheim hersteld na sabotage, dienstregeling normaal](https://nos.nl/l/2644831)
+  > Na een week van vertragingen en uitgevallen treinen rijden vanaf morgenochtend de treinen op het traject tussen Coevorden en Bad Bentheim in...
+- [Twee Kamerleden Groep Markuszower stappen over naar Keijzer](https://nos.nl/l/2644829)
+  > De Kamerleden Shanna Schilder en Tamara ten Hove verlaten de fractie van de Groep Markuszower en stappen over naar de partij van Mona Keijzer. Ze...
+- [Twee doden in Iran door ontploffende auto, staatsmedia spreken van liquidatie](https://nos.nl/l/2644828)
+  > In de Iraanse hoofdstad Teheran zijn twee doden gevallen door een exploderende pick-uptruck. Het is nog onduidelijk hoe het voertuig vanmorgen tot...
 
 ### Meest gelezen
 
@@ -27,16 +27,16 @@
 
 ### Laatste nieuws
 
-- [Twee Kamerleden verlaten Groep Markuszower en voegen zich bij Mona Keijzer](https://www.ad.nl/politiek/twee-kamerleden-verlaten-groep-markuszower-en-voegen-zich-bij-mona-keijzer~af01ddf8/)
-  > De Tweede Kamerleden Shanna Schilder en Tamara ten Hove stappen over van de Groep Markuszower naar de nieuwe partij van Mona Keijzer. Ze vinden de...
-- [PSV kan Zwolse muur niet slechten in eerste helft, koploper wil gat met naaste belager Ajax vergroten](https://www.ad.nl/voetbal/psv-kan-zwolse-muur-niet-slechten-in-eerste-helft-koploper-wil-gat-met-naaste-belager-ajax-vergroten~a9999ff4/)
-  > PSV en PEC Zwolle sluiten het eredivisiejaar 2026 af in Eindhoven. Maakt de koploper geen fout tegen de Zwollenaren? Volg het hier live.
-- [Ze waren nog kinderen toen Fortuyn werd vermoord, nu volgen ze zijn politieke spoor](https://www.ad.nl/binnenland/ze-waren-nog-kinderen-toen-fortuyn-werd-vermoord-nu-volgen-ze-zijn-politieke-spoor~a5214251/)
-  > Ze maakten hem nooit bewust mee, maar Pim Fortuyn is hun grote voorbeeld. Drie jonge leiders van lokale partijen uit de regio grepen dit jaar de...
-- [LIVE WK Darts | Kevin Doets weer op voorsprong na bijna een 9-darter te hebben gegooid, later Wattimena en Littler](https://www.ad.nl/darts/live-wk-darts-kevin-doets-weer-op-voorsprong-na-bijna-een-9-darter-te-hebben-gegooid-later-wattimena-en-littler~a36566b7/)
-  > Het WK Darts dendert door! Nadat er vanmiddag al vier tweede ronde partijen zijn geweest, komen er daar vanavond nog vier bij. Daarbij ook genoeg...
-- [Eurostar slachtoffer van cyberaanval: mogelijk gegevens van klanten buitgemaakt](https://www.ad.nl/economie/eurostar-slachtoffer-van-cyberaanval-mogelijk-gegevens-van-klanten-buitgemaakt~a2a977b5/)
-  > De hogesnelheidsdienst Eurostar zegt slachtoffer te zijn geworden van een cyberaanval. Daarbij zijn mogelijk gegevens van passagiers gestolen, maar...
+- [Napoli-voorzitter sneert op social media naar Noa Lang: ‘Zulke fouten kun je niet maken’](https://www.ad.nl/voetbal/napoli-voorzitter-sneert-op-social-media-naar-noa-lang-zulke-fouten-kun-je-niet-maken~ae02fec3/)
+  > Noa Lang heeft het al een tijdje aan de stok met de supporters van Napoli en nu krijgt de Oranje-international ook kritiek van de eigen voorzitter....
+- [Twee doden gevonden in Rotterdamse woning, politie houdt rekening met misdrijf](https://www.ad.nl/binnenland/twee-doden-gevonden-in-rotterdamse-woning-politie-houdt-rekening-met-misdrijf~ae2179a7/)
+  > In een woning aan de Gijsinglaan in Rotterdam zijn twee overleden personen aangetroffen. De politie gaat uit van een misdrijf en is een uitgebreid...
+- [Twee Nederlanders al bij laatste 32, bekijk hier het resterende programma van tweede ronde](https://www.ad.nl/darts/twee-nederlanders-al-bij-laatste-32-bekijk-hier-het-resterende-programma-van-tweede-ronde~a67d3fee/)
+  > Nog negen van de achttien Nederlanders zijn over in Ally Pally. Het WK darts is in volle gang en op zondag 3 januari weten we wie zich de...
+- [Doets hoopt stiekem op WK-exit Littler en bijt van zich af na ‘mysterieuze’ teksten: ‘Moet ik dan liegen?’](https://www.ad.nl/darts/doets-hoopt-stiekem-op-wk-exit-littler-en-bijt-van-zich-af-na-mysterieuze-teksten-moet-ik-dan-liegen~a36566b7/)
+  > Kevin Doets ligt op koers voor de gedroomde vierde ronde tegen Luke ‘The Nuke’ Littler. De Nederlander én de wereldkampioen wonnen zondag, waardoor...
+- [Greaves (22) knikkert ook voormalig halvefinalist uit het WK na zinderende comeback: ‘Zit helemaal te trillen’](https://www.ad.nl/darts/greaves-22-knikkert-ook-voormalig-halvefinalist-uit-het-wk-na-zinderende-comeback-zit-helemaal-te-trillen~aa74f64b4/)
+  > Beau Greaves heeft het opnieuw geflikt: de 22-jarige dartster heeft na James Wade ook de Duitser Gabriel Clemens, vier jaar geleden nog halvefinalist...
 
 ### Meest gelezen
 
@@ -46,6 +46,8 @@
 
 ### Laatste nieuws
 
+- [Zorginstituut wil snellere beoordeling nieuwe medicijnen zodat patiënt deze eerder kan gebruiken](https://fd.nl/economie/1623377/zorginstituut-wil-snellere-beoordeling-nieuwe-medicijnen-zodat-patient-deze-eerder-kan-gebruiken)
+  > In een langverwacht advies pleit Zorginstituut Nederland voor een simpele en snellere manier om nieuwe medicijnen te beoordelen. Zo komen...
 - [Bijna gratis kinderopvang te duur](https://fd.nl/opinie/1623356/bijna-gratis-kinderopvang-te-duur)
   > Hoe sympathiek ook, de rekening voor het afschaffen van de kinderopvangtoeslag is te hoog. Voor de belastingbetaler, voor de sector en voor werkende...
 - [Problemen bij Bpost door hack](https://fd.nl/tech-en-innovatie/1623389/problemen-bij-bpost-door-hack)
@@ -54,8 +56,6 @@
   > De politie wordt gedwongen strenger te selecteren welke cyberaanvallen ze onderzoekt. ‘Je hoeft niet veel van techniek te weten om een hacker te...
 - [Senaat alsnog akkoord met strengere exportregels voor chiptechnologie](https://fd.nl/tech-en-innovatie/1623361/senaat-alsnog-akkoord-met-strengere-exportregels-voor-chiptechnologie)
   > Mogelijk consequenties voor Nederlandse chipbedrijven, maar tekst is nog niet openbaar.
-- [Bedrijf waardeert Nederland minder: ‘Misschien niet meer zo’n aantrekkelijke plek om te investeren’](https://fd.nl/bedrijfsleven/1623387/bedrijf-waardeert-nederland-minder-misschien-niet-meer-zon-aantrekkelijke-plek-om-te-investeren)
-  > De onvrede kreeg deze week een gezicht, toen maritiem dienstverlener Boskalis aankondigde uit Nederland te vertrekken.
 
 ### Meest gelezen
 
