@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 21-12-2026 om 04:47*
+*Laatst bijgewerkt: 21-12-2026 om 12:45*
 
 ---
 
@@ -8,17 +8,16 @@
 
 ### Laatste nieuws
 
-- [Twaalf automobilisten op de bon na kerstlichtjestocht in Sappemeer](https://nos.nl/l/2644848)
-  > Met hun auto's vol kerstlampjes wilden de deelnemers aan de zogenoemde Lichtjestour mensen een hart onder de riem steken. Maar de rit door het...
-- [Amerikaanse 52 jaar na moord geïdentificeerd, zoon dacht dat ze hem verlaten had](https://nos.nl/l/2644847)
-  > Een vrouw die 52 jaar geleden in de Amerikaanse staat Florida werd vermoord door seriemoordenaar Gerald Stano, is geïdentificeerd als Clara Marrone....
-- [Eurostar getroffen door cyberaanval, omvang datalek nog onbekend](https://nos.nl/l/2644846)
-  > Spoorbedrijf Eurostar is getroffen door een cyberaanval. Volgens het bedrijf werd de aanval donderdag ontdekt en zijn alle getroffen klanten...
-- [Twee doden in woning Rotterdam, politie houdt rekening met misdrijf](https://nos.nl/l/2644845)
-  > In een woning aan de Gijsinglaan in Rotterdam zijn twee overleden mensen aangetroffen. De politie gaat uit van een misdrijf.
-        De ruime...
-- [Amerikaanse Senaat verbiedt seksuele relaties tussen senatoren en medewerkers](https://nos.nl/l/2644844)
-  > De Amerikaanse Senaat heeft een reglementswijziging goedgekeurd waardoor seksuele relaties tussen senatoren en medewerkers niet langer zijn...
+- [Verdriet bij voetbalclub Hoeksche Waard: twee doden en zwaargewonde bij ongelukken](https://nos.nl/l/2644889)
+  > Een voetbalvereniging in de gemeente Hoeksche Waard heeft in een week tijd twee leden verloren bij verschillende auto-ongelukken. Een derde lid...
+- [WHO-topman: 'Vrede is het beste medicijn om einde aan ebola-epidemie te maken'](https://nos.nl/l/2644888)
+  > Vrede is het beste medicijn om een einde te maken aan de ebola-epidemie in de Democratische Republiek Congo. Dat zegt Tedros Adhanom Ghebreyesus, de...
+- [Consumentenbond: energieleveranciers maken onduidelijke jaarafrekening](https://nos.nl/l/2644874)
+  > Energieleveranciers houden zich niet aan de afspraken over het duidelijk informeren van klanten als het gaat om de jaarafrekening. Dat meldt de...
+- [Doden in Rotterdam zijn man en vrouw, buurtbewoners spreken van jong stel](https://nos.nl/l/2644873)
+  > De twee mensen die gisteravond laat dood in een woning in Rotterdam zijn aangetroffen, zijn een man en een vrouw. Dat meldt de politie, die uitgaat...
+- [Vanwege droogte en piekbuien trekt overheid waterbeheer meer naar zich toe](https://nos.nl/l/2644871)
+  > De landelijke overheid gaat zich actiever bemoeien met het waterbeleid, onder meer op het gebied van wateroverlast, droogte en drinkwater. Dat...
 
 ### Meest gelezen
 
@@ -28,16 +27,16 @@
 
 ### Laatste nieuws
 
-- [Slechts 12,2 procent van de vrouwen beviel thuis in 2025, helft kiest voor pijnbestrijding](https://www.ad.nl/binnenland/slechts-12-2-procent-van-de-vrouwen-beviel-thuis-in-2025-helft-kiest-voor-pijnbestrijding~a9c855ea/)
-  > Nog nooit waren er zo weinig thuisbevallingen. In 2025 beviel nog maar 12,2 procent van de zwangere vrouwen thuis. In de jaren 90 beviel nog zo’n 40...
-- [OpenAI grijpt in nadat AI-agenten op eigen houtje groepsbruiloft plannen](https://www.ad.nl/tech/openai-grijpt-in-nadat-ai-agenten-op-eigen-houtje-groepsbruiloft-plannen~afa6291e/)
-  > OpenAI heeft een experiment met een intern AI-model stilgelegd nadat de betrokken AI-agenten er een eigen agenda op na waren gaan houden. De agenten,...
-- [Edwin van der Sar (56) hijst zich weer even in keeperstrui voor afscheidswedstrijd Carlos Tevez](https://www.ad.nl/sport/edwin-van-der-sar-56-hijst-zich-weer-even-in-keeperstrui-voor-afscheidswedstrijd-carlos-tevez~a007a232/)
-  > Edwin van der Sar heeft voor een speciale gelegenheid weer even zijn keeperskleren aangetrokken. De 56-jarige voormalige doelman van het Nederlands...
-- [LIVE Midden-Oosten | Brand uitgebroken op twee schepen in Straat van Hormuz na aanval met onbekend projectiel](https://www.ad.nl/buitenland/liveblog-oorlog-midden-oosten~ac528ac3/)
-  > In de Straat van Hormuz is in de nacht van zondag op maandag brand uitgebroken op een olietanker en een vrachtschip bij twee afzonderlijke aanvallen...
-- [Meta verwijdert overlijdensbericht Braziliaanse inheemse leider Raoni Metuktire vanwege ontbloot bovenlijf](https://www.ad.nl/buitenland/meta-verwijdert-overlijdensbericht-braziliaanse-inheemse-leider-raoni-metuktire-vanwege-ontbloot-bovenlijf~ae6b5147/)
-  > Facebook- en Instagram-eigenaar Meta heeft een bericht over het overlijden van de Braziliaanse inheemse leider Raoni Metuktire verwijderd, omdat hij...
+- [De verrassing van eerste seizoenshelft: Heerenveen heeft swingend imago uit tijd van Foppe weer terug](https://www.ad.nl/voetbal/de-verrassing-van-eerste-seizoenshelft-heerenveen-heeft-swingend-imago-uit-tijd-van-foppe-weer-terug~ac7c12e1/)
+  > SC Heerenveen staat verrassend derde bij de winterstop. Al is de Friese ploeg - tot op zekere hoogte - óók een voorbeeld van de maakbaarheid van...
+- [Aangetroffen lichamen in woning Rotterdam zijn van 28-jarige vrouw en 29-jarige man](https://www.ad.nl/rotterdam/aangetroffen-lichamen-in-woning-rotterdam-zijn-van-28-jarige-vrouw-en-29-jarige-man~a3a7776b/)
+  > De lichamen die zondagavond zijn aangetroffen in een woning aan de Gijsinglaan in Rotterdam-West zijn van 28-jarige vrouw en een 29-jarige man uit...
+- [Oud-wereldkampioen Rob Cross speelt in laatste partij van de middag tegen Duitser, nu eerst William O’Connor](https://www.ad.nl/darts/oud-wereldkampioen-rob-cross-speelt-in-laatste-partij-van-de-middag-tegen-duitser-nu-eerst-william-oconnor~afc06266/)
+  > Dag 11 inmiddels bij het WK Darts. Daarin hebben we geen Nederlandse inbreng aan de oche, maar wel een oud-wereldkampioen in de vorm van Rob Cross....
+- [Twee verdwaalde ijsberen doodgeschoten in IJsland: ‘Onvoorspelbare roofdieren’](https://www.ad.nl/buitenland/twee-verdwaalde-ijsberen-doodgeschoten-in-ijsland-onvoorspelbare-roofdieren~a3411d30/)
+  > De politie heeft in IJsland twee ijsberen gedood tijdens een uitgebreide operatie met een helikopter, drones en thermische camera’s. Dat melden...
+- [Politie vindt 240 ontvoerde migranten op onbewoonde Thaise eilanden](https://www.ad.nl/buitenland/politie-vindt-240-ontvoerde-migranten-op-onbewoonde-thaise-eilanden~a66ad574/)
+  > Op verschillende kleine eilanden in de Thaise provincie Krabi heeft de politie 240 ontvoerde migranten aangetroffen. Ze werden er mishandeld en in...
 
 ### Meest gelezen
 
@@ -47,16 +46,16 @@
 
 ### Laatste nieuws
 
-- [Misstanden op Schiphol bij Emirates-dochter Dnata](https://fd.nl/economie/1623376/misstanden-op-schiphol-bij-emirates-dochter-dnata)
-  > Vandaag in Dagkoers: Levensgevaarlijke situaties op Schiphol, een terugblik op het eerste jaar van het kabinet-Jetten en nieuwe plannen voor de...
-- [AI in de klas maakt kinderen lui, niet slimmer](https://fd.nl/opinie/1622782/ai-in-de-klas-maakt-kinderen-lui-niet-slimmer)
-  > Bijna 40% van de kinderen dreigt nu al laaggeletterd de school te verlaten. Met meer AI in de klas worden kinderen echt niet slimmer. Laat ze vooral...
-- [Booskalis](https://fd.nl/opinie/1623388/booskalis)
-  > Wat ze in Luxemburg goed kunnen is slim bedrijfjes opzetten, lege hulzen met geen ander doel dan de jurisdictie van andere landen omzeilen.
-- [Vijf nieuwe franchisevestigingen van LaminaatenParket.nl voor Floors Group](https://fd.nl/bedrijfsleven/1623295/vijf-nieuwe-franchisevestigingen-van-laminaatenparket-nl-voor-floors-group)
-  > De vloerenleverancier komt met deze overname uit op zeven eigen winkels. Het bedrijf wil marktleider in Nederland worden.
-- [Boskalis als ‘kanarie in de kolenmijn’ van het Nederlandse vestigingsklimaat](https://fd.nl/bedrijfsleven/1623291/boskalis-als-kanarie-in-de-kolenmijn-van-het-nederlandse-vestigingsklimaat)
-  > Het vertrek van Boskalis uit Nederland leidt tot veel commotie. Er klinkt ook scepsis over een van de aanleidingen voor de verhuizing: een wet voor...
+- [Prijskaartje voor de Einstein-telescoop blijft oplopen: €4,7 mrd](https://fd.nl/politiek/1623416/prijskaartje-voor-de-einstein-telescoop-blijft-oplopen-4-7-mrd)
+  > Het prestigieuze Europese project, dat mogelijk in Zuid-Limburg zal worden uitgevoerd, wordt duurder dan gedacht. In 2019 ging een raming nog uit van...
+- [Het blijft gissen welke problemen Boskalis oplost door te verhuizen](https://fd.nl/opinie/1623477/het-blijft-gissen-welke-problemen-boskalis-oplost-door-te-verhuizen)
+  > Boskalis verhuist naar Luxemburg en noemt daar tal van juridische redenen voor. Maar al na een eenvoudige analyse houden die nauwelijks stand.
+- [Met horeca-tv wordt Heineken verkoper van reclameruimte](https://fd.nl/bedrijfsleven/1623242/met-horeca-tv-wordt-heineken-verkoper-van-reclameruimte)
+  > De bierbrouwer voegt zich in het rijtje merken en bedrijven die hun klantdata en digitale kanalen gebruiken om advertentieruimte te verkopen.
+- [Dezelfde boodschappen, een andere prijs: AI bepaalt wat de klant betaalt](https://fd.nl/bedrijfsleven/1621453/dezelfde-boodschappen-een-andere-prijs-ai-bepaalt-wat-de-klant-betaalt)
+  > Op basis van persoonlijke data kan AI razendsnel bepalen wat een consument bereid is te betalen. In de VS komen verschillende prijzen voor hetzelfde...
+- [Ook Elon Musk moet bij ASML op zijn beurt wachten. Cfo Roger Dassen: ‘We staan niet toe dat enkele grote spelers de rest buitensluiten’](https://fd.nl/bedrijfsleven/1623111/ook-elon-musk-moet-bij-asml-op-zijn-beurt-wachten-we-staan-niet-toe-dat-enkele-grote-spelers-de-rest-buitensluiten)
+  > ASML staat in het middelpunt van een turbulente geopolitieke strijd tussen de VS en China. Cfo Roger Dassen moet laveren tussen grote internationale...
 
 ### Meest gelezen
 
