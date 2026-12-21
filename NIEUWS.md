@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 21-12-2026 om 12:45*
+*Laatst bijgewerkt: 21-12-2026 om 21:32*
 
 ---
 
@@ -8,16 +8,16 @@
 
 ### Laatste nieuws
 
-- [Verdriet bij voetbalclub Hoeksche Waard: twee doden en zwaargewonde bij ongelukken](https://nos.nl/l/2644889)
-  > Een voetbalvereniging in de gemeente Hoeksche Waard heeft in een week tijd twee leden verloren bij verschillende auto-ongelukken. Een derde lid...
-- [WHO-topman: 'Vrede is het beste medicijn om einde aan ebola-epidemie te maken'](https://nos.nl/l/2644888)
-  > Vrede is het beste medicijn om een einde te maken aan de ebola-epidemie in de Democratische Republiek Congo. Dat zegt Tedros Adhanom Ghebreyesus, de...
-- [Consumentenbond: energieleveranciers maken onduidelijke jaarafrekening](https://nos.nl/l/2644874)
-  > Energieleveranciers houden zich niet aan de afspraken over het duidelijk informeren van klanten als het gaat om de jaarafrekening. Dat meldt de...
-- [Doden in Rotterdam zijn man en vrouw, buurtbewoners spreken van jong stel](https://nos.nl/l/2644873)
-  > De twee mensen die gisteravond laat dood in een woning in Rotterdam zijn aangetroffen, zijn een man en een vrouw. Dat meldt de politie, die uitgaat...
-- [Vanwege droogte en piekbuien trekt overheid waterbeheer meer naar zich toe](https://nos.nl/l/2644871)
-  > De landelijke overheid gaat zich actiever bemoeien met het waterbeleid, onder meer op het gebied van wateroverlast, droogte en drinkwater. Dat...
+- ['Koning' van de Egyptische muziek Mohamed Mounir (72) overleden](https://nos.nl/l/2644946)
+  > De Egyptische zanger Mohamed Mounir is op 72-jarige leeftijd overleden. De zanger werd decennialang gezien als een van de invloedrijkste artiesten in...
+- [Kind omgekomen bij mogelijk verkeersongeluk Noordwolde, politie zoekt bestuurder](https://nos.nl/l/2644944)
+  > In Noordwolde, in Friesland, is een kind omgekomen. Wat er precies is gebeurd, is niet duidelijk. De politie spreekt van een incident, "mogelijk een...
+- [Politie vindt kilo's zeer zwaar vuurwerk in woning in Almere, deel verstopt in bankstel](https://nos.nl/l/2644942)
+  > De politie heeft vanochtend tijdens een huiszoeking in Almere tientallen kilo's zeer zwaar vuurwerk in beslag genomen. Een deel van de 75 kilo die de...
+- [Premier Groenland vreesde net als Maduro door VS te worden ontvoerd](https://nos.nl/l/2644940)
+  > De premier van Groenland hield dit jaar rekening met het scenario dat hij door de Verenigde Staten ontvoerd zou worden, zoals de VS ook had gedaan...
+- [Jongetje geboren op vlucht van Guadeloupe naar Parijs, baby krijgt vliegreizen cadeau](https://nos.nl/l/2644932)
+  > Een zwangere vrouw die vorige week woensdag op Guadeloupe het vliegtuig pakte naar Parijs is tijdens deze vlucht bevallen. Volgens Franse media werd...
 
 ### Meest gelezen
 
@@ -27,16 +27,16 @@
 
 ### Laatste nieuws
 
-- [De verrassing van eerste seizoenshelft: Heerenveen heeft swingend imago uit tijd van Foppe weer terug](https://www.ad.nl/voetbal/de-verrassing-van-eerste-seizoenshelft-heerenveen-heeft-swingend-imago-uit-tijd-van-foppe-weer-terug~ac7c12e1/)
-  > SC Heerenveen staat verrassend derde bij de winterstop. Al is de Friese ploeg - tot op zekere hoogte - óók een voorbeeld van de maakbaarheid van...
-- [Aangetroffen lichamen in woning Rotterdam zijn van 28-jarige vrouw en 29-jarige man](https://www.ad.nl/rotterdam/aangetroffen-lichamen-in-woning-rotterdam-zijn-van-28-jarige-vrouw-en-29-jarige-man~a3a7776b/)
-  > De lichamen die zondagavond zijn aangetroffen in een woning aan de Gijsinglaan in Rotterdam-West zijn van 28-jarige vrouw en een 29-jarige man uit...
-- [Oud-wereldkampioen Rob Cross speelt in laatste partij van de middag tegen Duitser, nu eerst William O’Connor](https://www.ad.nl/darts/oud-wereldkampioen-rob-cross-speelt-in-laatste-partij-van-de-middag-tegen-duitser-nu-eerst-william-oconnor~afc06266/)
-  > Dag 11 inmiddels bij het WK Darts. Daarin hebben we geen Nederlandse inbreng aan de oche, maar wel een oud-wereldkampioen in de vorm van Rob Cross....
-- [Twee verdwaalde ijsberen doodgeschoten in IJsland: ‘Onvoorspelbare roofdieren’](https://www.ad.nl/buitenland/twee-verdwaalde-ijsberen-doodgeschoten-in-ijsland-onvoorspelbare-roofdieren~a3411d30/)
-  > De politie heeft in IJsland twee ijsberen gedood tijdens een uitgebreide operatie met een helikopter, drones en thermische camera’s. Dat melden...
-- [Politie vindt 240 ontvoerde migranten op onbewoonde Thaise eilanden](https://www.ad.nl/buitenland/politie-vindt-240-ontvoerde-migranten-op-onbewoonde-thaise-eilanden~a66ad574/)
-  > Op verschillende kleine eilanden in de Thaise provincie Krabi heeft de politie 240 ontvoerde migranten aangetroffen. Ze werden er mishandeld en in...
+- [LIVE WK Darts | Humphries begonnen aan derde partij van de avond, 17-jarige Self na sensationele wedstrijd naar volgende ronde](https://www.ad.nl/darts/live-wk-darts-humphries-begonnen-aan-derde-partij-van-de-avond-17-jarige-self-na-sensationele-wedstrijd-naar-volgende-ronde~afc06266/)
+  > Dag 11 op het WK Darts, zonder Nederlandse inbreng. Ratajski, Gawlas, Edhouse  en ex-wereldkampioen Cross plaatsten zich vanmiddag voor de volgende...
+- [Test elektrische Mercedes C-klasse: techniek en comfort zijn helemaal top](https://www.ad.nl/auto/test-elektrische-mercedes-c-klasse-techniek-en-comfort-zijn-helemaal-top~abb04cb3/)
+  > De elektrische Mercedes C-klasse heeft een heel andere technische basis dan zijn broer die op benzine rijdt. Hij is 13 cm langer en blijkt in veel...
+- [Xander de Buisonjé als kind misbruikt onder bedreiging van pistool: ‘Bij mij stond liefde gelijk aan misbruik’](https://www.ad.nl/show/xander-de-buisonje-als-kind-misbruikt-onder-bedreiging-van-pistool-bij-mij-stond-liefde-gelijk-aan-misbruik~a2ad5de7/)
+  > Xander de Buisonjé heeft zich in het SBS 6-programma Het waren 2 fantastische dagen uitgelaten over het seksueel misbruik waarvan hij als kind...
+- [Dorrit (73) koopt droomhuis in Tilburg, maar belandt in een nachtmerrie door een extra a’tje](https://www.ad.nl/wonen/dorrit-73-koopt-droomhuis-in-tilburg-maar-belandt-in-een-nachtmerrie-door-een-extra-atje~a4ced997/)
+  > Wat was Dorrit Smit (73) blij met de woning die ze in april 2024 in Tilburg kocht. Bijna drie jaar later leeft ze in een nachtmerrie. De vorige...
+- [Wat zeg je als je kind niet meer wil leven? Maartje weet hoe moeilijk dat is, en helpt nu mee aan tool voor ouders](https://www.ad.nl/binnenland/wat-zeg-je-als-je-kind-niet-meer-wil-leven-maartje-weet-hoe-moeilijk-dat-is-en-helpt-nu-mee-aan-tool-voor-ouders~a92934820/)
+  > Kerst draait voor veel gezinnen om gezellig samenzijn. Maar voor ouders die vermoeden dat hun kind suïcidale gedachten heeft, kan die periode juist...
 
 ### Meest gelezen
 
@@ -46,16 +46,16 @@
 
 ### Laatste nieuws
 
-- [Prijskaartje voor de Einstein-telescoop blijft oplopen: €4,7 mrd](https://fd.nl/politiek/1623416/prijskaartje-voor-de-einstein-telescoop-blijft-oplopen-4-7-mrd)
-  > Het prestigieuze Europese project, dat mogelijk in Zuid-Limburg zal worden uitgevoerd, wordt duurder dan gedacht. In 2019 ging een raming nog uit van...
-- [Het blijft gissen welke problemen Boskalis oplost door te verhuizen](https://fd.nl/opinie/1623477/het-blijft-gissen-welke-problemen-boskalis-oplost-door-te-verhuizen)
-  > Boskalis verhuist naar Luxemburg en noemt daar tal van juridische redenen voor. Maar al na een eenvoudige analyse houden die nauwelijks stand.
-- [Met horeca-tv wordt Heineken verkoper van reclameruimte](https://fd.nl/bedrijfsleven/1623242/met-horeca-tv-wordt-heineken-verkoper-van-reclameruimte)
-  > De bierbrouwer voegt zich in het rijtje merken en bedrijven die hun klantdata en digitale kanalen gebruiken om advertentieruimte te verkopen.
-- [Dezelfde boodschappen, een andere prijs: AI bepaalt wat de klant betaalt](https://fd.nl/bedrijfsleven/1621453/dezelfde-boodschappen-een-andere-prijs-ai-bepaalt-wat-de-klant-betaalt)
-  > Op basis van persoonlijke data kan AI razendsnel bepalen wat een consument bereid is te betalen. In de VS komen verschillende prijzen voor hetzelfde...
-- [Ook Elon Musk moet bij ASML op zijn beurt wachten. Cfo Roger Dassen: ‘We staan niet toe dat enkele grote spelers de rest buitensluiten’](https://fd.nl/bedrijfsleven/1623111/ook-elon-musk-moet-bij-asml-op-zijn-beurt-wachten-we-staan-niet-toe-dat-enkele-grote-spelers-de-rest-buitensluiten)
-  > ASML staat in het middelpunt van een turbulente geopolitieke strijd tussen de VS en China. Cfo Roger Dassen moet laveren tussen grote internationale...
+- [Kerstrallykoorts op Wall Street: al vier dagen op rij groene cijfers](https://fd.nl/bedrijfsleven/1623502/kerstrallykoorts-op-wall-street-al-vier-dagen-op-rij-groene-cijfers)
+  > Wall Street sluit eerder op donderdag en houdt vrijdag de deuren helemaal dicht.
+- [Dochter Philips schikt definitief voor €288 mln in apneu-affaire](https://fd.nl/bedrijfsleven/1623432/dochter-philips-schikt-definitief-voor-288-mln-in-apneu-affaire)
+  > Philips Respironics is in de VS een schikking overeengekomen met het Amerikaanse ministerie van justitie in de apneuzaak.
+- [Boskalis is uitzondering, maar wel een zorgelijk signaal](https://fd.nl/opinie/1623417/boskalis-is-uitzondering-maar-wel-een-zorgelijk-signaal)
+  > Het zwalkende overheidsbeleid van de afgelopen jaren is een belangrijke reden voor onvrede bij bedrijven. Toch wijst het vertrek van Boskalis niet...
+- [Chatbot Claude mag geen AI-kennis meer delen van Anthropic](https://fd.nl/bedrijfsleven/1623429/chatbot-claude-mag-geen-ai-kennis-meer-delen-van-anthropic)
+  > Het AI-bedrijf zegt dat het daarmee wil voorkomen dat Claude-gebruikers ‘oncontroleerbare AI’ ontwikkelen die biowapens fabriceert of gaat hacken....
+- [Oud-premier Servië opgepakt bij corruptieonderzoek](https://fd.nl/politiek/1623428/oud-premier-servie-opgepakt-bij-corruptieonderzoek)
+  > Milos Vucevic wordt verdacht van ambtsmisbruik, belastingontduiking en witwassen.
 
 ### Meest gelezen
 
