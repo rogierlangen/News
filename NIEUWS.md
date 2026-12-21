@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 20-12-2026 om 23:19*
+*Laatst bijgewerkt: 21-12-2026 om 04:47*
 
 ---
 
@@ -8,16 +8,17 @@
 
 ### Laatste nieuws
 
+- [Twaalf automobilisten op de bon na kerstlichtjestocht in Sappemeer](https://nos.nl/l/2644848)
+  > Met hun auto's vol kerstlampjes wilden de deelnemers aan de zogenoemde Lichtjestour mensen een hart onder de riem steken. Maar de rit door het...
+- [Amerikaanse 52 jaar na moord geïdentificeerd, zoon dacht dat ze hem verlaten had](https://nos.nl/l/2644847)
+  > Een vrouw die 52 jaar geleden in de Amerikaanse staat Florida werd vermoord door seriemoordenaar Gerald Stano, is geïdentificeerd als Clara Marrone....
+- [Eurostar getroffen door cyberaanval, omvang datalek nog onbekend](https://nos.nl/l/2644846)
+  > Spoorbedrijf Eurostar is getroffen door een cyberaanval. Volgens het bedrijf werd de aanval donderdag ontdekt en zijn alle getroffen klanten...
+- [Twee doden in woning Rotterdam, politie houdt rekening met misdrijf](https://nos.nl/l/2644845)
+  > In een woning aan de Gijsinglaan in Rotterdam zijn twee overleden mensen aangetroffen. De politie gaat uit van een misdrijf.
+        De ruime...
 - [Amerikaanse Senaat verbiedt seksuele relaties tussen senatoren en medewerkers](https://nos.nl/l/2644844)
   > De Amerikaanse Senaat heeft een reglementswijziging goedgekeurd waardoor seksuele relaties tussen senatoren en medewerkers niet langer zijn...
-- [Thaise politie vindt 120 gevangengezette migranten op onbewoond eiland](https://nos.nl/l/2644841)
-  > De Thaise politie heeft op een onbewoond eiland voor de kust meer dan 120 migranten aangetroffen, voornamelijk van de Rohingya-minderheid uit...
-- [Spoor tussen Coevorden en Bad Bentheim hersteld na sabotage, dienstregeling normaal](https://nos.nl/l/2644831)
-  > Na een week van vertragingen en uitgevallen treinen rijden vanaf morgenochtend de treinen op het traject tussen Coevorden en Bad Bentheim in...
-- [Twee Kamerleden Groep Markuszower stappen over naar Keijzer](https://nos.nl/l/2644829)
-  > De Kamerleden Shanna Schilder en Tamara ten Hove verlaten de fractie van de Groep Markuszower en stappen over naar de partij van Mona Keijzer. Ze...
-- [Twee doden in Iran door ontploffende auto, staatsmedia spreken van liquidatie](https://nos.nl/l/2644828)
-  > In de Iraanse hoofdstad Teheran zijn twee doden gevallen door een exploderende pick-uptruck. Het is nog onduidelijk hoe het voertuig vanmorgen tot...
 
 ### Meest gelezen
 
@@ -27,16 +28,16 @@
 
 ### Laatste nieuws
 
-- [Napoli-voorzitter sneert op social media naar Noa Lang: ‘Zulke fouten kun je niet maken’](https://www.ad.nl/voetbal/napoli-voorzitter-sneert-op-social-media-naar-noa-lang-zulke-fouten-kun-je-niet-maken~ae02fec3/)
-  > Noa Lang heeft het al een tijdje aan de stok met de supporters van Napoli en nu krijgt de Oranje-international ook kritiek van de eigen voorzitter....
-- [Twee doden gevonden in Rotterdamse woning, politie houdt rekening met misdrijf](https://www.ad.nl/binnenland/twee-doden-gevonden-in-rotterdamse-woning-politie-houdt-rekening-met-misdrijf~ae2179a7/)
-  > In een woning aan de Gijsinglaan in Rotterdam zijn twee overleden personen aangetroffen. De politie gaat uit van een misdrijf en is een uitgebreid...
-- [Twee Nederlanders al bij laatste 32, bekijk hier het resterende programma van tweede ronde](https://www.ad.nl/darts/twee-nederlanders-al-bij-laatste-32-bekijk-hier-het-resterende-programma-van-tweede-ronde~a67d3fee/)
-  > Nog negen van de achttien Nederlanders zijn over in Ally Pally. Het WK darts is in volle gang en op zondag 3 januari weten we wie zich de...
-- [Doets hoopt stiekem op WK-exit Littler en bijt van zich af na ‘mysterieuze’ teksten: ‘Moet ik dan liegen?’](https://www.ad.nl/darts/doets-hoopt-stiekem-op-wk-exit-littler-en-bijt-van-zich-af-na-mysterieuze-teksten-moet-ik-dan-liegen~a36566b7/)
-  > Kevin Doets ligt op koers voor de gedroomde vierde ronde tegen Luke ‘The Nuke’ Littler. De Nederlander én de wereldkampioen wonnen zondag, waardoor...
-- [Greaves (22) knikkert ook voormalig halvefinalist uit het WK na zinderende comeback: ‘Zit helemaal te trillen’](https://www.ad.nl/darts/greaves-22-knikkert-ook-voormalig-halvefinalist-uit-het-wk-na-zinderende-comeback-zit-helemaal-te-trillen~aa74f64b4/)
-  > Beau Greaves heeft het opnieuw geflikt: de 22-jarige dartster heeft na James Wade ook de Duitser Gabriel Clemens, vier jaar geleden nog halvefinalist...
+- [Slechts 12,2 procent van de vrouwen beviel thuis in 2025, helft kiest voor pijnbestrijding](https://www.ad.nl/binnenland/slechts-12-2-procent-van-de-vrouwen-beviel-thuis-in-2025-helft-kiest-voor-pijnbestrijding~a9c855ea/)
+  > Nog nooit waren er zo weinig thuisbevallingen. In 2025 beviel nog maar 12,2 procent van de zwangere vrouwen thuis. In de jaren 90 beviel nog zo’n 40...
+- [OpenAI grijpt in nadat AI-agenten op eigen houtje groepsbruiloft plannen](https://www.ad.nl/tech/openai-grijpt-in-nadat-ai-agenten-op-eigen-houtje-groepsbruiloft-plannen~afa6291e/)
+  > OpenAI heeft een experiment met een intern AI-model stilgelegd nadat de betrokken AI-agenten er een eigen agenda op na waren gaan houden. De agenten,...
+- [Edwin van der Sar (56) hijst zich weer even in keeperstrui voor afscheidswedstrijd Carlos Tevez](https://www.ad.nl/sport/edwin-van-der-sar-56-hijst-zich-weer-even-in-keeperstrui-voor-afscheidswedstrijd-carlos-tevez~a007a232/)
+  > Edwin van der Sar heeft voor een speciale gelegenheid weer even zijn keeperskleren aangetrokken. De 56-jarige voormalige doelman van het Nederlands...
+- [LIVE Midden-Oosten | Brand uitgebroken op twee schepen in Straat van Hormuz na aanval met onbekend projectiel](https://www.ad.nl/buitenland/liveblog-oorlog-midden-oosten~ac528ac3/)
+  > In de Straat van Hormuz is in de nacht van zondag op maandag brand uitgebroken op een olietanker en een vrachtschip bij twee afzonderlijke aanvallen...
+- [Meta verwijdert overlijdensbericht Braziliaanse inheemse leider Raoni Metuktire vanwege ontbloot bovenlijf](https://www.ad.nl/buitenland/meta-verwijdert-overlijdensbericht-braziliaanse-inheemse-leider-raoni-metuktire-vanwege-ontbloot-bovenlijf~ae6b5147/)
+  > Facebook- en Instagram-eigenaar Meta heeft een bericht over het overlijden van de Braziliaanse inheemse leider Raoni Metuktire verwijderd, omdat hij...
 
 ### Meest gelezen
 
@@ -46,16 +47,16 @@
 
 ### Laatste nieuws
 
-- [Zorginstituut wil snellere beoordeling nieuwe medicijnen zodat patiënt deze eerder kan gebruiken](https://fd.nl/economie/1623377/zorginstituut-wil-snellere-beoordeling-nieuwe-medicijnen-zodat-patient-deze-eerder-kan-gebruiken)
-  > In een langverwacht advies pleit Zorginstituut Nederland voor een simpele en snellere manier om nieuwe medicijnen te beoordelen. Zo komen...
-- [Bijna gratis kinderopvang te duur](https://fd.nl/opinie/1623356/bijna-gratis-kinderopvang-te-duur)
-  > Hoe sympathiek ook, de rekening voor het afschaffen van de kinderopvangtoeslag is te hoog. Voor de belastingbetaler, voor de sector en voor werkende...
-- [Problemen bij Bpost door hack](https://fd.nl/tech-en-innovatie/1623389/problemen-bij-bpost-door-hack)
-  > Webshops kunnen zondagavond nog altijd geen nieuwe verzendingen via het bedrijf doen.
-- [Cyberdreiging groeit politie boven het hoofd na explosie van hacks: ‘We kunnen niet alles oppakken’](https://fd.nl/samenleving/1623254/cyberdreiging-groeit-politie-boven-het-hoofd-na-explosie-van-hacks-we-kunnen-niet-alles-oppakken)
-  > De politie wordt gedwongen strenger te selecteren welke cyberaanvallen ze onderzoekt. ‘Je hoeft niet veel van techniek te weten om een hacker te...
-- [Senaat alsnog akkoord met strengere exportregels voor chiptechnologie](https://fd.nl/tech-en-innovatie/1623361/senaat-alsnog-akkoord-met-strengere-exportregels-voor-chiptechnologie)
-  > Mogelijk consequenties voor Nederlandse chipbedrijven, maar tekst is nog niet openbaar.
+- [Misstanden op Schiphol bij Emirates-dochter Dnata](https://fd.nl/economie/1623376/misstanden-op-schiphol-bij-emirates-dochter-dnata)
+  > Vandaag in Dagkoers: Levensgevaarlijke situaties op Schiphol, een terugblik op het eerste jaar van het kabinet-Jetten en nieuwe plannen voor de...
+- [AI in de klas maakt kinderen lui, niet slimmer](https://fd.nl/opinie/1622782/ai-in-de-klas-maakt-kinderen-lui-niet-slimmer)
+  > Bijna 40% van de kinderen dreigt nu al laaggeletterd de school te verlaten. Met meer AI in de klas worden kinderen echt niet slimmer. Laat ze vooral...
+- [Booskalis](https://fd.nl/opinie/1623388/booskalis)
+  > Wat ze in Luxemburg goed kunnen is slim bedrijfjes opzetten, lege hulzen met geen ander doel dan de jurisdictie van andere landen omzeilen.
+- [Vijf nieuwe franchisevestigingen van LaminaatenParket.nl voor Floors Group](https://fd.nl/bedrijfsleven/1623295/vijf-nieuwe-franchisevestigingen-van-laminaatenparket-nl-voor-floors-group)
+  > De vloerenleverancier komt met deze overname uit op zeven eigen winkels. Het bedrijf wil marktleider in Nederland worden.
+- [Boskalis als ‘kanarie in de kolenmijn’ van het Nederlandse vestigingsklimaat](https://fd.nl/bedrijfsleven/1623291/boskalis-als-kanarie-in-de-kolenmijn-van-het-nederlandse-vestigingsklimaat)
+  > Het vertrek van Boskalis uit Nederland leidt tot veel commotie. Er klinkt ook scepsis over een van de aanleidingen voor de verhuizing: een wet voor...
 
 ### Meest gelezen
 
