@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 22-12-2026 om 18:57*
+*Laatst bijgewerkt: 22-12-2026 om 23:45*
 
 ---
 
@@ -8,16 +8,16 @@
 
 ### Laatste nieuws
 
-- ['ABN Amro gaat diensten aan Internationaal Strafhof afbouwen vanwege sancties VS'](https://nos.nl/l/2645045)
-  > ABN Amro is van plan de bankdiensten aan het in Den Haag gevestigde Internationaal Strafhof (ICC) in februari af te bouwen. Dat meldt persbureau...
-- [Twee militairen vervolgd voor verwoestende brand in kazerne Wezep](https://nos.nl/l/2645043)
-  > Het Openbaar Ministerie vervolgt twee militairen die worden verdacht van betrokkenheid bij de grote brand die eind 2024 een loods in Wezep in de as...
-- [Voor 50.000 euro aan Pokémonkaarten gestolen in Coevorden: 'Gerichte inbraak'](https://nos.nl/l/2645038)
-  > Bij een inbraak in een winkel in het centrum van Coevorden is voor meer dan 50.000 euro aan Pokémonkaarten buitgemaakt. Dat zegt de eigenaar van de...
-- [Zeeuwse havens gebruiken nieuw systeem om ongewilde drones te detecteren](https://nos.nl/l/2645034)
-  > De havens van Vlissingen, Terneuzen en Gent monitoren sinds kort al het droneverkeer boven het gebied. Door een nieuw beveiligingssysteem wordt de...
-- [Werkstraf voor snackbareigenaar die personeel en klanten filmde op wc](https://nos.nl/l/2645031)
-  > De oud-eigenaar van een snackbar in Werkendam (Noord-Brabant) krijgt een werkstraf en voorwaardelijke celstraf voor het stiekem filmen van klanten en...
+- [Bijna 300.000 ID-kaartgegevens gestolen bij cyberaanval op Belgisch postbedrijf](https://nos.nl/l/2645068)
+  > In België zijn de identiteitskaartgegevens van 292.000 burgers gestolen bij een grote cyberaanval op Bpost. Dat zegt het Belgische postbedrijf, nadat...
+- [Islamofobie wijdverspreid en genormaliseerd in Europa, concluderen onderzoekers](https://nos.nl/l/2645067)
+  > Islamofobie is niet langer een randverschijnsel, maar is genormaliseerd in de politiek, de media en de wetgeving in Europa. Dat staat in The European...
+- [Mijlpaal voor ruimtevaart: voor het eerst volledige raket opgevangen](https://nos.nl/l/2645063)
+  > Op de valreep van 2026 heeft SpaceX ruimtevaartgeschiedenis geschreven. Na de lancering van een Starship-raket zijn voor het eerst beide raketdelen...
+- [Oekraïense publieke omroep zendt Nieuwjaarsconcert niet uit vanwege Russische dirigent](https://nos.nl/l/2645060)
+  > Het Nieuwjaarsconcert van de Wiener Philharmoniker zal dit jaar niet te horen zijn op de radiokanalen van de Oekraïense publieke omroep, Suspilne....
+- [Trump koopt Rode Kruis-hoofdkantoor op steenworp afstand van Witte Huis](https://nos.nl/l/2645055)
+  > De Amerikaanse president heeft bevestigd dat zijn stichting het hoofdkantoor van het Amerikaanse Rode Kruis koopt. Dat gebouw staat naast het terrein...
 
 ### Meest gelezen
 
@@ -27,16 +27,16 @@
 
 ### Laatste nieuws
 
-- [Duitse Fabian (33) bij Roda JC-stadion doodgereden om vastgoeddeal, politie deelt foto van verdachte](https://www.ad.nl/buitenland/duitse-fabian-33-bij-roda-jc-stadion-doodgereden-om-vastgoeddeal-politie-deelt-foto-van-verdachte~a6ab6d96/)
-  > De politie heeft deze week de naam en foto vrijgegeven van een voortvluchtige crimineel die betrokken zou zijn bij een vastgoeddeal met dodelijke...
-- [Koning houdt kersttoespraak in Blauwe Salon in Huis ten Bosch](https://www.ad.nl/show/koning-houdt-kersttoespraak-in-blauwe-salon-in-huis-ten-bosch~aca2f412/)
-  > De kersttoespraak van koning Willem-Alexander is dit jaar enkele dagen eerder opgenomen in de Blauwe Salon van Paleis Huis ten Bosch. Dat meldt de...
-- [Avondsessie begint met Nederlands onderonsje tussen Van Barneveld en Van Duijvenbode, later ook Van Veen in actie](https://www.ad.nl/darts/avondsessie-begint-met-nederlands-onderonsje-tussen-van-barneveld-en-van-duijvenbode-later-ook-van-veen-in-actie~a5382c5c/)
-  > Een heerlijke dartsavond in het Alexandra Palace in Londen. Vijfvoudig wereldkampioen Raymond van Barneveld treft zijn landgenoot Dirk van...
-- [Opvallend langdurig onderzoek in woning na dubbele moord op vrouw en man: ‘Femicide minst waarschijnlijke scenario’](https://www.ad.nl/rotterdam/opvallend-langdurig-onderzoek-in-woning-na-dubbele-moord-op-vrouw-en-man-femicide-minst-waarschijnlijke-scenario~a7441985/)
-  > Een mogelijke dubbele moord met een verdachte die nog spoorloos is: het ongekende drama in Rotterdam-Delfshaven houdt de buurt in de greep. Vele ogen...
-- [Hack legt groot deel Nederlandse cadeaukaartenmarkt plat: ‘Probleem mogelijk groter dan gedacht’](https://www.ad.nl/binnenland/hack-legt-groot-deel-nederlandse-cadeaukaartenmarkt-plat-probleem-mogelijk-groter-dan-gedacht~af1f8c0d/)
-  > Al bijna drie weken gaat Intersolve, het bedrijf dat verantwoordelijk is voor 80 procent van de cadeaukaarten in Nederland, gebukt onder een...
+- [AD Voetbalpodcast | ‘Bayern Munchen van Nederland geloven we niet, maar PSV heeft op heel veel vlakken een voorsprong’](https://www.ad.nl/voetbal/ad-voetbalpodcast-bayern-munchen-van-nederland-geloven-we-niet-maar-psv-heeft-op-heel-veel-vlakken-een-voorsprong~a42af5cd9/)
+  > Het voetbaljaar 2026 zit er bijna op. Tijd voor de AD Voetbalpodcast om in twee delen terug te blikken op wat we dit hele jaar gezien hebben. Van de...
+- [Vijf Nederlanders al bij laatste 32, bekijk hier het resterende programma van tweede ronde](https://www.ad.nl/darts/vijf-nederlanders-al-bij-laatste-32-bekijk-hier-het-resterende-programma-van-tweede-ronde~a67d3fee/)
+  > Nog negen van de achttien Nederlanders zijn over in Ally Pally. Het WK darts is in volle gang en op zondag 3 januari weten we wie zich de...
+- [Nvidia flink omlaag op beurs New York, ziet 100 miljard aan beurswaarde verdampen](https://www.ad.nl/economie/nvidia-flink-omlaag-op-beurs-new-york-ziet-100-miljard-aan-beurswaarde-verdampen~a252c7c6/)
+  > Het Amerikaanse chipconcern Nvidia is dinsdag stevig onderuitgegaan op de beurs in New York. Daardoor ging meer dan 100 miljard dollar aan...
+- [Lazio houdt stand in spannende slotfase en grijpt ten koste van titelconcurrent Inter eerste prijs van het seizoen](https://www.ad.nl/voetbal/lazio-houdt-stand-in-spannende-slotfase-en-grijpt-ten-koste-van-titelconcurrent-inter-eerste-prijs-van-het-seizoen~a2be06d4/)
+  > Lazio heeft de eerste prijs van het seizoen gepakt. In de Supercoppa Italiana was de ploeg van Gennaro Gattuso te sterk voor de titelconcurrent in de...
+- [Kabinet stelt bouwers falende hsl toch niet aansprakelijk, belastingbetaler het schip in voor honderden miljoenen](https://www.ad.nl/binnenland/kabinet-stelt-bouwers-falende-hsl-toch-niet-aansprakelijk-belastingbetaler-het-schip-in-voor-honderden-miljoenen~a6ce3d53/)
+  > Het kabinet stelt bouwbedrijven die de hogesnelheidslijn (hsl) hebben aangelegd toch niet aansprakelijk voor de constructiefouten in tien viaducten....
 
 ### Meest gelezen
 
@@ -46,16 +46,16 @@
 
 ### Laatste nieuws
 
-- [‘ABN Amro bouwt vanaf februari diensten aan het Internationaal Strafhof af’](https://fd.nl/bedrijfsleven/1623475/abn-amro-bouwt-vanaf-februari-diensten-aan-het-internationaal-strafhof-af)
-  > De Amerikaanse sancties tegen het Internationaal Strafhof zetten de bank klem. ABN Amro is huisbankier van de organisatie in Den Haag.
-- [Luxemburg lijkt aantrekkelijk, maar wat levert een verhuizing Boskalis daadwerkelijk op?](https://fd.nl/bedrijfsleven/1623542/luxemburg-lijkt-aantrekkelijk-maar-wat-levert-een-verhuizing-boskalis-daadwerkelijk-op)
-  > Experts betwijfelen of Boskalis in het groothertogdom de mate van rechtszekerheid vindt die het zegt te zoeken. Ook dan kan het met de Wamca onder...
-- [Dronefabrikant Quantum Systems krijgt waardering van $11 mrd](https://fd.nl/bedrijfsleven/1623465/dronefabrikant-quantum-systems-krijgt-waardering-van-11-mrd)
-  > Het Duitse bedrijf is na Helsing nu het tweede waardevolste drone-start-up. De fabrikant steekt nieuw kapitaal in internationale expansie en...
-- [Beleggers zoeken hun heil in India na uittocht uit AI-aandelen](https://fd.nl/financiele-markten/1623545/beleggers-zoeken-hun-heil-in-india-na-uittocht-uit-ai-aandelen)
-  > De Indiase beurs heeft, na een eerdere duikeling, de weg omhoog weer gevonden. De samenstelling van de Nifty 500-index speelt daarbij een belangrijke...
-- [Philips-dochter moet zich twee jaar gedragen voor beëindiging strafzaak](https://fd.nl/bedrijfsleven/1623454/philips-dochter-moet-zich-twee-jaar-gedragen-voor-beeindiging-strafzaak)
-  > Het bedrijf trof een schikking met het Amerikaanse ministerie van justitie. Dat kost het moederbedrijf zo’n €288 mln.
+- [Steeds meer licht voor ons brein](https://fd.nl/opinie/1623540/steeds-meer-licht-voor-ons-brein)
+  > Daglicht doet meer met ons dan ons wakker houden. Het beïnvloedt onze stemming, slaap en zelfs ons denkvermogen. Nu de dagen weer langer worden, is...
+- [Beurstopman René van Vlerken: ‘Ik zie te weinig fantasie in Nederlandse bestuurskamers’](https://fd.nl/financiele-markten/1623537/beurstopman-rene-van-vlerken-ik-zie-te-weinig-fantasie-in-nederlandse-bestuurskamers)
+  > De voordelen van een beursnotering in de VS worden door Europese bestuurders ontzettend overschat, zegt de ceo van de Amsterdamse beurs.
+- [Na kanteljaar gaat maakindustrie 2027 in met wind in de rug](https://fd.nl/bedrijfsleven/1623253/na-kanteljaar-gaat-maakindustrie-2027-in-met-wind-in-de-rug)
+  > Economen voorzien een goed jaar voor de industrie, waarbij de gemiddelde groei van de hele sector die van de hele Nederlandse economie overtreft....
+- [Personalia woensdag 23 december](https://fd.nl/bedrijfsleven/1623472/personalia-woensdag-23-december)
+  > Nieuwe baan? Mail personalia@fd.nl, met een foto in hoge resolutie en een functieomschrijving in het Nederlands.
+- [Dreigende beperkingen op chips verstoren rally op Wall Street](https://fd.nl/financiele-markten/1623608/dreigende-beperkingen-op-chips-verstoren-rally-op-wall-street)
+  > Nieuwe wetgeving waarmee de Amerikaanse politiek meer invloed kan uitoefenen op de chipexport naar China trekt een wissel op techaandelen.
 
 ### Meest gelezen
 
