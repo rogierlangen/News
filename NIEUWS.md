@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 22-12-2026 om 11:09*
+*Laatst bijgewerkt: 22-12-2026 om 18:57*
 
 ---
 
@@ -8,16 +8,16 @@
 
 ### Laatste nieuws
 
-- [Nieuwe regering in Israël wil imago herstellen, voor Palestijnen verandert er weinig](https://nos.nl/l/2644987)
-  > De nieuwe Israëlische premier Gadi Eisenkot gaat dinsdag voor het eerst op bezoek bij de Amerikaanse president Donald Trump. De twee leiders...
-- [Nederlandse reacties op chip-wet in VS: verzet, tegenmaatregelen en praten](https://nos.nl/l/2644986)
-  > Chipmachinemaker ASML "blijft bezorgd" over de gevolgen van de Match Act die vannacht is aangenomen. Door de wet komen er strengere regels voor het...
-- [Kliniek in Overijssel maakt ruimte voor tbs-patiënten, asielzoekers naar alternatieve plekken](https://nos.nl/l/2644982)
-  > Een kliniek voor mensen met ernstige psychiatrische problemen in Balkbrug, in Overijssel, krijgt vanaf volgend jaar ruimte voor meer tbs-patiënten....
-- [Merz blokkeert onderzoek naar AfD-verbod, 'geeft verkeerde boodschap af'](https://nos.nl/l/2644977)
-  > De Duitse bondskanselier Merz houdt een onderzoek naar het verbieden van de AfD tegen. Zo'n stap zou een tegenovergesteld effect hebben en...
-- [Philips schikt voor honderden miljoenen in apneu-zaak VS](https://nos.nl/l/2644975)
-  > Philips heeft een definitieve overeenkomst bereikt met justitie in de VS. Jarenlang liep daar een zaak tegen het bedrijf over zijn haperende...
+- ['ABN Amro gaat diensten aan Internationaal Strafhof afbouwen vanwege sancties VS'](https://nos.nl/l/2645045)
+  > ABN Amro is van plan de bankdiensten aan het in Den Haag gevestigde Internationaal Strafhof (ICC) in februari af te bouwen. Dat meldt persbureau...
+- [Twee militairen vervolgd voor verwoestende brand in kazerne Wezep](https://nos.nl/l/2645043)
+  > Het Openbaar Ministerie vervolgt twee militairen die worden verdacht van betrokkenheid bij de grote brand die eind 2024 een loods in Wezep in de as...
+- [Voor 50.000 euro aan Pokémonkaarten gestolen in Coevorden: 'Gerichte inbraak'](https://nos.nl/l/2645038)
+  > Bij een inbraak in een winkel in het centrum van Coevorden is voor meer dan 50.000 euro aan Pokémonkaarten buitgemaakt. Dat zegt de eigenaar van de...
+- [Zeeuwse havens gebruiken nieuw systeem om ongewilde drones te detecteren](https://nos.nl/l/2645034)
+  > De havens van Vlissingen, Terneuzen en Gent monitoren sinds kort al het droneverkeer boven het gebied. Door een nieuw beveiligingssysteem wordt de...
+- [Werkstraf voor snackbareigenaar die personeel en klanten filmde op wc](https://nos.nl/l/2645031)
+  > De oud-eigenaar van een snackbar in Werkendam (Noord-Brabant) krijgt een werkstraf en voorwaardelijke celstraf voor het stiekem filmen van klanten en...
 
 ### Meest gelezen
 
@@ -27,16 +27,16 @@
 
 ### Laatste nieuws
 
-- [Praat mee: één telefoontje om te horen hoe het gaat is meer waard dan honderd appjes](https://www.ad.nl/praat-mee/praat-mee-een-telefoontje-om-te-horen-hoe-het-gaat-is-meer-waard-dan-honderd-appjes~af6081f70/)
-  > Een gezellig telefoontje voor een alledaags gesprekje is iets dat we aan het verleren zijn. En dat is jammer, want juist dat is is een prettig...
-- [Dodental van explosie in Servische fabriek loopt op naar 20, Rusland ontkent betrokkenheid](https://www.ad.nl/buitenland/dodental-van-explosie-in-servische-fabriek-loopt-op-naar-20-rusland-ontkent-betrokkenheid~a8d10f3f/)
-  > Het dodental van de dodelijke ontploffing in een explosievenfabriek in Servië is opgelopen naar 20. Amerikaanse inlichtingendiensten zouden er...
-- [Test Toyota Aygo X HEV: zuiniger én pittiger dan ooit](https://www.ad.nl/auto/test-toyota-aygo-x-hev-zuiniger-en-pittiger-dan-ooit~a3aaf3a5/)
-  > De Toyota Aygo X is sinds kort een hybride: uniek in zijn soort. Het maakt hem zuiniger, maar geeft hem ook meer motorkracht.
-- [De eerste lobbyslag is finaal mislukt: wat kan kabinet nog doen om ASML te beschermen?](https://www.ad.nl/politiek/de-eerste-lobbyslag-is-finaal-mislukt-wat-kan-kabinet-nog-doen-om-asml-te-beschermen~aca68018/)
-  > De anti-ASML-wet is een feit, ondanks de stevige maar late lobby van het kabinet. Premier Rob Jetten heeft de hoop nog niet helemaal opgegeven....
-- [Spektakel, stunts, stakingen en ontslagen coaches: dit was de eerste seizoenshelft van de eredivisie](https://www.ad.nl/voetbal/spektakel-stunts-stakingen-en-ontslagen-coaches-dit-was-de-eerste-seizoenshelft-van-de-eredivisie~af0b5cf7/)
-  > De eerste seizoenshelft van de eredivisie stond garant voor spektakel en volop goals, maar er was ook veel ophef over vuurwerk en de VAR. Herbeleef...
+- [Duitse Fabian (33) bij Roda JC-stadion doodgereden om vastgoeddeal, politie deelt foto van verdachte](https://www.ad.nl/buitenland/duitse-fabian-33-bij-roda-jc-stadion-doodgereden-om-vastgoeddeal-politie-deelt-foto-van-verdachte~a6ab6d96/)
+  > De politie heeft deze week de naam en foto vrijgegeven van een voortvluchtige crimineel die betrokken zou zijn bij een vastgoeddeal met dodelijke...
+- [Koning houdt kersttoespraak in Blauwe Salon in Huis ten Bosch](https://www.ad.nl/show/koning-houdt-kersttoespraak-in-blauwe-salon-in-huis-ten-bosch~aca2f412/)
+  > De kersttoespraak van koning Willem-Alexander is dit jaar enkele dagen eerder opgenomen in de Blauwe Salon van Paleis Huis ten Bosch. Dat meldt de...
+- [Avondsessie begint met Nederlands onderonsje tussen Van Barneveld en Van Duijvenbode, later ook Van Veen in actie](https://www.ad.nl/darts/avondsessie-begint-met-nederlands-onderonsje-tussen-van-barneveld-en-van-duijvenbode-later-ook-van-veen-in-actie~a5382c5c/)
+  > Een heerlijke dartsavond in het Alexandra Palace in Londen. Vijfvoudig wereldkampioen Raymond van Barneveld treft zijn landgenoot Dirk van...
+- [Opvallend langdurig onderzoek in woning na dubbele moord op vrouw en man: ‘Femicide minst waarschijnlijke scenario’](https://www.ad.nl/rotterdam/opvallend-langdurig-onderzoek-in-woning-na-dubbele-moord-op-vrouw-en-man-femicide-minst-waarschijnlijke-scenario~a7441985/)
+  > Een mogelijke dubbele moord met een verdachte die nog spoorloos is: het ongekende drama in Rotterdam-Delfshaven houdt de buurt in de greep. Vele ogen...
+- [Hack legt groot deel Nederlandse cadeaukaartenmarkt plat: ‘Probleem mogelijk groter dan gedacht’](https://www.ad.nl/binnenland/hack-legt-groot-deel-nederlandse-cadeaukaartenmarkt-plat-probleem-mogelijk-groter-dan-gedacht~af1f8c0d/)
+  > Al bijna drie weken gaat Intersolve, het bedrijf dat verantwoordelijk is voor 80 procent van de cadeaukaarten in Nederland, gebukt onder een...
 
 ### Meest gelezen
 
@@ -46,16 +46,16 @@
 
 ### Laatste nieuws
 
-- [Heerlijk, helder, herverdelen!](https://fd.nl/financiele-markten/1623530/heerlijk-helder-herverdelen)
-  > Beleggingsrekeningen voor baby’s zijn in trek bij gulle Amerikaanse techmiljardairs. Kunnen die fiscaal gunstige Trump Accounts in Nederland...
-- [Britse autokoper is niet patriottisch en kiest en masse voor Chinese auto’s](https://fd.nl/economie/1623081/britse-autokoper-is-niet-patriottisch-en-kiest-en-masse-voor-chinese-autos)
-  > Van alle Chinese auto’s die naar Europa worden verscheept, belandt 1 op de 3 in het Verenigd Koninkrijk. De opmars van Chinese merken in het VK gaat...
-- [‘Londense beurs dreigt relevantie te verliezen’](https://fd.nl/financiele-markten/1623546/londense-beurs-dreigt-relevantie-te-verliezen)
-  > Dit jaar werden negentien beursgenoteerde bedrijven voor $1 mrd of meer overgenomen, blijkt uit cijfers van marktonderzoeker Dealogic. Dat is het...
-- [Strafzaken blijven liggen door bezuiniging van €35 mln bij OM](https://fd.nl/samenleving/1623541/strafzaken-blijven-liggen-door-bezuiniging-van-35-mln-bij-om)
-  > Vooral bij de parketten van het Openbaar Ministerie in Rotterdam, Groningen en Arnhem groeit de stapel zaken waarin officieren van justitie nog...
-- [Ceo Mathijs Storm vertrekt bij winkelbelegger Wereldhave](https://fd.nl/bedrijfsleven/1623452/ceo-mathijs-storm-vertrekt-bij-winkelbelegger-wereldhave)
-  > De topman wist Wereldhave na de coronacrisis weer financieel op de rit te krijgen, maar het beleggersvertrouwen keerde nooit volledig terug.
+- [‘ABN Amro bouwt vanaf februari diensten aan het Internationaal Strafhof af’](https://fd.nl/bedrijfsleven/1623475/abn-amro-bouwt-vanaf-februari-diensten-aan-het-internationaal-strafhof-af)
+  > De Amerikaanse sancties tegen het Internationaal Strafhof zetten de bank klem. ABN Amro is huisbankier van de organisatie in Den Haag.
+- [Luxemburg lijkt aantrekkelijk, maar wat levert een verhuizing Boskalis daadwerkelijk op?](https://fd.nl/bedrijfsleven/1623542/luxemburg-lijkt-aantrekkelijk-maar-wat-levert-een-verhuizing-boskalis-daadwerkelijk-op)
+  > Experts betwijfelen of Boskalis in het groothertogdom de mate van rechtszekerheid vindt die het zegt te zoeken. Ook dan kan het met de Wamca onder...
+- [Dronefabrikant Quantum Systems krijgt waardering van $11 mrd](https://fd.nl/bedrijfsleven/1623465/dronefabrikant-quantum-systems-krijgt-waardering-van-11-mrd)
+  > Het Duitse bedrijf is na Helsing nu het tweede waardevolste drone-start-up. De fabrikant steekt nieuw kapitaal in internationale expansie en...
+- [Beleggers zoeken hun heil in India na uittocht uit AI-aandelen](https://fd.nl/financiele-markten/1623545/beleggers-zoeken-hun-heil-in-india-na-uittocht-uit-ai-aandelen)
+  > De Indiase beurs heeft, na een eerdere duikeling, de weg omhoog weer gevonden. De samenstelling van de Nifty 500-index speelt daarbij een belangrijke...
+- [Philips-dochter moet zich twee jaar gedragen voor beëindiging strafzaak](https://fd.nl/bedrijfsleven/1623454/philips-dochter-moet-zich-twee-jaar-gedragen-voor-beeindiging-strafzaak)
+  > Het bedrijf trof een schikking met het Amerikaanse ministerie van justitie. Dat kost het moederbedrijf zo’n €288 mln.
 
 ### Meest gelezen
 
