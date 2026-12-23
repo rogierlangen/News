@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 23-12-2026 om 05:25*
+*Laatst bijgewerkt: 23-12-2026 om 13:23*
 
 ---
 
@@ -8,16 +8,17 @@
 
 ### Laatste nieuws
 
-- [Acteur en regisseur Clint Eastwood (96) overleden](https://nos.nl/l/2645077)
-  > De Amerikaanse acteur en regisseur Clint Eastwood is overleden, meldt een woordvoerder van de familie. Hij overleed thuis, op zijn ranch in...
-- [Dode en gewonden bij Russische aanvallen op Kyiv](https://nos.nl/l/2645076)
-  > Bij Russische aanvallen op de Oekraïense hoofdstad Kyiv is zeker een dode gevallen, veertien mensen raakten gewond. Dat meldt burgemeester Klitsjko...
-- [Israëlische premier Eisenkot op bezoek bij Trump, 'de beste vriend van Israël'](https://nos.nl/l/2645075)
-  > De nieuwe Israëlische premier Eisenkot heeft in Florida gesproken met de Amerikaanse president Trump. De twee ontmoetten elkaar op Trumps golfresort...
-- [NYT: explosies munitiefabriek Servië vermoedelijk veroorzaakt door drones](https://nos.nl/l/2645074)
-  > De verwoestende explosies bij een Servische munitiefabriek op 12 december zijn vermoedelijk veroorzaakt door een aanval met drones. Dat melden...
-- [Bijna 300.000 ID-kaartgegevens gestolen bij cyberaanval op Belgisch postbedrijf](https://nos.nl/l/2645068)
-  > In België zijn de identiteitskaartgegevens van 292.000 burgers gestolen bij een grote cyberaanval op Bpost. Dat zegt het Belgische postbedrijf, nadat...
+- [Ongehoord Nederland krijgt boete van 140.000 euro voor Hitler-uitzending](https://nos.nl/l/2645119)
+  > Het Commissariaat voor de Media legt Ongehoord Nederland een boete van 140.000 euro op vanwege de uitzending waarin uitspraken van Hitler werden...
+- [Ook Spanje doet opnieuw niet mee aan Songfestival vanwege deelname Israël](https://nos.nl/l/2645115)
+  > Spanje doet komend jaar opnieuw niet mee aan het Eurovisie Songfestival. De Spaanse publieke omroep RTVE laat zo zijn protest tegen de deelname van...
+- ['Amerikaanse inlichtingendiensten vonden Nvidia-chips in Iraanse drones'](https://nos.nl/l/2645112)
+  > Amerikaanse inlichtingendiensten hebben Nvidia-chips gevonden in Iraanse drones die dit jaar Amerikaanse bases in het Midden-Oosten aanvielen. Dat...
+- [Hollywoodsterren staan stil bij overlijden van 'no nonsense' Clint Eastwood](https://nos.nl/l/2645111)
+  > Tientallen Hollywoodsterren en andere beroemdheden roemen op sociale media het werk van Clint Eastwood. De Amerikaanse acteur, regisseur en...
+- [Politie pakt mannen op na vondst van twee lichamen in Rotterdams huis](https://nos.nl/l/2645110)
+  > De Rotterdamse politie heeft twee verdachten opgepakt die betrokken zouden zijn bij de gewelddadige dood van een man en een vrouw.
+        De...
 
 ### Meest gelezen
 
@@ -27,16 +28,16 @@
 
 ### Laatste nieuws
 
-- [Grijze en natte laatste dagen van het jaar, met op eerste kerstdag 11 tot 13 graden](https://www.ad.nl/binnenland/grijze-en-natte-laatste-dagen-van-het-jaar-met-op-eerste-kerstdag-11-tot-13-graden~aa5ddf69/)
-  > De laatste dagen van het jaar beloven behoorlijk grijs en nat te worden. Het wordt wel iets warmer met op eerste kerstdag 11 tot 13 graden. Na kerst...
-- [Het laten ‘trimmen’ van je autobanden kan duizenden euro’s schelen](https://www.ad.nl/auto/het-laten-trimmen-van-je-autobanden-kan-duizenden-euros-schelen~aff684f9/)
-  > Een vreemd zoemend geluid, trillingen of banden die eruitzien alsof er een zaagtand in is gezet: veel automobilisten krijgen vroeg of laat te maken...
-- [Waarom Ghaith (6) nog in Gaza is, ondanks visum voor operatie in Nederland](https://www.ad.nl/politiek/waarom-ghaith-6-nog-in-gaza-is-ondanks-visum-voor-operatie-in-nederland~a6038b91/)
-  > De zieke Ghaith (6) mag naar Nederland, maar kan Gaza niet uit. Nog één keer buigt de rechter zich woensdag over zijn zaak. Kan hij toch naar...
-- [Overstromingen, droogte en ebola dwongen Rode Kruis tot ongekend veel noodhulp in 2026](https://www.ad.nl/buitenland/overstromingen-droogte-en-ebola-dwongen-rode-kruis-tot-ongekend-veel-noodhulp-in-2026~a3a5df3a/)
-  > 2026 was voor het Rode Kruis een recordjaar, en dat is niet positief. Nog nooit moest de hulporganisatie zo vaak een grootschalige hulpactie opzetten...
-- [Emotionele verrassing op het vliegveld en kerst in Disney, Raymond van Barneveld voelt zich weer geliefd: ‘Dit is wat ik nodig heb’](https://www.ad.nl/darts/emotionele-verrassing-op-het-vliegveld-en-kerst-in-disney-raymond-van-barneveld-voelt-zich-weer-geliefd-dit-is-wat-ik-nodig-heb~a758fee2/)
-  > Raymond van Barneveld (59) voelt zich, zoals hij dat zo mooi op z’n Haags kan zeggen, ‘een ouwe tijgah’ na zijn zege in de tweede ronde van het WK...
+- [Frans Duijts opnieuw behandeld aan vernauwing na hartinfarct: ‘Alles goed gegaan’](https://www.ad.nl/show/frans-duijts-opnieuw-behandeld-aan-vernauwing-na-hartinfarct-alles-goed-gegaan~a3976f36/)
+  > Frans Duijts (47) is opnieuw behandeld aan zijn hart. Dat laat hij weten op Instagram. Er werd nog een vernauwing ontdekt bij de volkszanger, die in...
+- [Jake Paul, Rico Verhoeven én Gradus Kraus op één boksavond in Nederland? ‘Ik heb er vaak met Jake en Jutta over gesproken’](https://www.ad.nl/vechtsport/jake-paul-rico-verhoeven-en-gradus-kraus-op-een-boksavond-in-nederland-ik-heb-er-vaak-met-jake-en-jutta-over-gesproken~a8dcfa2d/)
+  > Zakenpartner, vriend en vaderfiguur: Nakisa Bidarian (48) is de drijvende kracht achter de bokscarrière van Jake Paul. In een exclusief interview met...
+- [Drie doden bij helikoptercrash in Spaanse Pyreneeën](https://www.ad.nl/buitenland/drie-doden-bij-helikoptercrash-in-spaanse-pyreneeen~a908b3f8/)
+  > Bij een helikoptercrash in de Spaanse Pyreneeën zijn drie doden gevallen, meldt de Catalaanse regiopresident Salvador Illa op X. Het ongeluk gebeurde...
+- [Rusland dreigt met 'enorme' reactie bij schenden kerstbestand](https://www.ad.nl/buitenland/rusland-dreigt-met-enorme-reactie-bij-schenden-kerstbestand~adfb97be/)
+  > Rusland dreigt met een ‘onmiddellijke’ en ‘enorme’ reactie als Oekraïne het kerstbestand tussen de twee landen schendt, zegt Kremlin-woordvoerder...
+- [Politie valt loods in Halsteren binnen en pakt zes mensen, onder wie twee uit Sierra Leone, op in groot cocaïneonderzoek](https://www.ad.nl/binnenland/politie-valt-loods-in-halsteren-binnen-en-pakt-zes-mensen-onder-wie-twee-uit-sierra-leone-op-in-groot-cocaineonderzoek~a9daad58/)
+  > De politie heeft dinsdag zes mannen aangehouden op verdenking van betrokkenheid bij de invoer van cocaïne. Drie van hen werden opgepakt bij een loods...
 
 ### Meest gelezen
 
@@ -46,16 +47,16 @@
 
 ### Laatste nieuws
 
-- [Simon van Teutem: ‘Ga op je bek en kijk waar de limiet zit’](https://fd.nl/samenleving/1622051/simon-van-teutem-ga-op-je-bek-en-kijk-waar-de-limiet-zit)
-  > Journalist en schrijver Simon van Teutem wil ons beeld van persoonlijk succes bijstellen. ‘Sommige mensen kijken naar de status quo en besluiten dat...
-- [Kerken ontpoppen zich als activistische beleggers](https://fd.nl/economie/1623474/kerken-ontpoppen-zich-als-activistische-beleggers)
-  > Vandaag in Dagkoers: Match Act definitief door het Huis van Afgevaardigden, 2027 wordt het jaar van de maakindustrie & kerk en kapitalisme.
-- [Steeds meer licht voor ons brein](https://fd.nl/opinie/1623540/steeds-meer-licht-voor-ons-brein)
-  > Daglicht doet meer met ons dan ons wakker houden. Het beïnvloedt onze stemming, slaap en zelfs ons denkvermogen. Nu de dagen weer langer worden, is...
-- [Beurstopman René van Vlerken: ‘Ik zie te weinig fantasie in Nederlandse bestuurskamers’](https://fd.nl/financiele-markten/1623537/beurstopman-rene-van-vlerken-ik-zie-te-weinig-fantasie-in-nederlandse-bestuurskamers)
-  > De voordelen van een beursnotering in de VS worden door Europese bestuurders ontzettend overschat, zegt de ceo van de Amsterdamse beurs.
-- [Na kanteljaar gaat maakindustrie 2027 in met wind in de rug](https://fd.nl/bedrijfsleven/1623253/na-kanteljaar-gaat-maakindustrie-2027-in-met-wind-in-de-rug)
-  > Economen voorzien een goed jaar voor de industrie, waarbij de gemiddelde groei van de hele sector die van de hele Nederlandse economie overtreft....
+- [Wat zou Warren Buffett doen?](https://fd.nl/opinie/1623484/wat-zou-warren-buffett-doen)
+  > Je vormt jezelf tegen de achtergrond van een beeld dat je van iemand hebt. In die conversatie dwing je je eigen fantasie te gebruiken en precies dát...
+- [Nederland voelt zich financieel prima, gen-Z heeft wel kopzorgen](https://fd.nl/economie/1623618/nederland-voelt-zich-financieel-prima-gen-z-heeft-wel-kopzorgen)
+  > Nederlanders geven hun financiële situatie een 6,9, maar maken zich wel zorgen. De onrust zit vooral in wat mensen verwachten voor de toekomst.
+- [‘Ex-gouverneur van Servische centrale bank voorgedragen als premier’](https://fd.nl/politiek/1623677/ex-gouverneur-van-servische-centrale-bank-voorgedragen-als-premier)
+  > Servië krijgt waarschijnlijk een regering onder leiding van de technocraat Dejan Šoškić. Het nieuwe kabinet moet direct de nasleep van de explosies...
+- [Verkopers van cadeaukaarten lopen in de drukste periode veel inkomsten mis](https://fd.nl/bedrijfsleven/1623619/verkopers-van-cadeaukaarten-lopen-in-de-drukste-periode-veel-inkomsten-mis)
+  > De koop en inwisseling van de kaarten ligt al drie weken plat na een hack. Winkeliers tasten nog in het duister over compensatie van schade. ‘Het is...
+- [Box 3-discussie leidt af van de echte kostenpost: uitstel van beleggen](https://fd.nl/opinie/1623539/box-3-discussie-leidt-af-van-de-echte-kostenpost-uitstel-van-beleggen)
+  > Belastingheffing op vermogen krijgt veel aandacht. Alleen kost het uitstel van beleggen Nederlandse huishoudens mogelijk veel. De fiscale kalender...
 
 ### Meest gelezen
 
