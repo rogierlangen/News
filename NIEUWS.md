@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 24-12-2026 om 00:01*
+*Laatst bijgewerkt: 24-12-2026 om 07:10*
 
 ---
 
@@ -8,16 +8,16 @@
 
 ### Laatste nieuws
 
-- [VS en China verlengen handelsakkoord met zes maanden](https://nos.nl/l/2645189)
-  > De Verenigde Staten en China hebben hun handelsakkoord met zes maanden verlengd, tot 10 juli 2027. Dat heeft de regering-Trump bekendgemaakt. Daarmee...
-- [Advocaten van oud-voetballer Quincy Promes gaan in cassatie na uitspraak hof](https://nos.nl/l/2645187)
-  > De advocaten van oud-voetballer Quincy Promes gaan in cassatie bij de Hoge Raad tegen de uitspraak van het gerechtshof. Dat hebben de advocaten...
-- [Tiener spot zeldzame vogel, nu staan er de hele dag vogelaars voor het raam](https://nos.nl/l/2645181)
-  > In het normaal gesproken rustige buitengebied van Breukelen staan sinds een paar dagen rijen met geparkeerde auto's in de berm en tientallen mensen...
-- [Ziekenhuizen Amsterdam en Groningen sluiten alsnog akkoord met zorgverzekeraars](https://nos.nl/l/2645179)
-  > Vlak voor kerst hebben twee grote ziekenhuizen toch een contract gesloten met zorgverzekeraars over de vergoeding voor medische behandelingen. Het...
-- [Twee mannen en een vrouw veroordeeld voor delen van IS-filmpjes op TikTok](https://nos.nl/l/2645175)
-  > Twee mannen en een vrouw uit Syrië zijn deze week in de rechtbank in Den Haag veroordeeld voor het delen van IS-filmpjes op TikTok. Het drietal werd...
+- [Ravage na ramkraak bij juwelier in Sint-Oedenrode](https://nos.nl/l/2645204)
+  > Overvallers hebben vannacht een ramkraak gepleegd op een juwelier in Sint-Oedenrode. Met een auto en een metalen rolcontainer werd de pui geramd van...
+- [Nieuwe premier van Servië wacht lastige balanceeract tussen EU en Rusland](https://nos.nl/l/2645200)
+  > Met de 59-jarige Dejan Soskic heeft de Servische Studentenlijst zijn enige parlementslid met politiek-bestuurlijke ervaring als kandidaat-premier...
+- [Podcast De Dag: het jaar van... Davine Perik](https://nos.nl/l/2645199)
+  > Davine Perik was al een TikTokfenomeen en scoorde verschillende hits als 'satirische' volkszanger. Maar dit jaar brak ze ook door bij het grote...
+- [Wekdienst 24/12: Ontknoping Serious Request • Uitspraak over AI-brillen](https://nos.nl/l/2645198)
+  > Goedemorgen! Het is de dag van kerstavond en dat betekent dat de drie 3FM-dj's vanavond het Glazen Huis in Arnhem verlaten. En in Amsterdam doet de...
+- [Grootste supermaan sinds 2018, voor het eerst in 100 jaar met kerst](https://nos.nl/l/2645194)
+  > Vannacht was de grootste volle maan te zien sinds 2018. Dat komt doordat de zogeheten supermaan dichter bij de aarde staat dan normaal. Het is meer...
 
 ### Meest gelezen
 
@@ -27,16 +27,16 @@
 
 ### Laatste nieuws
 
-- [AD Voetbalpodcast | ‘De ondergrond bij Feyenoord is wel heel giftig momenteel’](https://www.ad.nl/voetbal/ad-voetbalpodcast-de-ondergrond-bij-feyenoord-is-wel-heel-giftig-momenteel~a42af5cd9/)
-  > Het voetbaljaar 2026 zit er bijna op. Tijd voor de AD Voetbalpodcast om in twee delen terug te blikken op wat we dit hele jaar gezien hebben. Van de...
-- [Zes Nederlanders na kerst terug in Ally Pally, bekijk hier de wedstrijden van de derde ronde](https://www.ad.nl/darts/zes-nederlanders-na-kerst-terug-in-ally-pally-bekijk-hier-de-wedstrijden-van-de-derde-ronde~a67d3fee/)
-  > Nog zeven van de achttien Nederlanders zijn over in Ally Pally. Het WK darts is in volle gang en op zondag 3 januari weten we wie zich de...
-- [Michael van Gerwen nadert bij vlagen zijn topvorm en bereikt derde ronde WK, Wessel Nijman kansloos](https://www.ad.nl/darts/michael-van-gerwen-nadert-bij-vlagen-zijn-topvorm-en-bereikt-derde-ronde-wk-wessel-nijman-kansloos~a534e770a/)
-  > Geel en ontstoken oog of niet: Michael van Gerwen heeft zich geplaatst voor de derde ronde van het WK darts. De ijzersterk spelende Ierse nummer 54...
-- [Advocaten Quincy Promes gaan in cassatie na uitspraak hof](https://www.ad.nl/binnenland/advocaten-quincy-promes-gaan-in-cassatie-na-uitspraak-hof~a6458bff/)
-  > Advocaten Geert-Jan en Carry Knoops willen dat de Hoge Raad naar de strafzaak van Quincy Promes gaat kijken. Het tweetal liet woensdagavond bij Pauw...
-- [Test Opel Astra: rijdt sportief, krap achterin](https://www.ad.nl/auto/test-opel-astra-rijdt-sportief-krap-achterin~af4c1324/)
-  > De Opel Astra is er tegenwoordig als hybride met én zonder stekker, of volledig elektrisch. De plug-inhybride heeft een 1,6 liter grote viercilinder...
+- [Achter de stilte van Arne Slot: inspiratie opdoen in LA, bij NEC van Schreuder en hopen op rentree in 2027](https://www.ad.nl/voetbal/achter-de-stilte-van-arne-slot-inspiratie-opdoen-in-la-bij-nec-van-schreuder-en-hopen-op-rentree-in-2027~af1d64db/)
+  > Meer dan tweehonderd dagen staat Arne Slot inmiddels aan de zijlijn. Hij reisde de wereld over, leerde Spaans, keek eindeloos veel voetbal en zweeg....
+- [Glory krijgt titelgevecht waar iedereen op wacht met clash der wereldkampioenen: Mory Kromah vs. Tarik Khbabez](https://www.ad.nl/vechtsport/glory-krijgt-titelgevecht-waar-iedereen-op-wacht-met-clash-der-wereldkampioenen-mory-kromah-vs-tarik-khbabez~ab7c335b/)
+  > Het gevecht waar iedereen bij Glory op wacht, gaat er komen: Mory Kromah (wereldkampioen in het zwaargewicht) en Tarik Khbabez (wereldkampioen in het...
+- [Waarom de kans op een witte kerst steeds kleiner wordt: ‘Alles moet meezitten, net als in januari’](https://www.ad.nl/binnenland/waarom-de-kans-op-een-witte-kerst-steeds-kleiner-wordt-alles-moet-meezitten-net-als-in-januari~adaa8f0b/)
+  > Geen witte daken of ingesneeuwde auto’s, maar uitzonderlijk hoge temperaturen en een grote kans op regen tijdens het kerstdiner. Nee, net als...
+- [Drie explosies in straat bracht buurt bijeen: ‘We stonden letterlijk ‘s nachts samen op straat’](https://www.ad.nl/binnenland/drie-explosies-in-straat-bracht-buurt-bijeen-we-stonden-letterlijk-s-nachts-samen-op-straat~a8afe931/)
+  > Dit is het wonderlijke verhaal van De Warnaar. Een doodgewone straat in het dorp Poortugaal, onder de rook van Rotterdam. Er gebeurt daar nooit iets....
+- [Man valt van schip in Amsterdam en schreeuwt om hulp: ‘Ik heb wat te vertellen bij het kerstdiner’](https://www.ad.nl/binnenland/man-valt-van-schip-in-amsterdam-en-schreeuwt-om-hulp-ik-heb-wat-te-vertellen-bij-het-kerstdiner~ac890726/)
+  > Reizigers op de pont naar Amsterdam-Noord hoorden vrijdagavond een drenkeling in het water om hulp roepen in de buurt van de NDSM-kade. De man bleek...
 
 ### Meest gelezen
 
@@ -46,16 +46,16 @@
 
 ### Laatste nieuws
 
-- [In memoriam: zij stierven in 2026](https://fd.nl/samenleving/1623483/in-memoriam-zij-stierven-in-2026)
-  > Een onvermijdelijk incompleet overzicht van bekende of invloedrijke Nederlanders en buitenlanders die het afgelopen jaar zijn overleden.
-- [Gerrit Zalm: ‘Corpsballen, dat was niet mijn volk. Mensen met gouden lepels in de mond’](https://fd.nl/politiek/1619320/gerrit-zalm-corpsballen-dat-was-niet-mijn-volk-mensen-met-gouden-lepels-in-de-mond)
-  > Een ziekte belette Gerrit Zalm het spreken. Hij heeft zijn stem terug, en praat met het FD over politiek, banken en zijn lange loopbaan: ‘Ik denk...
-- [Personalia donderdag 24 december](https://fd.nl/bedrijfsleven/1623686/personalia-donderdag-24-december)
-  > Nieuwe baan? Mail personalia@fd.nl, met een foto in hoge resolutie en een functieomschrijving in het Nederlands.
-- [Meer geld maakt gelukkiger, ook voor wie al rijk is](https://fd.nl/samenleving/1623678/meer-geld-maakt-gelukkiger-ook-voor-wie-al-rijk-is)
-  > Meer inkomen leidt wel degelijk tot meer geluk, blijkt uit onderzoek. Dat geldt voor de meeste individuen, maar ook voor de meeste landen.
-- [Legertop waarschuwt bedrijfsleven voor Russische acties: Moskou wordt agressiever en roekelozer](https://fd.nl/politiek/1623135/legertop-waarschuwt-bedrijfsleven-voor-russische-acties-moskou-wordt-agressiever-en-roekelozer)
-  > De krijgsmacht en de Nationaal Coördinator Terrorismebestrijding bekijken hoe zij in 2027 bedrijven beter ondersteunen bij de beveiliging tegen...
+- [Nederlandse economie groeide in derde kwartaal met 0,7%](https://fd.nl/economie/1623658/nederlandse-economie-groeide-in-derde-kwartaal-met-0-7)
+  > Dat is 0,1 procentpunt hoger dan uit een eerdere, voorlopige berekening van het CBS bleek.
+- [Frankrijk vervroegt presidentsverkiezingen vanwege Dag van de Arbeid](https://fd.nl/politiek/1623657/frankrijk-vervroegt-presidentsverkiezingen-vanwege-dag-van-de-arbeid)
+  > Veel presidentiële kandidaten hadden zich voor de wijziging uitgesproken, maar de radicaal-linkse Jean-Luc Mélenchon is er niet blij mee.
+- [Verenigde Staten en China verlengen pauze handelsoorlog tot juli](https://fd.nl/politiek/1623714/verenigde-staten-en-china-verlengen-pauze-handelsoorlog-tot-juli)
+  > Het schandaal rond Nvidia en strengere exportcontroles op Amerikaanse chips zetten de onderhandelingen over het conflict onder druk.
+- [Live: Aandelen Azië op winst, futures Europa vlak tot licht hoger](https://fd.nl/financiele-markten/1623713/live-aandelen-azie-op-winst-futures-europa-vlak-tot-licht-hoger)
+  > De grondhouding is positief bij de start van de verkorte handelsdag vandaag. Wall Street ging woensdag hoger de dag uit en die trend zet zich voort...
+- [Legertop: bereid je voor op Russische schaduwoorlog](https://fd.nl/bedrijfsleven/1623690/legertop-bereid-je-voor-op-russische-schaduwoorlog)
+  > Vandaag in Dagkoers: de comeback van Leopold Aschenbrenner, gezond ogende voedselproducten en de waarschuwing van het leger over Russische dreiging.
 
 ### Meest gelezen
 
