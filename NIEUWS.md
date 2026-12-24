@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 23-12-2026 om 19:50*
+*Laatst bijgewerkt: 24-12-2026 om 00:01*
 
 ---
 
@@ -8,16 +8,16 @@
 
 ### Laatste nieuws
 
-- [Frankrijk vervroegt presidentsverkiezingen, eerste ronde valt samen met Parijs-Roubaix](https://nos.nl/l/2645169)
-  > De Franse presidentsverkiezingen volgend jaar zijn met een week vervroegd. Dat heeft het Élysée, het presidentiële paleis in Parijs, besloten. De...
-- [Zeldzame sportauto crasht in Lelystad, bestuurder ernstig gewond](https://nos.nl/l/2645156)
-  > Een bestuurder van een zeldzame sportauto is vanmiddag in Lelystad ernstig gewond geraakt bij een eenzijdig ongeluk. De bestuurder reed in een...
-- [Internationaal Strafhof: 'We moeten gaan bankieren bij een centrale bank' door sancties VS](https://nos.nl/l/2645155)
-  > Het Internationaal Strafhof hoopt te gaan bankieren bij een centrale bank in de EU nu commerciële banken zich terugtrekken vanwege Amerikaanse...
-- [Gerechtshof: Nederland moet Gazaanse Ghaith naar Nederland helpen komen](https://nos.nl/l/2645154)
-  > Het gerechtshof in Den Haag verplicht de Nederlandse staat om het Gazaanse jongetje Ghaith te helpen om naar Nederland te komen voor een...
-- [Diep in Finland halen straaljagers voor het eerst vermoedelijke drone neer](https://nos.nl/l/2645150)
-  > De Finse luchtmacht zegt een vermoedelijke drone uit de lucht te hebben geschoten. Finse straaljagers hebben het vliegende object een tijd gevolgd en...
+- [VS en China verlengen handelsakkoord met zes maanden](https://nos.nl/l/2645189)
+  > De Verenigde Staten en China hebben hun handelsakkoord met zes maanden verlengd, tot 10 juli 2027. Dat heeft de regering-Trump bekendgemaakt. Daarmee...
+- [Advocaten van oud-voetballer Quincy Promes gaan in cassatie na uitspraak hof](https://nos.nl/l/2645187)
+  > De advocaten van oud-voetballer Quincy Promes gaan in cassatie bij de Hoge Raad tegen de uitspraak van het gerechtshof. Dat hebben de advocaten...
+- [Tiener spot zeldzame vogel, nu staan er de hele dag vogelaars voor het raam](https://nos.nl/l/2645181)
+  > In het normaal gesproken rustige buitengebied van Breukelen staan sinds een paar dagen rijen met geparkeerde auto's in de berm en tientallen mensen...
+- [Ziekenhuizen Amsterdam en Groningen sluiten alsnog akkoord met zorgverzekeraars](https://nos.nl/l/2645179)
+  > Vlak voor kerst hebben twee grote ziekenhuizen toch een contract gesloten met zorgverzekeraars over de vergoeding voor medische behandelingen. Het...
+- [Twee mannen en een vrouw veroordeeld voor delen van IS-filmpjes op TikTok](https://nos.nl/l/2645175)
+  > Twee mannen en een vrouw uit Syrië zijn deze week in de rechtbank in Den Haag veroordeeld voor het delen van IS-filmpjes op TikTok. Het drietal werd...
 
 ### Meest gelezen
 
@@ -27,16 +27,16 @@
 
 ### Laatste nieuws
 
-- [Linda: ‘Door elkaar ruimte te geven, blijven we dicht bij elkaar’](https://www.ad.nl/mezza/linda-door-elkaar-ruimte-te-geven-blijven-we-dicht-bij-elkaar~a78a561b/)
-  > Tanja (52) zou haar liefst vaker zien dan nu het geval is, maar gunt Linda (54) de rust die zij nodig heeft. Lees in de rubriek BV De Liefde in ons...
-- [Nijman in de problemen: ook tweede set gaat verloren, Van Gerwen straks met ontstoken oog op het podium](https://www.ad.nl/darts/nijman-in-de-problemen-ook-tweede-set-gaat-verloren-van-gerwen-straks-met-ontstoken-oog-op-het-podium~a534e770a/)
-  > Na een middag zonder Nederlandse inbreng komen er vanavond twee landgenoten in actie. Wessel Nijman bijt om 20.15 uur het spits af. Als derde partij...
-- [Jake Paul en Cédric Doumbé gaan elkaar te lijf tijdens weging, maar stoppen op tijd: ‘Er staat een vrouw tussen’](https://www.ad.nl/vechtsport/jake-paul-en-cedric-doumbe-gaan-elkaar-te-lijf-tijdens-weging-maar-stoppen-op-tijd-er-staat-een-vrouw-tussen~a7682327/)
-  > Het échte gevecht is pas donderdagavond, maar Jake Paul en Cédric Doumbé gingen elkaar al tijdens de weging te lijf. De Amerikaan en de Fransman...
-- [Drumlegende Cesar Zuiderwijk wil blijven meetellen tot zijn dood: ‘Als ik overlijd, sta ik postuum weer op één’](https://www.ad.nl/show/drumlegende-cesar-zuiderwijk-wil-blijven-meetellen-tot-zijn-dood-als-ik-overlijd-sta-ik-postuum-weer-op-een~ade5a5a0/)
-  > Hij nam dit jaar afscheid van het Golden Earring-tijdperk, maar is totaal ‘niet voorbij zijn houdbaarheidsdatum’. Cesar Zuiderwijk (78) drumt er...
-- [ABN Amro is gezwicht voor Amerikaanse druk, maar dat zou elke bank doen](https://www.ad.nl/binnenland/abn-amro-is-gezwicht-voor-amerikaanse-druk-maar-dat-zou-elke-bank-doen~afd1208e5/)
-  > Özcan Akyol schrijft drie keer per week over wat hem bezighoudt.
+- [AD Voetbalpodcast | ‘De ondergrond bij Feyenoord is wel heel giftig momenteel’](https://www.ad.nl/voetbal/ad-voetbalpodcast-de-ondergrond-bij-feyenoord-is-wel-heel-giftig-momenteel~a42af5cd9/)
+  > Het voetbaljaar 2026 zit er bijna op. Tijd voor de AD Voetbalpodcast om in twee delen terug te blikken op wat we dit hele jaar gezien hebben. Van de...
+- [Zes Nederlanders na kerst terug in Ally Pally, bekijk hier de wedstrijden van de derde ronde](https://www.ad.nl/darts/zes-nederlanders-na-kerst-terug-in-ally-pally-bekijk-hier-de-wedstrijden-van-de-derde-ronde~a67d3fee/)
+  > Nog zeven van de achttien Nederlanders zijn over in Ally Pally. Het WK darts is in volle gang en op zondag 3 januari weten we wie zich de...
+- [Michael van Gerwen nadert bij vlagen zijn topvorm en bereikt derde ronde WK, Wessel Nijman kansloos](https://www.ad.nl/darts/michael-van-gerwen-nadert-bij-vlagen-zijn-topvorm-en-bereikt-derde-ronde-wk-wessel-nijman-kansloos~a534e770a/)
+  > Geel en ontstoken oog of niet: Michael van Gerwen heeft zich geplaatst voor de derde ronde van het WK darts. De ijzersterk spelende Ierse nummer 54...
+- [Advocaten Quincy Promes gaan in cassatie na uitspraak hof](https://www.ad.nl/binnenland/advocaten-quincy-promes-gaan-in-cassatie-na-uitspraak-hof~a6458bff/)
+  > Advocaten Geert-Jan en Carry Knoops willen dat de Hoge Raad naar de strafzaak van Quincy Promes gaat kijken. Het tweetal liet woensdagavond bij Pauw...
+- [Test Opel Astra: rijdt sportief, krap achterin](https://www.ad.nl/auto/test-opel-astra-rijdt-sportief-krap-achterin~af4c1324/)
+  > De Opel Astra is er tegenwoordig als hybride met én zonder stekker, of volledig elektrisch. De plug-inhybride heeft een 1,6 liter grote viercilinder...
 
 ### Meest gelezen
 
@@ -46,16 +46,16 @@
 
 ### Laatste nieuws
 
-- [Pharming legt productie medicijn Ruconest stil tot minstens half januari](https://fd.nl/bedrijfsleven/1623711/pharming-legt-productie-medicijn-ruconest-stil-tot-minstens-half-januari)
-  > Ruconest is een medicijn tegen de zeldzame acute zwellingsziekte HAE en goed voor ongeveer 80% van de omzet voor het bedrijf uit Leiden.
-- [De Match Act vraagt om een tegenzet](https://fd.nl/opinie/1623676/de-match-act-vraagt-om-een-tegenzet)
-  > Nederland moet blijven lobbyen tegen de omstreden Match Act, maar moet daarnaast de diplomatieke druk op Brussel flink verhogen om de gewenste...
-- [Bioplasticmaker Avantium schuift commerciële leveringen op naar 2027](https://fd.nl/bedrijfsleven/1623629/bioplasticmaker-avantium-schuift-commerciele-leveringen-op-naar-2027)
-  > Avantium ontwikkelt op basis van suikers het bioplastic PEF, een duurzaam alternatief voor het op fossiele grondstoffen gebaseerde PET.
-- [‘AEX kan doorstoten naar 1200 punten’](https://fd.nl/financiele-markten/1623626/aex-kan-doorstoten-naar-1200-punten)
-  > Technisch analisten verwachten dat de trends in 2027 doorzetten, al kan een correctiefase later in het jaar niet uitgesloten worden.
-- [Chris Buijink bracht rust en vertrouwen terug naar de bankensector](https://fd.nl/economie/1623621/chris-buijink-bracht-rust-en-vertrouwen-terug-naar-de-bankensector)
-  > Als voorzitter van de Nederlandse Vereniging van Banken moest Buijink in 2019 een gebutst imago van de sector herstellen. Vorige week overleed hij op...
+- [In memoriam: zij stierven in 2026](https://fd.nl/samenleving/1623483/in-memoriam-zij-stierven-in-2026)
+  > Een onvermijdelijk incompleet overzicht van bekende of invloedrijke Nederlanders en buitenlanders die het afgelopen jaar zijn overleden.
+- [Gerrit Zalm: ‘Corpsballen, dat was niet mijn volk. Mensen met gouden lepels in de mond’](https://fd.nl/politiek/1619320/gerrit-zalm-corpsballen-dat-was-niet-mijn-volk-mensen-met-gouden-lepels-in-de-mond)
+  > Een ziekte belette Gerrit Zalm het spreken. Hij heeft zijn stem terug, en praat met het FD over politiek, banken en zijn lange loopbaan: ‘Ik denk...
+- [Personalia donderdag 24 december](https://fd.nl/bedrijfsleven/1623686/personalia-donderdag-24-december)
+  > Nieuwe baan? Mail personalia@fd.nl, met een foto in hoge resolutie en een functieomschrijving in het Nederlands.
+- [Meer geld maakt gelukkiger, ook voor wie al rijk is](https://fd.nl/samenleving/1623678/meer-geld-maakt-gelukkiger-ook-voor-wie-al-rijk-is)
+  > Meer inkomen leidt wel degelijk tot meer geluk, blijkt uit onderzoek. Dat geldt voor de meeste individuen, maar ook voor de meeste landen.
+- [Legertop waarschuwt bedrijfsleven voor Russische acties: Moskou wordt agressiever en roekelozer](https://fd.nl/politiek/1623135/legertop-waarschuwt-bedrijfsleven-voor-russische-acties-moskou-wordt-agressiever-en-roekelozer)
+  > De krijgsmacht en de Nationaal Coördinator Terrorismebestrijding bekijken hoe zij in 2027 bedrijven beter ondersteunen bij de beveiliging tegen...
 
 ### Meest gelezen
 
