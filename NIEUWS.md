@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 25-12-2026 om 10:00*
+*Laatst bijgewerkt: 25-12-2026 om 17:31*
 
 ---
 
@@ -8,16 +8,19 @@
 
 ### Laatste nieuws
 
-- [Verdachte van dodelijke steekpartij op mbo in Dordrecht toch langer vast](https://nos.nl/l/2645306)
-  > De 17-jarige verdachte van de dodelijke steekpartij op een mbo-school in Dordrecht blijft toch langer in voorarrest. Vorige week liet de...
-- [Brand in stroomstation ProRail legt treinverkeer Den Haag en Leiden stil](https://nos.nl/l/2645305)
-  > Een brand in een transformatorhuisje bij de verkeersleiding van ProRail in Den Haag zorgt voor grote problemen met het treinverkeer. In ieder geval...
-- [Het jaar van…Robèrt van Beckhoven, meesterbakker](https://nos.nl/l/2645299)
-  > De bekendste meesterbakker en meesterpatissier van Nederland, Robèrt van Beckhoven, maakt in podcast De Dag samen met presentoren Marco en Elisabeth...
-- [Gefrituurde kip, kerstbomen met stress en meer feitjes voor bij het kerstdiner](https://nos.nl/l/2645298)
-  > Wat eten Japanners massaal tijdens de kerstdagen? En hoelang deed Mariah Carey erover om All I Want for Christmas Is You op papier te zetten? Met...
-- [Op de bezette Westoever vieren Palestijnen kerst, ondanks geweld kolonisten](https://nos.nl/l/2645297)
-  > Net als andere jaren vieren Palestijnen in het christelijke dorp Taybeh op de Westelijke Jordaanoever het kerstfeest met muziek, lichtjes en een mis....
+- [Nieuw front in oorlog Sudan: RSF valt aan vanuit buurland Ethiopië](https://nos.nl/l/2645349)
+  > In de oorlog in Sudan tussen de paramilitaire groep RSF en het Sudanese regeringsleger lijkt een nieuw front te zijn geopend. Vandaag zijn...
+- [Hoge vlammen bij Shell Pernis leiden tot ongeruste telefoontjes, maar geen gevaar](https://nos.nl/l/2645344)
+  > De metershoge vlammen die vanavond te zien zijn bij Shell Pernis leiden in de wijde omgeving tot bezorgde telefoontjes naar de brandweer.
+       ...
+- [Arnhems Openluchtmuseum annuleert bijeenkomst lokale FVD](https://nos.nl/l/2645342)
+  > Het Nederlands Openluchtmuseum in Arnhem heeft de nieuwjaarsreceptie van de lokale afdeling van Forum voor Democratie geannuleerd. Dat bevestigt het...
+- [Twee mensen verdronken in Frankrijk, vrouw en man die haar wilde redden](https://nos.nl/l/2645341)
+  > Op kerstavond zijn in Frankrijk twee mensen verdronken in zee. Dat gebeurde aan de kust van Bretagne bij een ruwe zee.
+        Een vrouw van 54 uit...
+- [Standbeeld FC Twente-icoon Wout Brama onherstelbaar beschadigd](https://nos.nl/l/2645338)
+  > Vandalen hebben het standbeeld van FC Twente-icoon Wout Brama "onherstelbaar beschadigd", laat de voetbalclub weten.
+        Op beelden die op...
 
 ### Meest gelezen
 
@@ -27,16 +30,16 @@
 
 ### Laatste nieuws
 
-- [Het blijft maar doorgaan: vele Nederlanders de dupe na cyberincident Zilveren Kruis én Menzis](https://www.ad.nl/binnenland/het-blijft-maar-doorgaan-vele-nederlanders-de-dupe-na-cyberincident-zilveren-kruis-en-menzis~afa46731/)
-  > Een pijnlijk datalek vlak voor kerst treft honderdduizenden klanten van Zilveren Kruis en Menzis. Criminelen kregen op 23 december toegang tot de...
-- [Let goed op het gourmetpannetje van opa en oma: 5 tips om voedselvergiftiging te voorkomen](https://www.ad.nl/gezond/let-goed-op-het-gourmetpannetje-van-opa-en-oma-5-tips-om-voedselvergiftiging-te-voorkomen~a18a1073/)
-  > Onze voeding kan bacteriën en andere ziekmakers bevatten. Maar hoe groot is de kans dat we daar klachten van krijgen? Hoe we thuis eten bewaren en...
-- [782.000 kijkers zien laatste Top 2000 mash-up Bart Arens: ‘Prachtig moment om dit laatste te noemen’](https://www.ad.nl/show/782-000-kijkers-zien-laatste-top-2000-mash-up-bart-arens-prachtig-moment-om-dit-laatste-te-noemen~a0ed5fd7/)
-  > Radio-dj Bart Arens heeft voor de laatste keer de NPO Radio 2 Top 2000 afgetrapt met een mash-up. Aan het einde van de openingsshow van de Top 2000,...
-- [‘Ik heb gewonnen, toch?’: knock-out geslagen Jake Paul grapt met Jutta Leerdam vanuit ziekenhuis](https://www.ad.nl/vechtsport/ik-heb-gewonnen-toch-knock-out-geslagen-jake-paul-grapt-met-jutta-leerdam-vanuit-ziekenhuis~a7a9fb7a/)
+- [Joep kreeg een ‘digitale schop onder z’n kont’ van Joris Luyendijk en zamelde daarna bijna 2 ton én 17 auto’s in voor Oekraïne](https://www.ad.nl/binnenland/joep-kreeg-een-digitale-schop-onder-zn-kont-van-joris-luyendijk-en-zamelde-daarna-bijna-2-ton-en-17-autos-in-voor-oekraine~ade75923/)
+  > Hij noemt het een uit de hand gelopen kofferbakactie. Joep ten Hove uit Maurik zette samen met een groep vrienden een plan op om via de verkoop van...
+- [Meer dan 100 doden bij overstromingen hoofdstad Congo](https://www.ad.nl/buitenland/meer-dan-100-doden-bij-overstromingen-hoofdstad-congo~a7320af9/)
+  > Ten minste 115 mensen zijn omgekomen in de Congolese hoofdstad Kinshasa na vier dagen stortregen. Wegen zijn weggespoeld en huizen zijn onder de...
+- [Netanyahu trommelt zijn achterban nu op tegen regering-Eisenkot, met rellen tegen Arabische Israëliërs](https://www.ad.nl/buitenland/netanyahu-trommelt-zijn-achterban-nu-op-tegen-regering-eisenkot-met-rellen-tegen-arabische-israeliers~af11a44c/)
+  > Nu hij geen premier meer is van Israël, trommelt oppositieleider Benjamin Netanyahu zijn achterban op om een einde te maken aan de regering van Gadi...
+- [Feyenoord kiest voor voormalig AZ-coach Pascal Jansen als opvolger van Giovanni van Bronckhorst](https://www.ad.nl/voetbal/feyenoord-kiest-voor-voormalig-az-coach-pascal-jansen-als-opvolger-van-giovanni-van-bronckhorst~a491daf5/)
+  > Feyenoord heeft Pascal Jansen (53) aangesteld als vervanger van de opgestapte Giovanni van Bronckhorst. Dat maakt de club bekend op de officiële...
+- [Jake Paul grapt vanuit ziekenhuis met Jutta Leerdam en reageert op knock-out: ‘Het is beschamend’](https://www.ad.nl/vechtsport/jake-paul-grapt-vanuit-ziekenhuis-met-jutta-leerdam-en-reageert-op-knock-out-het-is-beschamend~a7a9fb7a/)
   > Jake Paul leed op kerstavond een pijnlijke nederlaag in de boksring. Op zijn eigen evenement werd hij in de zesde ronde knock-out geslagen door de...
-- [Vrouw noemt naam Brownies & Downies ‘ongepast’ tijdens show van topkomiek, zijn onverwachte reactie gaat viraal](https://www.ad.nl/show/vrouw-noemt-naam-brownies-en-downies-ongepast-tijdens-show-van-topkomiek-zijn-onverwachte-reactie-gaat-viraal~a6965fde/)
-  > De Britse komiek Jimmy Carr (54) gaat de wereld over met zijn uitspraken over de Nederlandse restaurantketen Brownies & Downies. Bij een recent...
 
 ### Meest gelezen
 
@@ -46,16 +49,16 @@
 
 ### Laatste nieuws
 
+- [Datalek bij IT-toeleverancier treft ruim 300.000 verzekerden van Achmea en Menzis](https://fd.nl/bedrijfsleven/1623671/datalek-bij-it-toeleverancier-treft-ruim-300-000-verzekerden-van-achmea-en-menzis)
+  > Volgens Serrala, het getroffen bedrijf, zijn er geen aanwijzingen dat er medische gegevens zijn ingezien. Wel kregen onbevoegden toegang tot gegevens...
+- [Finse president: neergehaald object was vermoedelijk Russische kruisraket](https://fd.nl/politiek/1623670/finse-president-neergehaald-object-was-russische-kruisraket)
+  > Woensdag werd boven Finland een onbemand vliegend object uit de lucht geschoten.
 - [Groter, groter, grootst: AI-hype stuwde beursgangen in 2026](https://fd.nl/samenleving/1623478/groter-groter-grootst-ai-hype-stuwde-beursgangen-in-2026)
   > De drie megabeursgangen vertekenen de cijfers: zonder deze drie zwaargewichten daalt de totale waarde van alle beursgangen wereldwijd dit jaar.
 - [Bolle spullen voor in huis, seksuele prenten en Bentleys e-auto](https://fd.nl/samenleving/1623683/bolle-spullen-voor-in-huis-seksuele-prenten-en-bentleys-e-auto)
   > Inspiratie voor een fijn weekend door de redactie van FD Persoonlijk.
 - [Theaterdirecteur Yassine Boussaid: ‘Ik mag meer liefde uiten’](https://fd.nl/samenleving/1623715/theaterdirecteur-yassine-boussaid-ik-mag-meer-liefde-uiten)
   > Ook te gast: ex-Heineken-topman Dolf van den Brink, auteur en spreker Wouter de Jong en journalist Ellen Leijser.
-- [Voetbalmiljonair Quincy Promes was een grote speler in de coke, Romario een amateur die bolletjes ging slikken](https://fd.nl/samenleving/1623548/voetbalmiljonair-quincy-promes-was-een-grote-speler-in-de-coke-romario-een-amateur-die-bolletjes-ging-slikken)
-  > De een is een topvoetballer, de ander werd vernoemd naar een topvoetballer. De generatiegenoten stonden op dezelfde dag terecht aan het IJ.
-- [Odido-topvrouw over de hack: ‘Het moeilijkste moment? Toen mijn zoon bericht kreeg van de criminelen’](https://fd.nl/bedrijfsleven/1623177/odido-topvrouw-over-de-hack-het-moeilijkste-moment-toen-mijn-zoon-bericht-kreeg-van-de-criminelen)
-  > In haar eerste interview als Odido-ceo blikt Tisha van Lammeren terug op het gigantische datalek van februari. Medewerkers werden belaagd in de...
 
 ### Meest gelezen
 
