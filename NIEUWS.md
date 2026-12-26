@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 26-12-2026 om 09:34*
+*Laatst bijgewerkt: 26-12-2026 om 16:05*
 
 ---
 
@@ -8,17 +8,16 @@
 
 ### Laatste nieuws
 
-- [Huis in Deventer ernstig beschadigd na explosie](https://nos.nl/l/2645390)
-  > Een huis in Deventer is vannacht ernstig beschadigd geraakt door een explosie. De bewoners waren thuis maar bleven ongedeerd, schrijft RTV Oost.
-    ...
-- [17 doden in Ecuador door aardverschuivingen na hevige regenval](https://nos.nl/l/2645383)
-  > In het noorden van Ecuador zijn gisteren zeker 17 mensen omgekomen door aardverschuivingen veroorzaakt door hevige regenval. Dat melden de...
-- [Kerstdrama in Brazilië: brand in verzorgingshuis kost 14 ouderen het leven](https://nos.nl/l/2645380)
-  > Bij een brand in een verzorgingshuis in Brazilië zijn op eerste kerstdag veertien doden gevallen. Zeven mensen zijn door hulpdiensten gered en naar...
-- [Wekdienst 26/12: Protesten in Israël • Tweede kerstdag](https://nos.nl/l/2645373)
-  > Goedemorgen op deze tweede kerstdag! In Israël worden opnieuw protesten verwacht en Rijkswaterstaat waarschuwt voor drukte richting meubelboulevards,...
-- [Hulpverleners zien steeds meer tentenkampen: 'Niet iedereen kan in de opvang'](https://nos.nl/l/2645371)
-  > De gemeente Amsterdam ziet steeds meer tentenkampen waarin daklozen verblijven. Volgens de Vereniging van Nederlandse Gemeenten (VNG) speelt het...
+- [Hevige sneeuwval Oostenrijk leidt tot verhoogd lawinegevaar en afgesloten wegen](https://nos.nl/l/2645424)
+  > Vanwege zware sneeuwval in Oostenrijk geldt op meerdere plekken een hoog lawinegevaar. Sommige wegen zijn afgesloten en het dorp Prägraten am...
+- [Advocaat: moeder en dochter door Duitsland teruggestuurd naar Syrië](https://nos.nl/l/2645416)
+  > De Syrische vrouw en haar dochtertje van 4 die wekenlang vastzaten in een opvangcentrum op de luchthaven van München, zijn het land uitgezet. Dat...
+- [Weer enkele intercity's tussen Den Haag en Leiden na brand in stroomstation](https://nos.nl/l/2645406)
+  > Op het traject tussen Den Haag Centraal en Leiden Centraal rijden weer enkele intercity's. Eerder was de verwachting dat er vandaag nog geen...
+- [Gijzelnemers Pompekliniek zijn tbs'ers van 52 en 38 jaar, raakten allebei gewond](https://nos.nl/l/2645400)
+  > De gijzeling in de Nijmeegse tbs-instelling de Pompekliniek gisteravond werd uitgevoerd door mannen die daar worden behandeld. Het gaat om twee...
+- [Hardlopende jongleur (61) breekt botten in zijn hele lijf door ongeluk](https://nos.nl/l/2645398)
+  > Wie weleens langs de kant van een hardloopwedstrijd heeft gestaan, heeft mogelijk vol verbazing gekeken hoe Eindhovenaar Rik Konings voorbij rent...
 
 ### Meest gelezen
 
@@ -28,16 +27,16 @@
 
 ### Laatste nieuws
 
-- [Zangeres Pink viert kerst ondanks scheiding nog samen met ex-man](https://www.ad.nl/show/zangeres-pink-viert-kerst-ondanks-scheiding-nog-samen-met-ex-man~ac5ae7f7/)
-  > Pink heeft ondanks haar recente scheiding met het hele gezin kerst gevierd. De zangeres deelde een foto samen met haar twee kinderen en ex Carey Hart...
-- [Dit kun je nog vóór 1 januari doen om minder belasting te betalen](https://www.ad.nl/geld/dit-kun-je-nog-voor-1-januari-doen-om-minder-belasting-te-betalen~af24e2e1/)
-  > Belasting besparen of korting op je zorgverzekering? Geldredacteur Maartje Huijben zet op een rij wat je deze weken nog kunt doen om dit jaar...
-- [Ravage na explosie bij woning in Deventer: dakpannen naar beneden, brand bij voordeur](https://www.ad.nl/binnenland/ravage-na-explosie-bij-woning-in-deventer-dakpannen-naar-beneden-brand-bij-voordeur~a38628b4/)
-  > Een explosie in Deventer heeft vannacht voor een flinke ravage gezorgd aan het Theo Boschplein. Ruiten zijn gesprongen en dakpannen naar beneden...
-- [Gijzelnemer Dimitrie sprak eerder met De Gelderlander: ‘Ik heb een demon in mij. Een vloek. Iets duivels’](https://www.ad.nl/binnenland/gijzelnemer-dimitrie-sprak-eerder-met-de-gelderlander-ik-heb-een-demon-in-mij-een-vloek-iets-duivels~ae5278a5/)
-  > De mannen die afgelopen nacht vier medewerkers van de Nijmeegse Pompekliniek in gijzeling hielden, waren Dimitrie van IJ. en Manuel R. Beide mannen...
-- [‘Met de kerst samenzijn is superfijn’: ‘Timber Derby’ brengt familie en vrienden samen in Londen](https://www.ad.nl/voetbal/met-de-kerst-samenzijn-is-superfijn-timber-derby-brengt-familie-en-vrienden-samen-in-londen~ae8e490a/)
-  > Crystal Palace versus Arsenal, dat betekent ook een ontmoeting tussen broers Quinten en Jurriën Timber. Hoewel het meespelen van eerstgenoemde hoogst...
+- [Rolf Sanchez (35) over pesten en zijn kwijtgeraakte stem: ‘Dan prent ik mezelf in dat ik er wél toe doe’](https://www.ad.nl/gezond/rolf-sanchez-35-over-pesten-en-zijn-kwijtgeraakte-stem-dan-prent-ik-mezelf-in-dat-ik-er-wel-toe-doe~ac7ed72b/)
+  > Zanger Rolf Sanchez heeft last van histamineaanvallen en drinkt eigenlijk alleen nog maar op de Domenicaanse Republiek. Fitheid staat bij hem in...
+- [Jenning de Boo weer van de partij op NK sprint: ‘Hij is gewoon de topfavoriet’](https://www.ad.nl/schaatsen/jenning-de-boo-weer-van-de-partij-op-nk-sprint-hij-is-gewoon-de-topfavoriet~a0401f11/)
+  > Waar de NK’s sprint en allround doorgaans toernooien zijn zonder de sterkste schaatsers, is zondag en maandag bijna iedereen op de afspraak in...
+- [Spurs leidt, maar heeft het lastig tegen Bournemouth](https://www.ad.nl/voetbal/spurs-leidt-maar-heeft-het-lastig-tegen-bournemouth~ae81f3c4/)
+  > Na de betrekkelijk eenvoudige zege van Aston Villa op Leeds United (2-0) dendert het Premier League-programma op Boxing Day in volle vaart door....
+- [Eden Hazard in de sneeuw, Daniëlle van de Donk zoekt de zon op en Quinten Timber deelt mooi nieuws](https://www.ad.nl/voetbal/eden-hazard-in-de-sneeuw-danielle-van-de-donk-zoekt-de-zon-op-en-quinten-timber-deelt-mooi-nieuws~a4fb991b/)
+  > Veel sporters laten op sociale media vooral hun hoogtepunten op sportgebied zien, maar in de periode rond kerst delen ze vaak wat meer van hun...
+- [Mathieu van der Poel wint 27ste cross op rij, ondanks valpartij en taaie Thibau Nys: ‘Niet mijn beste dag’](https://www.ad.nl/wielrennen/mathieu-van-der-poel-wint-27ste-cross-op-rij-ondanks-valpartij-en-taaie-thibau-nys-niet-mijn-beste-dag~a90965633/)
+  > Wie wint in Gavere het derde duel tussen Mathieu van der Poel en Wout van Aert van dit seizoen? Het werd helemaal geen duel tussen deze twee. Thibau...
 
 ### Meest gelezen
 
@@ -47,6 +46,8 @@
 
 ### Laatste nieuws
 
+- [OK-personeel stapt naar rechter vanwege kantoorverplichting](https://fd.nl/bedrijfsleven/1623732/ok-personeel-stapt-naar-rechter-vanwege-kantoorverplichting)
+  > Volgens de advocaat is de verplichting van Catom Group, het moederbedrijf van OK, zonder instemming van de ondernemingsraad genomen.
 - [Kyiv getroffen door Russische luchtaanval direct na verlopen kerstbestand](https://fd.nl/politiek/1623672/kyiv-getroffen-door-russische-luchtaanval-direct-na-verlopen-kerstbestand)
   > Door de luchtaanval zit een groot gedeelte van de stad zonder watertoevoer, zo meldt burgemeester Vitali Klitschko op Telegram.
 - [‘God is a feminist’: Sarah Maple provoceert op lichtvoetige wijze](https://fd.nl/samenleving/1623694/god-is-a-feminist-sarah-maple-provoceert-op-lichtvoetige-wijze)
@@ -55,8 +56,6 @@
   > De lezers van het FD reageerden op het aangekondigde vertrek van baggeraar Boskalis, de vraag of er één of twee kerncentrales moeten komen én ze...
 - [Weerman Peter Kuipers Munneke na de warmste zomer ooit gemeten: ‘Ik kreeg mails van kijkers: houdt het nog op met die hitte?’](https://fd.nl/samenleving/1623196/weerman-peter-kuipers-munneke-na-de-warmste-zomer-ooit-gemeten-ik-kreeg-mails-van-kijkers-houdt-het-nog-op-met-die-hitte)
   > Peter Kuipers Munneke blikt terug op een heftig klimaatjaar, met hitte, droogte en bosbranden. Hij vindt het onbegrijpelijk dat de politiek hierover...
-- [China zet arme regio’s in hoog tempo vol AI-datacenters](https://fd.nl/samenleving/1621322/china-zet-arme-regios-in-hoog-tempo-vol-ai-datacenters)
-  > China probeert de VS in te halen in de AI-race. Nieuwe datacenters spelen een cruciale rol. Peking bouwt ze massaal in het immense Binnen-Mongolië.
 
 ### Meest gelezen
 
