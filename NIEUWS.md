@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 25-12-2026 om 22:37*
+*Laatst bijgewerkt: 26-12-2026 om 02:48*
 
 ---
 
@@ -8,16 +8,16 @@
 
 ### Laatste nieuws
 
-- [Gijzeling gaande in tbs-kliniek Nijmegen](https://nos.nl/l/2645364)
-  > In de Nijmeegse tbs-instelling Pompekliniek is een gijzeling aan de gang, bevestigt de politie. Er zijn veel hulpdiensten ter plekke. Een...
+- [Vier gewonden bij steekpartij in Den Haag, één verdachte opgepakt](https://nos.nl/l/2645366)
+  > Bij een steekpartij in Den Haag zijn vier mensen gewond geraakt. Eén persoon is aangehouden. De politie zegt dat de verdachte een van de gewonden...
+- [Gijzeling tbs-kliniek Nijmegen voorbij, twee arrestaties](https://nos.nl/l/2645364)
+  > De gijzeling in de Nijmeegse tbs-instelling Pompekliniek is voorbij. Twee mensen zijn aangehouden, bevestigt de politie. De vier mensen die werden...
 - [Te vroeg voor conclusies over Russische raket in Fins luchtruim, 'opzet niet uitsluiten'](https://nos.nl/l/2645363)
   > Het is volgens experts te vroeg om conclusies te trekken over de aanwezigheid van een Russische kruisraket boven Centraal-Finland. De raket werd daar...
 - [Fragiel kerstbestand Oekraïne loopt af, doden en gewonden aan beide kanten](https://nos.nl/l/2645362)
   > Het eerste kerstbestand tussen Rusland en Oekraïne sinds het begin van de Russische invasie loopt vanavond om 22.01 uur af. Sinds woensdagavond geldt...
 - [40 jaar Wereldkerstcircus in Carré: 'Kinderen van toen komen nu met hun eigen kinderen'](https://nos.nl/l/2645360)
   > Het is voor sommige families al jarenlang traditie tijdens de kerstdagen: een bezoek aan het Wereldkerstcircus in Koninklijk Theater Carré in...
-- [Man (40) overleden na steekincident Lelystad](https://nos.nl/l/2645359)
-  > In Lelystad is een man van 40 overleden na een steekincident. De man werd afgelopen nacht zwaargewond op straat aangetroffen. Hulpdiensten kwamen ter...
 
 ### Meest gelezen
 
@@ -27,16 +27,16 @@
 
 ### Laatste nieuws
 
-- [Gijzeling in kliniek in Nijmegen, politie met veel eenheden aanwezig](https://www.ad.nl/nijmegen/gijzeling-in-kliniek-in-nijmegen-politie-met-veel-eenheden-aanwezig~ada5e819/)
-  > In een kliniek aan de Weg door Jonkerbos in Nijmegen is sprake van een gijzeling. De politie is met een groot aantal eenheden aanwezig om de situatie...
+- [Kyiv weer getroffen door Russische raketten, kort na aflopen kerstbestand](https://www.ad.nl/buitenland/kyiv-weer-getroffen-door-russische-raketten-kort-na-aflopen-kerstbestand~adfb97be/)
+  > De Oekraïense hoofdstad Kyiv is in de nacht van vrijdag op zaterdag opnieuw getroffen door Russische raketaanvallen, kort na het aflopen van het...
+- [Gijzeling tbs-kliniek in Nijmegen voorbij, twee verdachten aangehouden, vier gegijzelden in veiligheid](https://www.ad.nl/nijmegen/gijzeling-tbs-kliniek-in-nijmegen-voorbij-twee-verdachten-aangehouden-vier-gegijzelden-in-veiligheid~ada5e819/)
+  > De gijzeling die sinds vrijdagavond laat gaande was in de Pompekliniek aan de Weg door Jonkerbos in Nijmegen, is ten einde. Dat meldt...
 - [Van der Vaart en Polman poseren voor de boom, Stengs basketbalt en Haaland krijgt GTA VI cadeau](https://www.ad.nl/voetbal/van-der-vaart-en-polman-poseren-voor-de-boom-stengs-basketbalt-en-haaland-krijgt-gta-vi-cadeau~a4fb991b/)
   > Veel sporters laten op sociale media vooral hun hoogtepunten op sportgebied zien, maar in de periode rond kerst delen ze vaak wat meer van hun...
+- [TERUGLEZEN | Verdachte afgevoerd • Gijzeling in tbs-kliniek ten einde • ‘Man dreigde met granaat’](https://www.ad.nl/nijmegen/teruglezen-verdachte-afgevoerd-gijzeling-in-tbs-kliniek-ten-einde-man-dreigde-met-granaat~abe963bcd/)
+  > Bij de Pompekliniek in Nijmegen was vrijdagavond een gijzeling gaande. Personeelsleden van de tbs-kliniek zijn hierbij vastgehouden. Ze werden...
 - [Russisch militair vliegtuig verdacht van schending Fins luchtruim](https://www.ad.nl/buitenland/russisch-militair-vliegtuig-verdacht-van-schending-fins-luchtruim~a192aa0d/)
   > Een Russisch militair vliegtuig wordt ervan verdacht vrijdag het Finse luchtruim boven de Golf van Finland te hebben geschonden. Dat meldt het Finse...
-- [Kerstbingo in de gevangenis is groot succes: ‘We zijn toch een bajes, dus we hebben wat meer valsspelers’](https://www.ad.nl/binnenland/kerstbingo-in-de-gevangenis-is-groot-succes-we-zijn-toch-een-bajes-dus-we-hebben-wat-meer-valsspelers~ada3afb5/)
-  > Het zijn de zwaarste dagen om ‘te zitten’: de feestdagen waarop je bij familie had moeten zijn. In de gevangenis van Zaanstad, de bajes van de regio...
-- [Assistent van Rinus Israël en Arne Slot, halve finale in Europa en ontslag: de carrière van Pascal Jansen](https://www.ad.nl/voetbal/assistent-van-rinus-israel-en-arne-slot-halve-finale-in-europa-en-ontslag-de-carriere-van-pascal-jansen~ae0f65bf/)
-  > Bij Feyenoord begint Pascal Jansen (53) aan zijn vierde club als hoofdcoach. Maar hij deed ook al veel ervaring op als jeugdtrainer en in het...
 
 ### Meest gelezen
 
