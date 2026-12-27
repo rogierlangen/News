@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 26-12-2026 om 20:40*
+*Laatst bijgewerkt: 27-12-2026 om 00:26*
 
 ---
 
@@ -8,16 +8,16 @@
 
 ### Laatste nieuws
 
+- [Uitzonderlijk warme kerst, alleen 2015 was nog zachter](https://nos.nl/l/2645447)
+  > Kerst was dit jaar uitzonderlijk warm, gemiddeld zo'n 11,9 graad gemeten over beide kerstdagen. Alleen in 2015 was de kerst met 14,2 graad nog...
+- [Israël bombardeert Gaza en Libanon, meldt aanval op Hezbollah-kopstuk](https://nos.nl/l/2645444)
+  > Het Israëlische leger heeft vandaag zowel aanvallen op de Gazastrook uitgevoerd als iets ten zuiden van de Libanese hoofdstad Beiroet. In Gaza werden...
 - [Bijzonder jaar voor Groninger Kerken na overname zes monumenten](https://nos.nl/l/2645439)
   > Maar liefst zes eeuwenoude kerken in Groningen kwamen dit jaar in andere handen. De rijksmonumenten zijn aan de zorg toevertrouwd van de stichting...
 - [Krant citeert uit interne mail tbs-kliniek: gijzelnemers gebruikten nepwapens](https://nos.nl/l/2645438)
   > De gijzeling gisteravond in een tbs-instelling in Nijmegen is uitgevoerd met nepwapens, meldt de Gelderlander. De krant baseert zich op een interne...
 - [Twee verdachten van dodelijk geweld in Rotterdamse woning op vrije voeten](https://nos.nl/l/2645434)
   > Twee verdachten die betrokken zouden zijn geweest bij de gewelddadige dood van een man en een vrouw in een Rotterdams huis, zijn weer vrij. De mannen...
-- [Meer Nederlanders worden buddy van vluchtelingen, 'integratie begint bij contact'](https://nos.nl/l/2645433)
-  > Steeds meer Nederlanders geven zich op om gekoppeld te worden aan vluchtelingen. In twee jaar tijd is het aantal aanmeldingen gestegen van 12.500...
-- [Pakistan sluit kantoor Al Jazeera om berichtgeving over aanval op goudmijn](https://nos.nl/l/2645432)
-  > Pakistan heeft het kantoor van nieuwszender Al Jazeera in de hoofdstad Islamabad gesloten. Volgens het land heeft de Qatarese zender zich bij de...
 
 ### Meest gelezen
 
@@ -27,16 +27,16 @@
 
 ### Laatste nieuws
 
-- [Tsunoda als kerstboom bij de kerstboom, Zechiël en Elia naar New York en Timber deelt mooi nieuws](https://www.ad.nl/voetbal/tsunoda-als-kerstboom-bij-de-kerstboom-zechiel-en-elia-naar-new-york-en-timber-deelt-mooi-nieuws~a4fb991b/)
+- [Rellen in Tel Aviv rond betoging tegen nieuwe regering Israël: 29 arrestaties, 31 agenten gewond](https://www.ad.nl/buitenland/liveblog-oorlog-midden-oosten~ac528ac3/)
+  > Duizenden mensen zijn zaterdagavond in Tel Aviv de straat opgegaan na een oproep van de oud-premier Benjamin Netanyahu om weer te protesteren tegen...
+- [‘Nederlander (69) om het leven gekomen op Filipijnen na val met motor in ravijn’](https://www.ad.nl/buitenland/nederlander-69-om-het-leven-gekomen-op-filipijnen-na-val-met-motor-in-ravijn~a2ba5052b/)
+  > Een 69-jarige Nederlander is tijdens een motorrit over het Filippijnse eiland Cebu in een ravijn gestort en daarna aan zijn verwondingen overleden,...
+- [Israël claimt aanval op stafchef Hezbollah en dood commandant Hamas](https://www.ad.nl/buitenland/israel-claimt-aanval-op-stafchef-hezbollah-en-dood-commandant-hamas~a96a133b/)
+  > De Israëlische krijgsmacht claimt een aanval op de stafchef van Hezbollah in Libanon. Het zou nog niet duidelijk zijn of hij het heeft overleefd. Ook...
+- [Yuki Tsunoda verkleed als kerstboom, Edwin van der Sar geniet nog altijd in Argentinië](https://www.ad.nl/voetbal/yuki-tsunoda-verkleed-als-kerstboom-edwin-van-der-sar-geniet-nog-altijd-in-argentinie~a4fb991b/)
   > Veel sporters laten op sociale media vooral hun hoogtepunten op sportgebied zien, maar in de periode rond kerst delen ze vaak wat meer van hun...
-- [Hakenkruis in beeld tijdens uitzending Top 2000](https://www.ad.nl/show/hakenkruis-in-beeld-tijdens-uitzending-top-2000~aaa9800a/)
-  > De live-uitzending van de Top 2000 is op tweede kerstavond ontsierd door een hakenkruis dat in beeld werd gehouden door videobellers. De afbeelding...
-- [Haaland zet City op voorsprong in Newcastle, Liverpool morst punten op Boxing Day](https://www.ad.nl/voetbal/haaland-zet-city-op-voorsprong-in-newcastle-liverpool-morst-punten-op-boxing-day~ae81f3c4/)
-  > Liverpool won de afgelopen jaren acht keer op rij op Boxing Day, maar vandaag liet de club dure punten liggen. De ploeg van trainer Andoni Iraola was...
-- [Ziekenhuizen zetten patiënten in als drukmiddel: kan het jaarlijkse zorggevecht anders?](https://www.ad.nl/binnenland/ziekenhuizen-zetten-patienten-in-als-drukmiddel-kan-het-jaarlijkse-zorggevecht-anders~a28f3b5e/)
-  > Dit jaar vochten zorgverzekeraars en ziekenhuizen elkaar steviger de tent uit tijdens de onderhandelingen voor de zorgcontracten voor het komende...
-- [Saskia Noort: ‘Ik verkoop spullen op Vinted waarvan ik vroeger dacht: dat moet naar het grofvuil’](https://www.ad.nl/binnenland/saskia-noort-ik-verkoop-spullen-op-vinted-waarvan-ik-vroeger-dacht-dat-moet-naar-het-grofvuil~a0e7b305/)
-  > Bestsellerauteur Saskia Noort (59) had simpelweg een topjaar. Een gigahit op Netflix, een kleinkind op komst en ze overwon haar angst om te zingen in...
+- [Manchester City wint dankzij goals Haaland en Doku in Newcastle, City-keeper Donnarumma weer in de fout](https://www.ad.nl/voetbal/manchester-city-wint-dankzij-goals-haaland-en-doku-in-newcastle-city-keeper-donnarumma-weer-in-de-fout~ae81f3c4/)
+  > Manchester City heeft op Boxing Day een overwinning geboekt in de uitwedstrijd bij Newcastle United. Het werd 1-2 op St. James’ Park, waar...
 
 ### Meest gelezen
 
