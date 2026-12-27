@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 27-12-2026 om 06:55*
+*Laatst bijgewerkt: 27-12-2026 om 14:19*
 
 ---
 
@@ -8,17 +8,17 @@
 
 ### Laatste nieuws
 
-- [Wekdienst 27/12: Presidentsverkiezingen Servië • Opbouw vreugdevuur Den Haag](https://nos.nl/l/2645453)
-  > Goedemorgen! In Servië worden vandaag presidentsverkiezingen gehouden en in Den Haag wordt begonnen met de opbouw van de jaarlijkse vreugdevuren. 
-  ...
-- [Dit verandert in 2027: kraanwater duurder, jeugdloon omhoog, einde saldering en meer](https://nos.nl/l/2645452)
-  > Het is weer zover. We nemen afscheid van 2026 en 2027 begint. Dat betekent dat er ook weer allerlei nieuwe wetten, regels en tarieven worden...
-- [Grote brand in botenloods van Fries jachtbedrijf](https://nos.nl/l/2645451)
-  > In de Friese plaats Jirnsum heeft vannacht een grote brand gewoed bij een jachtbedrijf. Metershoge vlammen sloegen uit een werkloods bij de...
-- [Malediven noemt aangekondigd verbod op kerstuitingen een foutje](https://nos.nl/l/2645450)
-  > Een verbod op uitingen van Kerstmis dat Malediven had afgekondigd was per abuis uitgevaardigd, laat de toeristische eilandnatie weten. Op eerste...
-- [VS verplaatst militaire tankvliegtuigen naar Florida, dichter bij Cuba](https://nos.nl/l/2645449)
-  > Het Amerikaanse leger heeft meerdere tankvliegtuigen vanuit het hele land overgevlogen naar de staat Florida. Er wordt in Amerikaanse media openlijk...
+- [Waterpompstation buiten werking na Israëlische beschietingen, zegt Syrië](https://nos.nl/l/2645502)
+  > Een Syrisch waterpompstation is door Israëlische beschietingen buiten werking geraakt, meldt het ministerie van Energie in Syrië. De installatie...
+- [Doden bij Russische luchtaanvallen, ook drones in buurlanden Oekraïne](https://nos.nl/l/2645497)
+  > Bij Russische luchtaanvallen zijn in Oekraïne zeker tien mensen gedood, zeggen de autoriteiten.
+        In de regio Donetsk, die dicht bij de...
+- [Kustwacht vliegt twee dagen op rij mensen uit Zeeuws natuurgebied](https://nos.nl/l/2645495)
+  > Een Belgisch echtpaar raakte gisteravond ingesloten door het water in het Zeeuwse natuurgebied het Verdronken Land van Saeftinghe. Het was voor de...
+- [Nog een week weinig treinen van en naar Den Haag na brand bij ProRail](https://nos.nl/l/2645492)
+  > Het treinverkeer rondom Den Haag blijft nog de hele week ontregeld. ProRail meldt dat treinen naar verwachting pas vanaf maandagochtend 4 januari...
+- [Zeldzame versie The Hobbit levert onverwacht veel op bij veiling voor goed doel](https://nos.nl/l/2645485)
+  > In Groot-Brittannië heeft de veiling van een zeldzame uitgave van Tolkiens The Hobbit een stuk meer opgeleverd dan verwacht. Het kinderboek was...
 
 ### Meest gelezen
 
@@ -28,16 +28,16 @@
 
 ### Laatste nieuws
 
-- [Van tientallen afwijzingen naar het stadhuis: hoe één brief Meryems leven veranderde](https://www.ad.nl/binnenland/van-tientallen-afwijzingen-naar-het-stadhuis-hoe-een-brief-meryems-leven-veranderde~ab3e228d/)
-  > Toen Meryem Fitiwi (33) geen baan kon vinden, schreef ze een brief aan voormalig burgemeester Aboutaleb. 24 uur later kreeg ze antwoord: of ze haar...
-- [ManCity-coach ondanks zege hard na ‘domme tegengoal’ Gianluigi Donnarumma, Liverpool maakt misstap](https://www.ad.nl/voetbal/mancity-coach-ondanks-zege-hard-na-domme-tegengoal-gianluigi-donnarumma-liverpool-maakt-misstap~ae81f3c4/)
-  > Manchester City heeft op Boxing Day een overwinning geboekt in de uitwedstrijd bij Newcastle United. Het werd 1-2 op St. James’ Park, waar...
-- [Test Toyota bZ4X Touring: ruimer en sterker dan voorheen](https://www.ad.nl/auto/test-toyota-bz4x-touring-ruimer-en-sterker-dan-voorheen~aa0c2563/)
-  > Een stationwagon én SUV gaan samen in de bZ4X Touring. De elektrische Toyota is hierdoor aanzienlijk ruimer geworden én hij kreeg meer motorvermogen.
-- [ChatGPT waarschuwt in interview: ‘Mensen riskeren het vermogen om zelf ergens doorheen te worstelen’](https://www.ad.nl/binnenland/chatgpt-waarschuwt-in-interview-mensen-riskeren-het-vermogen-om-zelf-ergens-doorheen-te-worstelen~aae0e102/)
-  > Als we ‘iemand’ tot persoon van 2026 moeten uitroepen, dan is dat wel de chatbot die tot in alle hoeken van ons leven doordrong. En dus kwam bij ons...
-- [NK sprint en allround vandaag van start: dit is het programma](https://www.ad.nl/schaatsen/nk-sprint-en-allround-vandaag-van-start-dit-is-het-programma~a95bad5f/)
-  > Hoe goed is Jenning de Boo na ruim anderhalve maand afwezigheid wegens een sleutelbeenbreuk? Zondag en maandag volgt het antwoord bij de NK sprint in...
+- [LIVE WK darts | Wattimena schrijft historie met eerste plek in achtste finales WK, Doets komt zo in actie](https://www.ad.nl/darts/live-wk-darts-wattimena-schrijft-historie-met-eerste-plek-in-achtste-finales-wk-doets-komt-zo-in-actie~a786eef2/)
+  > Na drie dagen kerstpauze is het WK darts vanmiddag weer losgebarsten! Jermaine Wattimena heeft zijn hervatting uitstekend vormgegeven: met een 4-2...
+- [Corry Konings (75) blijft het leven vieren: ereburger, troonredegast én een nieuwe single](https://www.ad.nl/show/corry-konings-75-blijft-het-leven-vieren-ereburger-troonredegast-en-een-nieuwe-single~a877b5cc/)
+  > Het leven mag gevierd worden, vindt Corry Konings. De zangeres werd dit jaar ereburger van Brabant, vierde haar 75ste verjaardag, mocht naar de...
+- [Chaos in Ivoorkust: politie redt Real Madrid-speler Yan Diomandé van enthousiaste fans bij concert](https://www.ad.nl/voetbal/chaos-in-ivoorkust-politie-redt-real-madrid-speler-yan-diomande-van-enthousiaste-fans-bij-concert~a98089fb/)
+  > Real Madrid-speler Yan Diomandé heeft bange momenten gekend tijdens een concert in Abidjan in zijn geboorteland Ivoorkust. De 20-jarige...
+- [NOS-presenta­tri­ce Saïda Maggé schiet in de lach nadat collega haar make-up probeert bij te werken tijdens uitzending](https://www.ad.nl/show/nos-presentatrice-saida-magge-schiet-in-de-lach-nadat-collega-haar-make-up-probeert-bij-te-werken-tijdens-uitzending~a6f8e3f0/)
+  > Het NOS Journaal van 14.00 uur werd zondagmiddag kort verstoord. Presentatrice Saïda Maggé (39) zat midden in de uitzending toen er plots een collega...
+- [‘Je hept mn moeders fietstas gestolen’: hoe Eline als een detective met briefjes van haar dochtertje (7) een ‘rovershol’ opspoort](https://www.ad.nl/binnenland/je-hept-mn-moeders-fietstas-gestolen-hoe-eline-als-een-detective-met-briefjes-van-haar-dochtertje-7-een-rovershol-opspoort~a1200f392/)
+  > „Jullie mogen mij ‘special agent E’ noemen”, zegt Eline (38) lachend. Na de diefstal van een dure fietstas gaat zij zelf op onderzoek uit en maakt...
 
 ### Meest gelezen
 
@@ -47,16 +47,16 @@
 
 ### Laatste nieuws
 
-- [Geruzie tussen ziekenhuizen en zorgverzekeraars: het overstapseizoen volgt een vast ritueel](https://fd.nl/economie/1623722/geruzie-tussen-ziekenhuizen-en-zorgverzekeraars-het-overstapseizoen-volgt-een-vast-ritueel)
-  > Er zijn maar weinig Nederlanders die van zorgverzekering wisselen. Vorig jaar stapte maar 6,4% over. Dat kan dit jaar wel eens veranderen door grote...
-- [Eventjes pais en vree voor de Hagenezen bij het kerstdiner van het Leger des Heils](https://fd.nl/samenleving/1623094/eventjes-pais-en-vree-voor-de-hagenezen-bij-het-kerstdiner-van-het-leger-des-heils)
-  > Vrijwilligers in kerstoutfit leggen tijdens een groot diner de buurtbewoners in de watten. ‘Toen ik dakloos was, kwam ik hier vaak. En nu nog steeds.’
-- [Na de ramp keerden de pelikanen terug naar Oekraïne](https://fd.nl/samenleving/1620163/na-de-ramp-keerden-de-pelikanen-terug-naar-oekraine)
-  > De immense schade aan de natuur is een onderbelichte kant van de oorlog in Oekraïne. Tommy Wieringa vertelt het tragische verhaal van de door de...
-- [Luisterverhaal: Na de ramp keerden de pelikanen terug naar Oekraïne](https://fd.nl/samenleving/1623729/luisterverhaal-na-de-ramp-keerden-de-pelikanen-terug-naar-oekraine)
-  > Dit laatste luisterverhaal is er een van schrijver Tommy Wieringa, over de onderbelichte schade aan de Oekraïense natuur.
-- [OK-personeel stapt naar rechter vanwege kantoorverplichting](https://fd.nl/bedrijfsleven/1623732/ok-personeel-stapt-naar-rechter-vanwege-kantoorverplichting)
-  > Volgens de advocaat is de verplichting van Catom Group, het moederbedrijf van OK, zonder instemming van de ondernemingsraad genomen.
+- [Tata Steel verwacht meer afzet batterijstaal door groei aantal elektrische auto’s](https://fd.nl/bedrijfsleven/1623661/tata-steel-verwacht-meer-afzet-batterijstaal-door-groei-aantal-elektrische-autos)
+  > Tata Steel produceert speciaal staal voor batterijcellen. Door innovatie kiezen fabrikanten van elektrische auto’s steeds meer voor staal in plaats...
+- [Aedifica kiest voor zichtbaarheid in België](https://fd.nl/financiele-markten/1623424/aedifica-kiest-voor-zichtbaarheid-in-belgie)
+  > Het Belgische vastgoedfonds levert eind dit jaar zijn Amsterdamse notering in, waarmee die in Brussel overblijft. Daar is de liquiditeit en...
+- [Fusie- en overnamespecialist Marktlink opent kantoor in Lyon voor Frans mkb](https://fd.nl/bedrijfsleven/1623721/fusie-en-overnamespecialist-marktlink-opent-kantoor-in-lyon-voor-frans-mkb)
+  > Terwijl de financiële markten twijfelen over de Franse economie, opent de Nederlandse overnamespecialist een kantoor in Lyon. Volgens Marktlink...
+- [Chemiefabriek Empyro zat drie jaar in de mottenballen en wordt nu de basis voor een bioraffinaderij](https://fd.nl/bedrijfsleven/1623551/chemiefabriek-empyro-zat-drie-jaar-in-de-mottenballen-nu-wordt-het-de-basis-voor-een-bioraffinaderij)
+  > Start-up Aurora Renewable Carbon wil in Hengelo van houtige reststromen grondstoffen maken voor duurzaam isolatieschuim.
+- [China houdt uitkomst handelsonderzoek geheim](https://fd.nl/economie/1623673/china-houdt-uitkomst-handelsonderzoek-geheim)
+  > Dreiging van tegenmaatregelen na Amerikaanse Match Act blijft overeind
 
 ### Meest gelezen
 
