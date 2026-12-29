@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 29-12-2026 om 16:24*
+*Laatst bijgewerkt: 29-12-2026 om 22:37*
 
 ---
 
@@ -8,16 +8,17 @@
 
 ### Laatste nieuws
 
-- [800 kilo illegaal en zwaar vuurwerk in aanhanger Uithoorn](https://nos.nl/l/2645768)
-  > De politie heeft bijna 800 kilo illegaal vuurwerk van de zwaarste categorie aangetroffen op een bedrijventerrein in Uithoorn. Het grootste deel lag...
-- [Politie vermoedt opzet bij dodelijke explosie Leverkusen, man (56) verdacht](https://nos.nl/l/2645766)
-  > De Duitse politie onderzoekt of er sprake was van opzet bij de dodelijke explosie gisteren in Leverkusen. Een 56-jarige bewoner wordt verdacht van...
-- [Nijmegenaar (18) hoeft niet terug de cel in na zeer heftige woningoverval](https://nos.nl/l/2645765)
-  > Een 18-jarige Nijmegenaar is door de rechtbank Gelderland veroordeeld tot 270 dagen jeugddetentie, waarvan 219 dagen voorwaardelijk, voor een zeer...
-- [Ondanks controles bij de grens kopen Nederlanders vuurwerk in Duitsland](https://nos.nl/l/2645759)
-  > Terwijl in Nederland sinds 1 augustus dit jaar een vuurwerkverbod geldt, is de verkoop van vuurwerk in Duitsland afgelopen nacht om 00.00 uur...
-- [Cava wint bubbeltjesstrijd van champagne: 'Prijs is doorslaggevend'](https://nos.nl/l/2645756)
-  > Nederlanders kopen steeds meer mousserende wijnen. Vorig jaar importeerde Nederland in totaal 26 miljoen liter 'bubbeltjeswijnen', meldt het Centraal...
+- [Na drie ruimtewandelingen is koeling ruimtestation ISS hersteld](https://nos.nl/l/2645807)
+  > Met een ruimtewandeling van ruim zes uur hebben twee astronauten van het internationale ruimtestation ISS een belangrijk koelsysteem gerepareerd. Dat...
+- [Hacker breekt in bij Google en steelt softwarecode van twee AI-modellen](https://nos.nl/l/2645805)
+  > De softwarecode van twee onlangs door Google uitgebrachte AI-modellen is door een hacker gestolen. Dat maakt het Amerikaanse techbedrijf bekend.
+    ...
+- [Groninger wil bedrijf niet kwijt en verkoopt in Duitsland vuurwerk aan Nederlanders](https://nos.nl/l/2645803)
+  > Vuurwerkverkoper Martin West uit Groningen wilde zijn bedrijf na twintig jaar niet beëindigen vanwege de nieuwe regels in Nederland. Hij begon een...
+- [Aanloop naar eerste oud en nieuw met vuurwerkverbod: minder overlast, maar niet overal](https://nos.nl/l/2645801)
+  > Verschillende gemeenten tellen dit jaar aanzienlijk minder meldingen van vuurwerkoverlast. Of er echt minder wordt geknald in aanloop naar de...
+- [Beiroet probeert feestdagen te redden terwijl dagelijks leven door blokkades is platgelegd](https://nos.nl/l/2645799)
+  > Terwijl de kerstlichtjes volop branden en de feesten doorgaan, wordt het dagelijks leven in Libanon platgelegd. Wegen zijn geblokkeerd, autobanden in...
 
 ### Meest gelezen
 
@@ -27,16 +28,16 @@
 
 ### Laatste nieuws
 
-- [Liefdessprookje Timothy en Michaël uit B&B Vol liefde voorbij: ‘Afgelopen maanden ontzettend veel gebeurd’](https://www.ad.nl/show/liefdessprookje-timothy-en-michael-uit-benb-vol-liefde-voorbij-afgelopen-maanden-ontzettend-veel-gebeurd~a1b576bf/)
-  > Timothy en Michaël uit B&B Vol Liefde zijn uit elkaar. Online gingen er al enige tijd geruchten rond, maar Timothy bevestigt het nieuws nu. „Het...
-- [‘En toen... Toen voelde ik intense vreugde’: voor altijd een held op Curaçao na historische WK-goal](https://www.ad.nl/wk-voetbal/en-toen-toen-voelde-ik-intense-vreugde-voor-altijd-een-held-op-curacao-na-historische-wk-goal~afabd3b2/)
-  > Livano Comenencia staat voor altijd in de geschiedenisboeken als de maker van het eerste doelpunt ooit van Curaçao op een WK. De 22-jarige Brabander...
-- [Hoe André Hazes zijn leven omgooide: geen drank, geen drugs, geen Rachel en wél Noa](https://www.ad.nl/show/hoe-andre-hazes-zijn-leven-omgooide-geen-drank-geen-drugs-geen-rachel-en-wel-noa~ab141191/)
-  > Na een turbulent liefdesleven lijkt het er dan echt van te komen. André Hazes gaat trouwen met zijn grote liefde Noa Braaf. Hoe kwam de 32-jarige...
-- [Teambazen kiezen Max Verstappen opnieuw tot beste Formule 1-coureur](https://www.ad.nl/formule-1/teambazen-kiezen-max-verstappen-opnieuw-tot-beste-formule-1-coureur~a7defe27/)
-  > De wereldtitel ging dit jaar naar de 20-jarige Kimi Antonelli, maar de teambazen in de Formule 1 hebben Max Verstappen tot beste coureur van het...
-- [Topdiplomaat VN noemt Amerikaanse aanval op Cuba ‘gevaarlijke escalatie’](https://www.ad.nl/buitenland/topdiplomaat-vn-noemt-amerikaanse-aanval-op-cuba-gevaarlijke-escalatie~a060375e/)
-  > De Amerikaanse raketaanvallen op Cuba zijn een ‘gevaarlijke escalatie’ in een toch al gespannen periode tussen Washington en Havana. Dat zei...
+- [Cor Dekker pakt tweede set tegen Luke Littler, Cross eerste kwartfinalist na zege op Greaves](https://www.ad.nl/darts/cor-dekker-pakt-tweede-set-tegen-luke-littler-cross-eerste-kwartfinalist-na-zege-op-greaves~af117ca1/)
+  > Michael van Gerwen is de avond pijnlijk begonnen met een 4-2 nederlaag tegen Ryan Joyce. Daardoor is Jermaine Wattimena de enige Nederlander die de...
+- [Manchester City en Brighton laten punten liggen, Leeds United knap vierde na ruime zege](https://www.ad.nl/voetbal/manchester-city-en-brighton-laten-punten-liggen-leeds-united-knap-vierde-na-ruime-zege~a30ffe95/)
+  > Manchester City heeft twee punten laten liggen in de Premier League. De ploeg van Enzo Maresca bleef op bezoek bij middenmoter Everton op 0-0 steken.
+- [Michael van Gerwen zakt door het ijs en voegt zich óók in rijtje van Nederlandse decepties op WK darts](https://www.ad.nl/darts/michael-van-gerwen-zakt-door-het-ijs-en-voegt-zich-ook-in-rijtje-van-nederlandse-decepties-op-wk-darts~a13a3526/)
+  > Het WK darts is voor (bijna) alle Nederlanders uitgelopen op een totale deceptie. Dartsverslaggever Tim Hartman zag van dichtbij hoe Michael van...
+- [Betalen voor de wc langs de snelweg? ‘Dat is eigenlijk bizar’](https://www.ad.nl/auto/betalen-voor-de-wc-langs-de-snelweg-dat-is-eigenlijk-bizar~ad022086/)
+  > Het is ‘eigenlijk bizar’ dat je langs de snelweg moet betalen voor de wc, nadat je bij datzelfde tankstation misschien wel voor 150 euro hebt...
+- [Banken zitten in ‘het oog van de orkaan’, zeggen deze economen: ‘Leg niet al je eieren in één mandje’](https://www.ad.nl/economie/banken-zitten-in-het-oog-van-de-orkaan-zeggen-deze-economen-leg-niet-al-je-eieren-in-een-mandje~aed1a7e3/)
+  > Vijf Nederlandse banken gaan op dezelfde dag offline door een zwakte in de beveiliging. Is dit een voorbode voor meer cyberellende in onze financiële...
 
 ### Meest gelezen
 
@@ -46,16 +47,16 @@
 
 ### Laatste nieuws
 
-- [Ericsson-topman: Europese telecomsector moet consolideren om te concurreren met Starlink](https://fd.nl/bedrijfsleven/1623931/ericsson-topman-europese-telecomsector-moet-consolideren-om-te-concurreren-met-starlink)
-  > Volgens de ceo hebben Europese telecombedrijven te weinig schaal om te investeren in nieuwe technologieën zoals 6G.
-- [Swinkels start Cubaanse brouwerij weer op](https://fd.nl/bedrijfsleven/1623929/swinkels-start-zijn-cubaanse-brouwerij-weer-op)
-  > Nederlandse bedrijven die nog zakendoen op het eiland, hebben maar beperkt last van de onrust op Cuba.
-- [Vrachtwagens op waterstof de toekomst? Bij Vos uit Deventer rijden ze er al mee](https://fd.nl/bedrijfsleven/1623129/vrachtwagens-op-waterstof-de-toekomst-bij-vos-uit-deventer-rijden-ze-er-al-mee)
-  > Transportbedrijf Vos Transport Group sorteert voor op de energietransitie met elektrische vrachtwagens en wagens op waterstof.
-- [Een klapsigaar voor cybercriminelen](https://fd.nl/financiele-markten/1623920/een-klapsigaar-voor-cybercriminelen)
-  > Cybersecuritybedrijven die AI inzetten, zijn gewild bij investeerders. Dit jaar ontstonden al meerdere unicorns, bedrijven met een waarde van meer...
-- [Turkse droogte werkt door in de Europese schappen: ‘Europa kan niet zomaar van groenteleverancier wisselen’](https://fd.nl/bedrijfsleven/1623808/turkse-droogte-werkt-door-in-de-europese-schappen-europa-kan-niet-zomaar-van-groenteleverancier-wisselen)
-  > Het veranderende klimaat raakt de Turkse land- en tuinbouw hard. De gevolgen zullen in afzetmarkt Europa voelbaarder worden, waarschuwen experts.
+- [Wall Street sluit in het rood, chipbedrijven leveren in](https://fd.nl/financiele-markten/1623989/wall-street-sluit-in-het-rood-chipbedrijven-leveren-in)
+  > De Amerikaanse aanval op Cuba lijkt tot dusver niet heel veel effect op de beurzen te hebben.
+- [Wapenfabrikant Destinus niet strafrechtelijk vervolgd](https://fd.nl/samenleving/1623858/wapenfabrikant-destinus-niet-strafrechtelijk-vervolgd)
+  > Het Openbaar Ministerie komt nu tot de conclusie dat er ‘onvoldoende concrete feiten en omstandigheden’ zijn om te komen tot een verdenking van...
+- [Tesla onder vuur van toezichthouder vanwege falende deurgrepen](https://fd.nl/tech-en-innovatie/1623857/tesla-onder-vuur-van-toezichthouder-vanwege-falende-deurgrepen)
+  > De Amerikaanse toezichthouder voor het wegverkeer onderzoekt of defecte elektrische deurgrepen van Tesla hebben bijgedragen aan gewonden en doden bij...
+- [Op Trump rust een zware bewijslast](https://fd.nl/opinie/1623934/op-trump-rust-een-zware-bewijslast)
+  > De Amerikaanse regering moet met duidelijke bewijzen komen om de aanval op Cuba te rechtvaardigen. Het is twijfelachtig of het ingrijpen tot een...
+- [Broncode Google’s Gemini uitgelekt naar hackers](https://fd.nl/tech-en-innovatie/1623937/broncode-googles-gemini-uitgelekt-naar-hackers)
+  > De hack via gestolen inloggegevens trof de testomgeving van Gemini. Daarbij is gevoelige broncode buitgemaakt.
 
 ### Meest gelezen
 
