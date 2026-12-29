@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 29-12-2026 om 00:32*
+*Laatst bijgewerkt: 29-12-2026 om 07:57*
 
 ---
 
@@ -8,16 +8,16 @@
 
 ### Laatste nieuws
 
-- [Klanten kunnen niet bij spaarrekening Ayvens Bank vanwege 'verhoogde cyberactiviteit'](https://nos.nl/l/2645693)
-  > Klanten van Ayvens Bank kunnen op dit moment niet inloggen. Volgens het bedrijf is er "verhoogde cyberactiviteit vastgesteld" en is uit voorzorg...
+- [Wekdienst 29/12: Demonstratie na aanval Cuba • Zitting moord terras Amsterdam-Noord](https://nos.nl/l/2645697)
+  > Goedemorgen! In Amsterdam wordt gedemonstreerd tegen de Amerikaanse aanval op Cuba van gisteren en de 37-jarige verdachte Amin D. moet voor de...
+- [Zoektocht naar vermisten na instorten woningcomplex Leverkusen gaat door](https://nos.nl/l/2645695)
+  > De zoektocht naar overlevenden onder het puin van een ingestort appartementencomplex in Leverkusen gaat door. Nog zes mensen worden vermist, meldt de...
+- [Nederlandse radiozender met AI-stemmen stopt na half jaar](https://nos.nl/l/2645694)
+  > TalkRadio, een online radiostation dat 24 uur per dag het nieuws brengt met Nederlandstalige AI-stemmen, stopt vanaf begin volgend jaar met...
+- [Drie banken kampen met problemen, 'verhoogde cyberactiviteit' bij Ayvens](https://nos.nl/l/2645693)
+  > Bij drie Nederlandse banken zijn afgelopen dag problemen ontstaan. Klanten van Ayvens Bank kunnen op dit moment niet inloggen. Volgens het bedrijf is...
 - [100 vallende sterren per uur te zien aan het begin van het nieuwe jaar](https://nos.nl/l/2645691)
   > Wie komende maandagochtend vroeg omhoogkijkt, kan weleens een bijzondere gebeurtenis waarnemen. Dan zijn er met een beetje geluk 100 vallende sterren...
-- [Waterlekkage en stroomuitval in Rotterdamse gevangenis De Schie](https://nos.nl/l/2645686)
-  > Gevangenis De Schie in Rotterdam kampte gisteravond met een waterlekkage en stroomuitval. Hulpdiensten waren opgeroepen en bekeken samen welke...
-- [Uitbetalen uitkeringen niet mogelijk door beveiligingsincident bij BNG Bank](https://nos.nl/l/2645685)
-  > Door een beveiligingsincident bij BNG Bank kunnen gemeenten die klant zijn geen uitkeringen of leefgeld uitbetalen. Volgens de Vereniging van...
-- [Drie mannen verdacht van poging tot moord op man die met steekwonden woning binnenreed](https://nos.nl/l/2645684)
-  > De drie mannen die gisteravond zijn aangehouden na de dood van een 39-jarige man uit Rotterdam, worden verdacht van poging tot moord of doodslag. Dat...
 
 ### Meest gelezen
 
@@ -27,16 +27,16 @@
 
 ### Laatste nieuws
 
-- [Harry Potter-serie breekt wereldwijd kijkcijferrecord op HBO Max](https://www.ad.nl/show/harry-potter-serie-breekt-wereldwijd-kijkcijferrecord-op-hbo-max~a344e81d/)
-  > De onlangs verschenen Harry Potter-serie heeft nu al een kijkcijferrecord gevestigd op HBO Max. Dat heeft de streamingdienst maandag bekendgemaakt....
-- [Ayvens Bank heeft inloggen uitgezet om veiligheidsredenen](https://www.ad.nl/economie/ayvens-bank-heeft-inloggen-uitgezet-om-veiligheidsredenen~a9243fc0/)
-  > Dat klanten van Ayvens Bank niet kunnen inloggen, komt doordat de bank dat uit voorzorg onmogelijk heeft gemaakt om te ‘voorkomen dat onbevoegden...
-- [Raymond van Barneveld en Michael van Gerwen dinsdag in actie, Wattimena in achtste finales tegen Humphries](https://www.ad.nl/darts/raymond-van-barneveld-en-michael-van-gerwen-dinsdag-in-actie-wattimena-in-achtste-finales-tegen-humphries~a67d3fee/)
-  > Het WK darts is in volle gang en op zondag 3 januari weten we wie zich de wereldkampioen van 2027 mag noemen. Pakt Luke Littler (19) zijn derde...
-- [We betaalden dit jaar voor 9 miljard aan Tikkies, steeds vaker voor ‘Stelz, hyrox en keramiek’](https://www.ad.nl/economie/we-betaalden-dit-jaar-voor-9-miljard-aan-tikkies-steeds-vaker-voor-stelz-hyrox-en-keramiek~a3d6e6fa/)
-  > Betaaldienst Tikkie heeft een recordjaar achter de rug. Dit jaar werd voor ruim 9 miljard euro afgetikt, tegenover 8,5 miljard vorig jaar. De 173...
-- [Einde WK voor Gian van Veen, die het helemaal weggeeft tegen Daryl Gurney](https://www.ad.nl/darts/einde-wk-voor-gian-van-veen-die-het-helemaal-weggeeft-tegen-daryl-gurney~a04e0534e/)
-  > Gian van Veen ligt uit het WK darts in Londen. De verliezend finalist van vorig jaar gaf mede door een ongekend aantal van 28 (!) gemiste dubbels een...
+- [Finland koopt voor 80 miljoen euro droneradarsysteem bij Nederlands bedrijf na Russische raket in luchtruim](https://www.ad.nl/buitenland/finland-koopt-voor-80-miljoen-euro-droneradarsysteem-bij-nederlands-bedrijf-na-russische-raket-in-luchtruim~a1860d6a/)
+  > Finland schaft voor ongeveer 80 miljoen euro een radarsysteem tegen drones aan bij de Nederlandse leverancier Robin Radar, aldus de Finse minister...
+- [‘Ik heb 7 jaar lang geen menstruatie gehad’: Fem van Empel openhartig waarom ze een jaar lang stopte](https://www.ad.nl/wielrennen/ik-heb-7-jaar-lang-geen-menstruatie-gehad-fem-van-empel-openhartig-waarom-ze-een-jaar-lang-stopte~ab320de2/)
+  > Nét geen jaar bleef Fem van Empel (24) weg uit het veldrijden, nadat ze vorig jaar als regerend wereldkampioene aan de noodrem had getrokken. Er werd...
+- [LIVE Cyberproblemen banken | Inlogproblemen bij drie Nederlandse banken, uitkeringen van gemeenten vertraagd](https://www.ad.nl/binnenland/live-cyberproblemen-banken-inlogproblemen-bij-drie-nederlandse-banken-uitkeringen-van-gemeenten-vertraagd~ad49bec9/)
+  > Meerdere Nederlandse banken hebben digitale problemen. Ayvens Bank is inloggen uit voorzorg onmogelijk gemaakt om veiligheidsredenen en BNG Bank...
+- [Dochter van Clint Eastwood brengt ode aan haar vader: ‘Hij gaf het goede voorbeeld’](https://www.ad.nl/show/dochter-van-clint-eastwood-brengt-ode-aan-haar-vader-hij-gaf-het-goede-voorbeeld~ac31f579/)
+  > De onlangs overleden acteur en regisseur Clint Eastwood gaf volgens zijn dochter Francesca het goede voorbeeld. Ze omschrijft haar vader ‘met een...
+- [VN-Veiligheidsraad komt dinsdagmiddag in spoedzitting bijeen na Amerikaanse aanvallen op Cuba](https://www.ad.nl/buitenland/vn-veiligheidsraad-komt-dinsdagmiddag-in-spoedzitting-bijeen-na-amerikaanse-aanvallen-op-cuba~abeebfb3/)
+  > De VN-Veiligheidsraad komt dinsdag om 16.00 uur Nederlandse tijd in spoedzitting bijeen na de Amerikaanse aanvallen op Cuba. De bijeenkomst werd...
 
 ### Meest gelezen
 
@@ -46,16 +46,16 @@
 
 ### Laatste nieuws
 
-- [De wereld draait door](https://fd.nl/opinie/1623679/de-wereld-draait-door)
-  > Of ze in het Witte Huis het globalisme nou dood wensen of niet, de globalisering gaat gewoon door, schrijft FD-columnist Anna Dijkman.
-- [Radicaal-rechtse leider zonder twijfel staat voor een machtsdilemma](https://fd.nl/politiek/1623610/radicaal-rechtse-leider-zonder-twijfel-staat-voor-een-machtsdilemma)
-  > Vier weken na de Spaanse verkiezingen onderhandelen de conservatieve PP en het nationalistisch-rechtse Vox over een nieuwe regering. Wat de rol  van...
-- [Drijvende wijken op het water: de oplossing voor het woningtekort?](https://fd.nl/tech-en-innovatie/1623552/drijvende-wijken-op-het-water-de-oplossing-voor-het-woningtekort)
-  > Appartementencomplexen, rijtjeshuizen of hele steden die drijven op het water. Wat wetenschappers en bouwers betreft is dat op termijn geen...
-- [Kanonnen of boter: de valse keuze tussen defensie en sociale zekerheid](https://fd.nl/opinie/1620030/kanonnen-of-boter-de-valse-keuze-tussen-defensie-en-sociale-zekerheid)
-  > Het FD publiceert de drie beste inzendingen van de Europa Essaywedstrijd. Vandaag: Mattia Palmisano, die met hybride eenheden de Europese defensie én...
-- [Personalia dinsdag 29 december](https://fd.nl/bedrijfsleven/1623763/personalia-dinsdag-29-december)
-  > Nieuwe baan? Mail personalia@fd.nl, met een foto in hoge resolutie en een functieomschrijving in het Nederlands.
+- [Mars tegen Amerikaanse aanval in Havana, vreugde in Miami](https://fd.nl/politiek/1623835/mars-tegen-amerikaanse-aanval-in-havana-vreugde-in-miami)
+  > De Cubaanse president Miguel Díaz-Canel riep de Cubaanse bevolking op zich voor te bereiden om te vechten in het geval van een Amerikaanse invasie.
+- [Live: Een vers beursrecord ligt, ondanks geopolitieke spanningen, op schootsafstand](https://fd.nl/financiele-markten/1623882/live-een-vers-beursrecord-ligt-ondanks-geopolitieke-spanningen-op-schootsafstand)
+  > Ondanks de recente geopolitieke gebeurtenissen stijgen de aandelenkoersen op dinsdag verder. Mogelijk dat de ultimo van 2026 eindigt op een...
+- [Fabrieken stil, leveranciers ontevreden, aandeel gekelderd: het bedrijf achter Opel en Fiat verzuipt](https://fd.nl/bedrijfsleven/1623877/fabrieken-stil-leveranciers-ontevreden-aandeel-gekelderd-het-bedrijf-achter-opel-en-fiat-verzuipt)
+  > Autoconglomeraat Stellantis verkeert in absolute crisismodus. Van de glorie van zijn ooit zo grote merken is weinig over.
+- [Vormt kernenergie een noodzakelijk onderdeel van een duurzame toekomst?](https://fd.nl/samenleving/1623762/vormt-kernenergie-een-noodzakelijk-onderdeel-van-een-duurzame-toekomst)
+  > Kernenergie is bewezen schoon en veilig, stelt nucleair fysicus Titus Tielens. De kosten zijn hoog en het afvalprobleem blijft, werpt...
+- [Trumps ambassadeur in Nederland: ‘Ik ben de American dream’](https://fd.nl/bedrijfsleven/1621977/trumps-ambassadeur-joe-popolo-ik-ben-de-american-dream)
+  > Joe Popolo, Trumps man in Den Haag, zit een jaar op zijn post. ‘Ik kan u vertellen: financieel gezien is het geen verstandige beslissing om...
 
 ### Meest gelezen
 
