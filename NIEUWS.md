@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 29-12-2026 om 07:57*
+*Laatst bijgewerkt: 29-12-2026 om 16:24*
 
 ---
 
@@ -8,16 +8,16 @@
 
 ### Laatste nieuws
 
-- [Wekdienst 29/12: Demonstratie na aanval Cuba • Zitting moord terras Amsterdam-Noord](https://nos.nl/l/2645697)
-  > Goedemorgen! In Amsterdam wordt gedemonstreerd tegen de Amerikaanse aanval op Cuba van gisteren en de 37-jarige verdachte Amin D. moet voor de...
-- [Zoektocht naar vermisten na instorten woningcomplex Leverkusen gaat door](https://nos.nl/l/2645695)
-  > De zoektocht naar overlevenden onder het puin van een ingestort appartementencomplex in Leverkusen gaat door. Nog zes mensen worden vermist, meldt de...
-- [Nederlandse radiozender met AI-stemmen stopt na half jaar](https://nos.nl/l/2645694)
-  > TalkRadio, een online radiostation dat 24 uur per dag het nieuws brengt met Nederlandstalige AI-stemmen, stopt vanaf begin volgend jaar met...
-- [Drie banken kampen met problemen, 'verhoogde cyberactiviteit' bij Ayvens](https://nos.nl/l/2645693)
-  > Bij drie Nederlandse banken zijn afgelopen dag problemen ontstaan. Klanten van Ayvens Bank kunnen op dit moment niet inloggen. Volgens het bedrijf is...
-- [100 vallende sterren per uur te zien aan het begin van het nieuwe jaar](https://nos.nl/l/2645691)
-  > Wie komende maandagochtend vroeg omhoogkijkt, kan weleens een bijzondere gebeurtenis waarnemen. Dan zijn er met een beetje geluk 100 vallende sterren...
+- [800 kilo illegaal en zwaar vuurwerk in aanhanger Uithoorn](https://nos.nl/l/2645768)
+  > De politie heeft bijna 800 kilo illegaal vuurwerk van de zwaarste categorie aangetroffen op een bedrijventerrein in Uithoorn. Het grootste deel lag...
+- [Politie vermoedt opzet bij dodelijke explosie Leverkusen, man (56) verdacht](https://nos.nl/l/2645766)
+  > De Duitse politie onderzoekt of er sprake was van opzet bij de dodelijke explosie gisteren in Leverkusen. Een 56-jarige bewoner wordt verdacht van...
+- [Nijmegenaar (18) hoeft niet terug de cel in na zeer heftige woningoverval](https://nos.nl/l/2645765)
+  > Een 18-jarige Nijmegenaar is door de rechtbank Gelderland veroordeeld tot 270 dagen jeugddetentie, waarvan 219 dagen voorwaardelijk, voor een zeer...
+- [Ondanks controles bij de grens kopen Nederlanders vuurwerk in Duitsland](https://nos.nl/l/2645759)
+  > Terwijl in Nederland sinds 1 augustus dit jaar een vuurwerkverbod geldt, is de verkoop van vuurwerk in Duitsland afgelopen nacht om 00.00 uur...
+- [Cava wint bubbeltjesstrijd van champagne: 'Prijs is doorslaggevend'](https://nos.nl/l/2645756)
+  > Nederlanders kopen steeds meer mousserende wijnen. Vorig jaar importeerde Nederland in totaal 26 miljoen liter 'bubbeltjeswijnen', meldt het Centraal...
 
 ### Meest gelezen
 
@@ -27,16 +27,16 @@
 
 ### Laatste nieuws
 
-- [Finland koopt voor 80 miljoen euro droneradarsysteem bij Nederlands bedrijf na Russische raket in luchtruim](https://www.ad.nl/buitenland/finland-koopt-voor-80-miljoen-euro-droneradarsysteem-bij-nederlands-bedrijf-na-russische-raket-in-luchtruim~a1860d6a/)
-  > Finland schaft voor ongeveer 80 miljoen euro een radarsysteem tegen drones aan bij de Nederlandse leverancier Robin Radar, aldus de Finse minister...
-- [‘Ik heb 7 jaar lang geen menstruatie gehad’: Fem van Empel openhartig waarom ze een jaar lang stopte](https://www.ad.nl/wielrennen/ik-heb-7-jaar-lang-geen-menstruatie-gehad-fem-van-empel-openhartig-waarom-ze-een-jaar-lang-stopte~ab320de2/)
-  > Nét geen jaar bleef Fem van Empel (24) weg uit het veldrijden, nadat ze vorig jaar als regerend wereldkampioene aan de noodrem had getrokken. Er werd...
-- [LIVE Cyberproblemen banken | Inlogproblemen bij drie Nederlandse banken, uitkeringen van gemeenten vertraagd](https://www.ad.nl/binnenland/live-cyberproblemen-banken-inlogproblemen-bij-drie-nederlandse-banken-uitkeringen-van-gemeenten-vertraagd~ad49bec9/)
-  > Meerdere Nederlandse banken hebben digitale problemen. Ayvens Bank is inloggen uit voorzorg onmogelijk gemaakt om veiligheidsredenen en BNG Bank...
-- [Dochter van Clint Eastwood brengt ode aan haar vader: ‘Hij gaf het goede voorbeeld’](https://www.ad.nl/show/dochter-van-clint-eastwood-brengt-ode-aan-haar-vader-hij-gaf-het-goede-voorbeeld~ac31f579/)
-  > De onlangs overleden acteur en regisseur Clint Eastwood gaf volgens zijn dochter Francesca het goede voorbeeld. Ze omschrijft haar vader ‘met een...
-- [VN-Veiligheidsraad komt dinsdagmiddag in spoedzitting bijeen na Amerikaanse aanvallen op Cuba](https://www.ad.nl/buitenland/vn-veiligheidsraad-komt-dinsdagmiddag-in-spoedzitting-bijeen-na-amerikaanse-aanvallen-op-cuba~abeebfb3/)
-  > De VN-Veiligheidsraad komt dinsdag om 16.00 uur Nederlandse tijd in spoedzitting bijeen na de Amerikaanse aanvallen op Cuba. De bijeenkomst werd...
+- [Liefdessprookje Timothy en Michaël uit B&B Vol liefde voorbij: ‘Afgelopen maanden ontzettend veel gebeurd’](https://www.ad.nl/show/liefdessprookje-timothy-en-michael-uit-benb-vol-liefde-voorbij-afgelopen-maanden-ontzettend-veel-gebeurd~a1b576bf/)
+  > Timothy en Michaël uit B&B Vol Liefde zijn uit elkaar. Online gingen er al enige tijd geruchten rond, maar Timothy bevestigt het nieuws nu. „Het...
+- [‘En toen... Toen voelde ik intense vreugde’: voor altijd een held op Curaçao na historische WK-goal](https://www.ad.nl/wk-voetbal/en-toen-toen-voelde-ik-intense-vreugde-voor-altijd-een-held-op-curacao-na-historische-wk-goal~afabd3b2/)
+  > Livano Comenencia staat voor altijd in de geschiedenisboeken als de maker van het eerste doelpunt ooit van Curaçao op een WK. De 22-jarige Brabander...
+- [Hoe André Hazes zijn leven omgooide: geen drank, geen drugs, geen Rachel en wél Noa](https://www.ad.nl/show/hoe-andre-hazes-zijn-leven-omgooide-geen-drank-geen-drugs-geen-rachel-en-wel-noa~ab141191/)
+  > Na een turbulent liefdesleven lijkt het er dan echt van te komen. André Hazes gaat trouwen met zijn grote liefde Noa Braaf. Hoe kwam de 32-jarige...
+- [Teambazen kiezen Max Verstappen opnieuw tot beste Formule 1-coureur](https://www.ad.nl/formule-1/teambazen-kiezen-max-verstappen-opnieuw-tot-beste-formule-1-coureur~a7defe27/)
+  > De wereldtitel ging dit jaar naar de 20-jarige Kimi Antonelli, maar de teambazen in de Formule 1 hebben Max Verstappen tot beste coureur van het...
+- [Topdiplomaat VN noemt Amerikaanse aanval op Cuba ‘gevaarlijke escalatie’](https://www.ad.nl/buitenland/topdiplomaat-vn-noemt-amerikaanse-aanval-op-cuba-gevaarlijke-escalatie~a060375e/)
+  > De Amerikaanse raketaanvallen op Cuba zijn een ‘gevaarlijke escalatie’ in een toch al gespannen periode tussen Washington en Havana. Dat zei...
 
 ### Meest gelezen
 
@@ -46,16 +46,16 @@
 
 ### Laatste nieuws
 
-- [Mars tegen Amerikaanse aanval in Havana, vreugde in Miami](https://fd.nl/politiek/1623835/mars-tegen-amerikaanse-aanval-in-havana-vreugde-in-miami)
-  > De Cubaanse president Miguel Díaz-Canel riep de Cubaanse bevolking op zich voor te bereiden om te vechten in het geval van een Amerikaanse invasie.
-- [Live: Een vers beursrecord ligt, ondanks geopolitieke spanningen, op schootsafstand](https://fd.nl/financiele-markten/1623882/live-een-vers-beursrecord-ligt-ondanks-geopolitieke-spanningen-op-schootsafstand)
-  > Ondanks de recente geopolitieke gebeurtenissen stijgen de aandelenkoersen op dinsdag verder. Mogelijk dat de ultimo van 2026 eindigt op een...
-- [Fabrieken stil, leveranciers ontevreden, aandeel gekelderd: het bedrijf achter Opel en Fiat verzuipt](https://fd.nl/bedrijfsleven/1623877/fabrieken-stil-leveranciers-ontevreden-aandeel-gekelderd-het-bedrijf-achter-opel-en-fiat-verzuipt)
-  > Autoconglomeraat Stellantis verkeert in absolute crisismodus. Van de glorie van zijn ooit zo grote merken is weinig over.
-- [Vormt kernenergie een noodzakelijk onderdeel van een duurzame toekomst?](https://fd.nl/samenleving/1623762/vormt-kernenergie-een-noodzakelijk-onderdeel-van-een-duurzame-toekomst)
-  > Kernenergie is bewezen schoon en veilig, stelt nucleair fysicus Titus Tielens. De kosten zijn hoog en het afvalprobleem blijft, werpt...
-- [Trumps ambassadeur in Nederland: ‘Ik ben de American dream’](https://fd.nl/bedrijfsleven/1621977/trumps-ambassadeur-joe-popolo-ik-ben-de-american-dream)
-  > Joe Popolo, Trumps man in Den Haag, zit een jaar op zijn post. ‘Ik kan u vertellen: financieel gezien is het geen verstandige beslissing om...
+- [Ericsson-topman: Europese telecomsector moet consolideren om te concurreren met Starlink](https://fd.nl/bedrijfsleven/1623931/ericsson-topman-europese-telecomsector-moet-consolideren-om-te-concurreren-met-starlink)
+  > Volgens de ceo hebben Europese telecombedrijven te weinig schaal om te investeren in nieuwe technologieën zoals 6G.
+- [Swinkels start Cubaanse brouwerij weer op](https://fd.nl/bedrijfsleven/1623929/swinkels-start-zijn-cubaanse-brouwerij-weer-op)
+  > Nederlandse bedrijven die nog zakendoen op het eiland, hebben maar beperkt last van de onrust op Cuba.
+- [Vrachtwagens op waterstof de toekomst? Bij Vos uit Deventer rijden ze er al mee](https://fd.nl/bedrijfsleven/1623129/vrachtwagens-op-waterstof-de-toekomst-bij-vos-uit-deventer-rijden-ze-er-al-mee)
+  > Transportbedrijf Vos Transport Group sorteert voor op de energietransitie met elektrische vrachtwagens en wagens op waterstof.
+- [Een klapsigaar voor cybercriminelen](https://fd.nl/financiele-markten/1623920/een-klapsigaar-voor-cybercriminelen)
+  > Cybersecuritybedrijven die AI inzetten, zijn gewild bij investeerders. Dit jaar ontstonden al meerdere unicorns, bedrijven met een waarde van meer...
+- [Turkse droogte werkt door in de Europese schappen: ‘Europa kan niet zomaar van groenteleverancier wisselen’](https://fd.nl/bedrijfsleven/1623808/turkse-droogte-werkt-door-in-de-europese-schappen-europa-kan-niet-zomaar-van-groenteleverancier-wisselen)
+  > Het veranderende klimaat raakt de Turkse land- en tuinbouw hard. De gevolgen zullen in afzetmarkt Europa voelbaarder worden, waarschuwen experts.
 
 ### Meest gelezen
 
