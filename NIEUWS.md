@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 30-12-2026 om 11:38*
+*Laatst bijgewerkt: 30-12-2026 om 19:13*
 
 ---
 
@@ -8,16 +8,16 @@
 
 ### Laatste nieuws
 
-- [Justitie in Emiraten klaagt copiloot Flydubai aan voor kaping en terreur](https://nos.nl/l/2645866)
-  > De copiloot die eind september een vliegtuig van Flydubai van Dubai naar Tel Aviv wilde laten neerstorten, is aangeklaagd voor vliegtuigkaping,...
-- [Tiener aangehouden voor reeks fatbike-aanrandingen in Haarlem](https://nos.nl/l/2645860)
-  > De politie heeft een 17-jarige jongen aangehouden op verdenking van een reeks aanrandingen in Haarlem. Een aantal vrouwen werd daar de afgelopen...
-- [Uitstel voor grootschalige CO2-opslag onder de Noordzee](https://nos.nl/l/2645856)
-  > Het op grote schaal opslaan van CO2 onder de Noordzee loopt verdere vertraging op. De Raad van State draagt het kabinet op om een aantal "gebreken"...
-- [Doelman Braziliaanse club Santos vermist na bootongeluk, zoontje omgekomen](https://nos.nl/l/2645855)
-  > Bij een ongeval met een speedboot in Brazilië zijn gisteravond zeker drie mensen om het leven gekomen. Onder de slachtoffers zijn de moeder en het 11...
-- [Dertig jaar na 'Spraakwater': hoe een nummer de Nederlandse hiphop voorgoed veranderde](https://nos.nl/l/2645854)
-  > Kees de Koning (55) herinnert het zich nog goed, het moment dat hij het nummer Spraakwater van Extince voor het eerst hoorde. Het was in de laatste...
+- [Moederbedrijf Snapchat schikt voor honderden miljoenen en past app aan voor minderjarigen](https://nos.nl/l/2645912)
+  > Techbedrijf Snap, bekend van het socialemediaplatform Snapchat, heeft een schikking getroffen met bijna veertig Amerikaanse staten die het bedrijf...
+- [3 jaar cel voor azc-bewoners die beveiliger neerstaken in Blaricum](https://nos.nl/l/2645911)
+  > De rechtbank Midden-Nederland heeft twee voormalig bewoners van een asielzoekerscentrum in Blaricum veroordeeld tot 3 jaar cel voor poging tot...
+- [Duitsland verdenkt twee Letten van voorbereiden aanslag op defensiebedrijf](https://nos.nl/l/2645907)
+  > Het Openbaar Ministerie (OM) in Duitsland verdenkt twee Letten van het voorbereiden van een aanslag op een defensiebedrijf in opdracht van Rusland....
+- [Ierse activist Philomena Lee (93), die halve eeuw naar haar zoon zocht, overleden](https://nos.nl/l/2645902)
+  > Op 93-jarige leeftijd is de Ierse activist Philomena Lee overleden. Ze werd bekend door haar jarenlange, vergeefse zoektocht naar de zoon die ze...
+- ['Klanten uitmelken als koeien', CEO moederbedrijf Gucci zegt sorry om uitspraken](https://nos.nl/l/2645901)
+  > De topman van het Franse luxeconcern Kering, moederbedrijf van Gucci, heeft zijn excuses aangeboden voor uitspraken over de klanten van het modemerk....
 
 ### Meest gelezen
 
@@ -27,16 +27,16 @@
 
 ### Laatste nieuws
 
-- [LIVE Cyberproblemen banken | NIBC en Ayvens Bank opnieuw plat door verhoogde cyberactiviteit, BNG verwacht ook woensdag geen herstel](https://www.ad.nl/binnenland/live-cyberproblemen-banken-nibc-en-ayvens-bank-opnieuw-plat-door-verhoogde-cyberactiviteit-bng-verwacht-ook-woensdag-geen-herstel~ad49bec9/)
-  > Bij NIBC Bank kunnen klanten woensdag weer tijdelijk niet bij hun spaarrekening. Vanwege aanhoudende cyberactiviteit heeft de bank besloten zijn...
-- [Arsenal geïnteresseerd in Nusa, Paris FC wil PSV aftroeven in strijd om krabbel De Bruyne](https://www.ad.nl/voetbal/arsenal-geinteresseerd-in-nusa-paris-fc-wil-psv-aftroeven-in-strijd-om-krabbel-de-bruyne~abfbf81f/)
-  > De transfermarkt gaat op 4 januari weer open, maar geruchten zijn er al genoeg. Volg al het transfernieuws hier.
-- [Verdachte (56) van explosie in Leverkusen ligt in kritieke toestand en kan niet worden verhoord](https://www.ad.nl/buitenland/verdachte-56-van-explosie-in-leverkusen-ligt-in-kritieke-toestand-en-kan-niet-worden-verhoord~a11261da/)
-  > Autoriteiten in het westen van Duitsland hebben een verdachte die in kritieke toestand verkeert niet kunnen verhoren na een explosie die maandag...
-- [Bijna 30 jaar geleden was de laatste: wat zijn jouw herinneringen aan de Elfstedentocht van 1997?](https://www.ad.nl/schaatsen/bijna-30-jaar-geleden-was-de-laatste-wat-zijn-jouw-herinneringen-aan-de-elfstedentocht-van-1997~a4f9e819/)
-  > Het is bijna 30 jaar geleden dat de Elfstedentocht voor het laatst werd georganiseerd. Wat weet jij nog van die winterdag in 1997? We zijn benieuwd...
-- [Na omstreden opmerking Maarten van Rossem: OM buigt zich over aangifte FvD](https://www.ad.nl/binnenland/na-omstreden-opmerking-maarten-van-rossem-om-buigt-zich-over-aangifte-fvd~ae13a490/)
-  > Forum voor Democratie heeft woensdag namens Thierry Baudet aangifte gedaan tegen historicus Maarten van Rossem wegens bedreiging en opruiing....
+- [Engelse velden kleuren oranje op drukke speelavond](https://www.ad.nl/voetbal/engelse-velden-kleuren-oranje-op-drukke-speelavond~add1f7cf/)
+  > Zeven wedstrijden in de Premier League vanavond. Onder meer Arsenal, Liverpool en Manchester United komen in actie. Volg alle tussenstanden en...
+- [Brand soleert naar zege in modderig Diegem, Pieterse en Van Alphen maken Nederlands podium compleet](https://www.ad.nl/wielrennen/brand-soleert-naar-zege-in-modderig-diegem-pieterse-en-van-alphen-maken-nederlands-podium-compleet~af8359fe/)
+  > Lucinda Brand heeft de veldrit in Diegem uit de Superprestige op haar naam geschreven. De regerend wereldkampioene kwam na vijf ronden solo aan. Puck...
+- [Erling Haaland herkent zich in Nederlandse internetsensatie: ‘Ik na Kerst’](https://www.ad.nl/voetbal/erling-haaland-herkent-zich-in-nederlandse-internetsensatie-ik-na-kerst~aefd06e3/)
+  > Erling Haaland heeft zijn humorvolle kant weer eens laten zien. Op een filmpje van de Nederlandse amateurvoetballer Matthijs van Leeuwen reageerde...
+- [Vrijgezelle Anja was altijd een afwachtend type, tot plots een man op haar verliefd werd](https://www.ad.nl/binnenland/vrijgezelle-anja-was-altijd-een-afwachtend-type-tot-plots-een-man-op-haar-verliefd-werd~a0041bbe/)
+  > Je bent al veertig jaar vrijgezel en dan opeens is er die leuke man. Het overkwam Anja Zwart (‘over de 70’). Ze hield er geen liefde aan over, maar...
+- [Extra bankrekening met bankpas openen voor er een nieuwe crisis komt? Dat hoeft niets te kosten](https://www.ad.nl/geld/extra-bankrekening-met-bankpas-openen-voor-er-een-nieuwe-crisis-komt-dat-hoeft-niets-te-kosten~a8ddf066/)
+  > Experts roepen op niet afhankelijk te zijn van één bank, vanwege het risico op storingen. Maar wat kost het nou om elders een extra account te...
 
 ### Meest gelezen
 
@@ -46,16 +46,16 @@
 
 ### Laatste nieuws
 
-- [Investeringsmaatschappij Triton koopt IMCD-concurrent Stockmeier](https://fd.nl/bedrijfsleven/1623952/investeringsmaatschappij-triton-koopt-imcd-concurrent-stockmeier)
-  > De entree van een door private equity gesteunde partij zou de overnameprijzen in de markt voor chemicaliëndistribiteurs kunnen opjagen.
-- [2026, het jaar van meevallende tegenvallers](https://fd.nl/financiele-markten/1623773/2026-het-jaar-van-meevallende-tegenvallers)
-  > Politici, duiders of economen die stellig beweren waar het met de wereld heen gaat moet je nooit serieus nemen, aldus FD-columnist Valentijn van...
-- [Snellere toegang tot Trumps posts waarschijnlijk ongrondwettelijk, oordeelt rechter](https://fd.nl/financiele-markten/1623953/snellere-toegang-tot-trumps-posts-waarschijnlijk-ongrondwettelijk-oordeelt-rechter)
-  > Sinds augustus biedt Truth Social de mogelijkheid om de socialemediaberichten van de Amerikaanse president een fractie eerder te lezen dan anderen....
-- [Lessen van een eeuwenoude obligatie voor een deal over Oekraïne](https://fd.nl/politiek/1623486/lessen-van-een-eeuwenoude-obligatie-voor-een-deal-over-oekraine)
-  > Wat heeft een obligatie uit de achttiende eeuw te maken met de oorlog in Oekraïne van nu? Meer dan je denkt. ‘Als er een akkoord zou komen, dan...
-- [Het magische aan een nieuwe vriendschap is dat plotse gevoel gekend te worden](https://fd.nl/samenleving/1623992/het-magische-aan-een-nieuwe-vriendschap-is-dat-plotse-gevoel-gekend-te-worden)
-  > Frida Boeke sluit een nieuwe vriendschap en dat voelt alsof ze weer op de middelbare school zit, waar ze haar eerste vriendschapsverliefdheid...
+- [‘Frankrijk gaat gebukt onder grote golf cyberaanvallen’](https://fd.nl/politiek/1623965/frankrijk-gaat-gebukt-onder-grote-golf-cyberaanvallen)
+  > Volgens de Franse premier Lecornu stelt de razendsnelle ontwikkeling van kunstmatige intelligentie hackers in staat om op ‘industriële schaal’...
+- [Meer uitleg nodig over bouwplannen Schiphol](https://fd.nl/opinie/1623958/meer-uitleg-nodig-over-bouwplannen-schiphol)
+  > Door een ruimere geluidsgrens zullen meer bewoners van nieuwbouw rond de luchthaven hinder ervaren. Dat vereist op zijn minst meer uitleg van het...
+- [Justitie Duitsland ziet hand Moskou in sabotageplan](https://fd.nl/politiek/1623964/justitie-duitsland-ziet-hand-moskou-in-sabotageplan)
+  > Het federaal parket neemt het onderzoek naar de beraamde brandstichting bij een dronetoeleverancier in Baden-Württemberg over van justitie in...
+- [Persoonsgegevens van Efteling-bezoekers gestolen na hack bij pretpark](https://fd.nl/bedrijfsleven/1624010/persoonsgegevens-van-efteling-bezoekers-gestolen-na-hack-bij-pretpark)
+  > Volgens RTL Nieuws zijn de gegevens van zo’n 115.000 bezoekers, medewerkers en zakelijke relaties ontfutseld.
+- [Van Iran tot Havana: hoe Trumps oorlogslust het gezag van de VS uitholt](https://fd.nl/politiek/1623951/van-iran-tot-havana-hoe-trumps-oorlogslust-het-gezag-van-de-vs-uitholt)
+  > De VS eindigden dit jaar zoals ze het begonnen zijn, met een militaire interventie. Wat zijn de geopolitieke gevolgen van Trumps strijdlust?
 
 ### Meest gelezen
 
