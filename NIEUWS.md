@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 29-12-2026 om 22:37*
+*Laatst bijgewerkt: 30-12-2026 om 03:19*
 
 ---
 
@@ -8,17 +8,16 @@
 
 ### Laatste nieuws
 
-- [Na drie ruimtewandelingen is koeling ruimtestation ISS hersteld](https://nos.nl/l/2645807)
-  > Met een ruimtewandeling van ruim zes uur hebben twee astronauten van het internationale ruimtestation ISS een belangrijk koelsysteem gerepareerd. Dat...
-- [Hacker breekt in bij Google en steelt softwarecode van twee AI-modellen](https://nos.nl/l/2645805)
-  > De softwarecode van twee onlangs door Google uitgebrachte AI-modellen is door een hacker gestolen. Dat maakt het Amerikaanse techbedrijf bekend.
-    ...
-- [Groninger wil bedrijf niet kwijt en verkoopt in Duitsland vuurwerk aan Nederlanders](https://nos.nl/l/2645803)
-  > Vuurwerkverkoper Martin West uit Groningen wilde zijn bedrijf na twintig jaar niet beëindigen vanwege de nieuwe regels in Nederland. Hij begon een...
-- [Aanloop naar eerste oud en nieuw met vuurwerkverbod: minder overlast, maar niet overal](https://nos.nl/l/2645801)
-  > Verschillende gemeenten tellen dit jaar aanzienlijk minder meldingen van vuurwerkoverlast. Of er echt minder wordt geknald in aanloop naar de...
-- [Beiroet probeert feestdagen te redden terwijl dagelijks leven door blokkades is platgelegd](https://nos.nl/l/2645799)
-  > Terwijl de kerstlichtjes volop branden en de feesten doorgaan, wordt het dagelijks leven in Libanon platgelegd. Wegen zijn geblokkeerd, autobanden in...
+- [Brand legt loods met caravans en boten in de as](https://nos.nl/l/2645815)
+  > In Gorredijk (Friesland) is een loods met boten en caravans in vlammen opgegaan. Vanwege de rook werd midden in de nacht een NL-alert verstuurd. Vier...
+- [Vijfde dode door instorting wooncomplex Leverkusen](https://nos.nl/l/2645814)
+  > In het puin van het ingestorte wooncomplex in de Duitse stad Leverkusen is een vijfde lichaam gevonden. Ook vannacht wordt verder gezocht naar...
+- [Almelo vraagt AI om advies over bijstand en vindt één vork genoeg, rechter grijpt in](https://nos.nl/l/2645813)
+  > Hoeveel messen, vorken, lepels en servies heeft iemand nodig die bijzondere bijstand aanvraagt voor de inrichting van zijn nieuwe huis? De gemeente...
+- [Honderden protesteren bij Amerikaanse consulaat Amsterdam tegen aanval op Cuba](https://nos.nl/l/2645812)
+  > In Amsterdam hebben honderden mensen bij het Amerikaanse consulaat op het Museumplein geprotesteerd tegen de aanval op Cuba. Het protest was een...
+- [Nederlandse automobilist crasht bij achtervolging, vuurwerk in auto gevonden](https://nos.nl/l/2645811)
+  > Een Nederlandse automobilist is gewond geraakt toen hij bij de grens met Duitsland aan de politie probeerde te ontkomen. Duitse media berichten dat...
 
 ### Meest gelezen
 
@@ -28,16 +27,16 @@
 
 ### Laatste nieuws
 
-- [Cor Dekker pakt tweede set tegen Luke Littler, Cross eerste kwartfinalist na zege op Greaves](https://www.ad.nl/darts/cor-dekker-pakt-tweede-set-tegen-luke-littler-cross-eerste-kwartfinalist-na-zege-op-greaves~af117ca1/)
-  > Michael van Gerwen is de avond pijnlijk begonnen met een 4-2 nederlaag tegen Ryan Joyce. Daardoor is Jermaine Wattimena de enige Nederlander die de...
-- [Manchester City en Brighton laten punten liggen, Leeds United knap vierde na ruime zege](https://www.ad.nl/voetbal/manchester-city-en-brighton-laten-punten-liggen-leeds-united-knap-vierde-na-ruime-zege~a30ffe95/)
-  > Manchester City heeft twee punten laten liggen in de Premier League. De ploeg van Enzo Maresca bleef op bezoek bij middenmoter Everton op 0-0 steken.
-- [Michael van Gerwen zakt door het ijs en voegt zich óók in rijtje van Nederlandse decepties op WK darts](https://www.ad.nl/darts/michael-van-gerwen-zakt-door-het-ijs-en-voegt-zich-ook-in-rijtje-van-nederlandse-decepties-op-wk-darts~a13a3526/)
-  > Het WK darts is voor (bijna) alle Nederlanders uitgelopen op een totale deceptie. Dartsverslaggever Tim Hartman zag van dichtbij hoe Michael van...
-- [Betalen voor de wc langs de snelweg? ‘Dat is eigenlijk bizar’](https://www.ad.nl/auto/betalen-voor-de-wc-langs-de-snelweg-dat-is-eigenlijk-bizar~ad022086/)
-  > Het is ‘eigenlijk bizar’ dat je langs de snelweg moet betalen voor de wc, nadat je bij datzelfde tankstation misschien wel voor 150 euro hebt...
-- [Banken zitten in ‘het oog van de orkaan’, zeggen deze economen: ‘Leg niet al je eieren in één mandje’](https://www.ad.nl/economie/banken-zitten-in-het-oog-van-de-orkaan-zeggen-deze-economen-leg-niet-al-je-eieren-in-een-mandje~aed1a7e3/)
-  > Vijf Nederlandse banken gaan op dezelfde dag offline door een zwakte in de beveiliging. Is dit een voorbode voor meer cyberellende in onze financiële...
+- [Trump: geduld VS met Cuba ‘niet onbeperkt’, NYT: ‘Rubio belt met kleinzoon oud-president Raúl Castro’](https://www.ad.nl/buitenland/trump-geduld-vs-met-cuba-niet-onbeperkt-nyt-rubio-belt-met-kleinzoon-oud-president-raul-castro~ae8dd368/)
+  > De Amerikaanse minister van Buitenlandse Zaken Marco Rubio heeft een telefoongesprek gevoerd met Guillermo Rodríguez Castro, de kleinzoon van...
+- [Californië zet zich schrap voor zwaar weer: ‘Monsterstormen, extreem lawinegevaar en meedogenloze gevolgen’](https://www.ad.nl/buitenland/californie-zet-zich-schrap-voor-zwaar-weer-monsterstormen-extreem-lawinegevaar-en-meedogenloze-gevolgen~ab59a30b/)
+  > In de Amerikaanse staat Californië wordt de komende dagen zwaar stormweer verwacht. De weerdiensten spreken van ‘meedogenloze’ gevolgen en...
+- [SpaceX wil met 605 satellieten internet naar de maan brengen: ‘Mensheid is klaar om zich er blijvend te vestigen’](https://www.ad.nl/wetenschap/spacex-wil-met-605-satellieten-internet-naar-de-maan-brengen-mensheid-is-klaar-om-zich-er-blijvend-te-vestigen~a7961440/)
+  > SpaceX wil een satellietnetwerk bouwen dat de maan van internet voorziet. Het ruimtevaartbedrijf van Elon Musk heeft daarvoor maandag een aanvraag...
+- [Frenkie de Jong op wintersport, Stefan de Vrij bezoekt piramides en Kevin Doets deelt mooi nieuws](https://www.ad.nl/voetbal/frenkie-de-jong-op-wintersport-stefan-de-vrij-bezoekt-piramides-en-kevin-doets-deelt-mooi-nieuws~ae64774d/)
+  > Het jaar 2026 zit er bijna op. Hoe sluiten de sporters het jaar af? In dit artikel houden we je op de hoogte van de leukste vakantiefoto’s.
+- [Schade en stroomuitval na nieuwe Russische aanval op Kyiv, kort voor nieuwjaarsbestand](https://www.ad.nl/buitenland/schade-en-stroomuitval-na-nieuwe-russische-aanval-op-kyiv-kort-voor-nieuwjaarsbestand~adfb97be/)
+  > Het Russische leger heeft in de nacht van dinsdag op woensdag een nieuwe luchtaanval uitgevoerd op de Oekraïense hoofdstad Kyiv. Dat meldt...
 
 ### Meest gelezen
 
@@ -47,16 +46,16 @@
 
 ### Laatste nieuws
 
+- [Noordzeewind](https://fd.nl/opinie/1623932/noordzeewind)
+  > De klad zat in de aanleg van nieuwe windparken op de Noordzee, maar columnist Mathijs Bouman ziet de stemming draaien. Wind heeft weer de wind mee.
+- [Eten met ballen, blokken, bollen, schijven en stengels](https://fd.nl/opinie/1623837/eten-met-ballen-blokken-bollen-schijven-en-stengels)
+  > We zijn een no-nonsensecultuur. Het eten noemen we zoals we denken dat we zelf zijn: rechttoe rechtaan. Zo luiden we ook het oude jaar uit, schrijft...
+- [Bouwen onder de aanvliegroute van Schiphol: de lange strijd om Amstelveense studentenflats](https://fd.nl/samenleving/1622216/bouwen-onder-de-aanvliegroute-van-schiphol-de-lange-strijd-om-amstelveense-studentenflats)
+  > Plannen voor een campus pal onder de Buitenveldertbaan leiden al jaren tot fel debat. Wat telt meer: woningbouw of het welzijn van toekomstige...
+- [Brussel onderhandelt over het strijdplan. Wie traint ondertussen het team?](https://fd.nl/opinie/1620031/brussel-onderhandelt-over-het-strijdplan-wie-traint-het-team)
+  > Het FD publiceert de drie beste inzendingen van de Europa Essaywedstrijd. Vandaag: Janneke Heijlaerts, die een pleidooi houdt voor een Europabrede...
 - [Wall Street sluit in het rood, chipbedrijven leveren in](https://fd.nl/financiele-markten/1623989/wall-street-sluit-in-het-rood-chipbedrijven-leveren-in)
   > De Amerikaanse aanval op Cuba lijkt tot dusver niet heel veel effect op de beurzen te hebben.
-- [Wapenfabrikant Destinus niet strafrechtelijk vervolgd](https://fd.nl/samenleving/1623858/wapenfabrikant-destinus-niet-strafrechtelijk-vervolgd)
-  > Het Openbaar Ministerie komt nu tot de conclusie dat er ‘onvoldoende concrete feiten en omstandigheden’ zijn om te komen tot een verdenking van...
-- [Tesla onder vuur van toezichthouder vanwege falende deurgrepen](https://fd.nl/tech-en-innovatie/1623857/tesla-onder-vuur-van-toezichthouder-vanwege-falende-deurgrepen)
-  > De Amerikaanse toezichthouder voor het wegverkeer onderzoekt of defecte elektrische deurgrepen van Tesla hebben bijgedragen aan gewonden en doden bij...
-- [Op Trump rust een zware bewijslast](https://fd.nl/opinie/1623934/op-trump-rust-een-zware-bewijslast)
-  > De Amerikaanse regering moet met duidelijke bewijzen komen om de aanval op Cuba te rechtvaardigen. Het is twijfelachtig of het ingrijpen tot een...
-- [Broncode Google’s Gemini uitgelekt naar hackers](https://fd.nl/tech-en-innovatie/1623937/broncode-googles-gemini-uitgelekt-naar-hackers)
-  > De hack via gestolen inloggegevens trof de testomgeving van Gemini. Daarbij is gevoelige broncode buitgemaakt.
 
 ### Meest gelezen
 
