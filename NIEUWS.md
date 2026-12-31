@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 30-12-2026 om 19:13*
+*Laatst bijgewerkt: 31-12-2026 om 00:55*
 
 ---
 
@@ -8,16 +8,17 @@
 
 ### Laatste nieuws
 
-- [Moederbedrijf Snapchat schikt voor honderden miljoenen en past app aan voor minderjarigen](https://nos.nl/l/2645912)
-  > Techbedrijf Snap, bekend van het socialemediaplatform Snapchat, heeft een schikking getroffen met bijna veertig Amerikaanse staten die het bedrijf...
-- [3 jaar cel voor azc-bewoners die beveiliger neerstaken in Blaricum](https://nos.nl/l/2645911)
-  > De rechtbank Midden-Nederland heeft twee voormalig bewoners van een asielzoekerscentrum in Blaricum veroordeeld tot 3 jaar cel voor poging tot...
-- [Duitsland verdenkt twee Letten van voorbereiden aanslag op defensiebedrijf](https://nos.nl/l/2645907)
-  > Het Openbaar Ministerie (OM) in Duitsland verdenkt twee Letten van het voorbereiden van een aanslag op een defensiebedrijf in opdracht van Rusland....
-- [Ierse activist Philomena Lee (93), die halve eeuw naar haar zoon zocht, overleden](https://nos.nl/l/2645902)
-  > Op 93-jarige leeftijd is de Ierse activist Philomena Lee overleden. Ze werd bekend door haar jarenlange, vergeefse zoektocht naar de zoon die ze...
-- ['Klanten uitmelken als koeien', CEO moederbedrijf Gucci zegt sorry om uitspraken](https://nos.nl/l/2645901)
-  > De topman van het Franse luxeconcern Kering, moederbedrijf van Gucci, heeft zijn excuses aangeboden voor uitspraken over de klanten van het modemerk....
+- [Gitarist Arie van der Graaf van The Amazing Stroopwafels overleden](https://nos.nl/l/2645932)
+  > De gitarist van The Amazing Stroopwafels, Arie van der Graaf, is overleden. Hij overleed maandagavond op 75-jarige leeftijd.
+        Van der Graaf...
+- [Vreugdevuren Den Haag vervroegd aangestoken, ook vuurwerk al de lucht in](https://nos.nl/l/2645931)
+  > De vreugdevuren op de stranden van Scheveningen en Duindorp zijn gisteravond laat al aangestoken. Dat is een dag eerder dan de bedoeling was....
+- [Na de bommen op Cuba verlangt Little Havana naar 'Cuba Libre': 'Ik hoop het nog mee te maken'](https://nos.nl/l/2645930)
+  > Daags na de Amerikaanse aanvallen op faciliteiten in de haven van Havana is de vraag die Cubanen in Miami bezighoudt: hoe nu verder? Vrijwel alle...
+- [Op ruim 60 plekken mag toch vuurwerk worden afgestoken tijdens jaarwisseling](https://nos.nl/l/2645922)
+  > Op ruim 60 plekken in Nederland mag tijdens de jaarwisseling toch vuurwerk worden afgestoken. De ontheffingen zijn verleend in ongeveer 20 gemeenten,...
+- [Nieuw bestand tussen Rusland en Oekraïne ingegaan, na dag vol wapengekletter](https://nos.nl/l/2645921)
+  > Om 22.01 uur Nederlandse tijd is een nieuw bestand ingegaan in de oorlog tussen Rusland en Oekraïne. Het gaat om het tweede van de drie...
 
 ### Meest gelezen
 
@@ -27,16 +28,16 @@
 
 ### Laatste nieuws
 
-- [Engelse velden kleuren oranje op drukke speelavond](https://www.ad.nl/voetbal/engelse-velden-kleuren-oranje-op-drukke-speelavond~add1f7cf/)
-  > Zeven wedstrijden in de Premier League vanavond. Onder meer Arsenal, Liverpool en Manchester United komen in actie. Volg alle tussenstanden en...
-- [Brand soleert naar zege in modderig Diegem, Pieterse en Van Alphen maken Nederlands podium compleet](https://www.ad.nl/wielrennen/brand-soleert-naar-zege-in-modderig-diegem-pieterse-en-van-alphen-maken-nederlands-podium-compleet~af8359fe/)
-  > Lucinda Brand heeft de veldrit in Diegem uit de Superprestige op haar naam geschreven. De regerend wereldkampioene kwam na vijf ronden solo aan. Puck...
-- [Erling Haaland herkent zich in Nederlandse internetsensatie: ‘Ik na Kerst’](https://www.ad.nl/voetbal/erling-haaland-herkent-zich-in-nederlandse-internetsensatie-ik-na-kerst~aefd06e3/)
-  > Erling Haaland heeft zijn humorvolle kant weer eens laten zien. Op een filmpje van de Nederlandse amateurvoetballer Matthijs van Leeuwen reageerde...
-- [Vrijgezelle Anja was altijd een afwachtend type, tot plots een man op haar verliefd werd](https://www.ad.nl/binnenland/vrijgezelle-anja-was-altijd-een-afwachtend-type-tot-plots-een-man-op-haar-verliefd-werd~a0041bbe/)
-  > Je bent al veertig jaar vrijgezel en dan opeens is er die leuke man. Het overkwam Anja Zwart (‘over de 70’). Ze hield er geen liefde aan over, maar...
-- [Extra bankrekening met bankpas openen voor er een nieuwe crisis komt? Dat hoeft niets te kosten](https://www.ad.nl/geld/extra-bankrekening-met-bankpas-openen-voor-er-een-nieuwe-crisis-komt-dat-hoeft-niets-te-kosten~a8ddf066/)
-  > Experts roepen op niet afhankelijk te zijn van één bank, vanwege het risico op storingen. Maar wat kost het nou om elders een extra account te...
+- [Geen enkele Nederlander over in Ally Pally: wie kroont zich wél tot wereldkampioen?](https://www.ad.nl/darts/geen-enkele-nederlander-over-in-ally-pally-wie-kroont-zich-wel-tot-wereldkampioen~a67d3fee/)
+  > Geen Nederlanders meer over op het WK darts. De kwartfinales worden vrijdag gespeeld door zes darters uit Engeland en twee uit Schotland. Pakt Luke...
+- [CNN: volgens CIA-analyse konden Cubaanse drones VS helemaal niet bereiken](https://www.ad.nl/buitenland/cnn-volgens-cia-analyse-konden-cubaanse-drones-vs-helemaal-niet-bereiken~ae8dd368/)
+  > Uit een recente analyse van de inlichtingendienst CIA blijkt dat de door Cuba zelf gebouwde drones het Amerikaanse vasteland niet kunnen bereiken....
+- [Nederlandse malaise op WK darts compleet: ook Wattimena redt het niet tegen oud-wereldkampioen](https://www.ad.nl/darts/nederlandse-malaise-op-wk-darts-compleet-ook-wattimena-redt-het-niet-tegen-oud-wereldkampioen~aacb7763/)
+  > Over en uit voor alle Nederlanders op het WK darts: ook Jermaine Wattimena ligt uit het toernooi. De Gelderse darter verloor met 4-1 van voormalig...
+- [Gitarist Arie van der Graaf (75) van The Amazing Stroopwafels overleden](https://www.ad.nl/show/gitarist-arie-van-der-graaf-75-van-the-amazing-stroopwafels-overleden~a13a8719/)
+  > Arie van der Graaf, de gitarist van The Amazing Stroopwafels, is op 75-jarige leeftijd overleden. Dat heeft Merlijn, de zoon van bandlid Wim Kerkhof,...
+- [Liverpool haalt na dramatisch begin uit bij tiental Aston Villa, ook zeges voor Arsenal en ManUnited](https://www.ad.nl/voetbal/liverpool-haalt-na-dramatisch-begin-uit-bij-tiental-aston-villa-ook-zeges-voor-arsenal-en-manunited~add1f7cf/)
+  > Liverpool heeft woensdagavond een 2-0-achterstand omgebogen bij Aston Villa. De ploeg van trainer Andoni Iraola won op Villa Park met 2-5, nadat de...
 
 ### Meest gelezen
 
@@ -46,16 +47,16 @@
 
 ### Laatste nieuws
 
-- [‘Frankrijk gaat gebukt onder grote golf cyberaanvallen’](https://fd.nl/politiek/1623965/frankrijk-gaat-gebukt-onder-grote-golf-cyberaanvallen)
-  > Volgens de Franse premier Lecornu stelt de razendsnelle ontwikkeling van kunstmatige intelligentie hackers in staat om op ‘industriële schaal’...
-- [Meer uitleg nodig over bouwplannen Schiphol](https://fd.nl/opinie/1623958/meer-uitleg-nodig-over-bouwplannen-schiphol)
-  > Door een ruimere geluidsgrens zullen meer bewoners van nieuwbouw rond de luchthaven hinder ervaren. Dat vereist op zijn minst meer uitleg van het...
-- [Justitie Duitsland ziet hand Moskou in sabotageplan](https://fd.nl/politiek/1623964/justitie-duitsland-ziet-hand-moskou-in-sabotageplan)
-  > Het federaal parket neemt het onderzoek naar de beraamde brandstichting bij een dronetoeleverancier in Baden-Württemberg over van justitie in...
-- [Persoonsgegevens van Efteling-bezoekers gestolen na hack bij pretpark](https://fd.nl/bedrijfsleven/1624010/persoonsgegevens-van-efteling-bezoekers-gestolen-na-hack-bij-pretpark)
-  > Volgens RTL Nieuws zijn de gegevens van zo’n 115.000 bezoekers, medewerkers en zakelijke relaties ontfutseld.
-- [Van Iran tot Havana: hoe Trumps oorlogslust het gezag van de VS uitholt](https://fd.nl/politiek/1623951/van-iran-tot-havana-hoe-trumps-oorlogslust-het-gezag-van-de-vs-uitholt)
-  > De VS eindigden dit jaar zoals ze het begonnen zijn, met een militaire interventie. Wat zijn de geopolitieke gevolgen van Trumps strijdlust?
+- [Jaren van hogere inflatie, maar de gevreesde stagflatie bleef uit](https://fd.nl/economie/1623996/jaren-van-hogere-inflatie-maar-de-gevreesde-stagflatie-bleef-uit)
+  > Een nieuwe energiecrisis in 2026 wakkerde de vrees voor een herhaling van de beroerde jaren zeventig en tachtig aan. Waarom is dat doemscenario...
+- [Veerkrachtig jaartje](https://fd.nl/opinie/1624000/veerkrachtig-jaartje)
+  > Columnist Anna Dijkman ziet dat het best goed gaat, maar kennelijk niet goed voelt.
+- [Heffingen, energiecrisis? Tegenslagen glijden af van ‘veerkrachtige’ economie](https://fd.nl/economie/1623950/heffingen-energiecrisis-tegenslagen-glijden-af-van-veerkrachtige-economie)
+  > Ondanks oplopende inflatie en rentes verloor de wereldeconomie nauwelijks vaart in 2026. Met dank aan een ‘supercyclus’ van investeringen, die naar...
+- [Zoveel is er voor Forum niet om zich van te distantiëren](https://fd.nl/opinie/1623778/zoveel-is-er-voor-forum-niet-om-zich-van-te-distantieren)
+  > Als na de eerste rotte appel er nog eentje opduikt, en daarna wéér een… Dan moet je op een zeker moment concluderen dat de boom rot is, schrijft...
+- [Zonder eigen inkomsten moet de EU met de pet rond – net als de Republiek](https://fd.nl/opinie/1620028/zonder-eigen-inkomsten-moet-de-eu-met-de-pet-rond-net-als-de-republiek)
+  > Het FD publiceert de drie beste inzendingen van de Europa Essaywedstrijd. Vandaag: Wisse Staas, winnaar van de Mathieu Segers-essayprijs met een...
 
 ### Meest gelezen
 
