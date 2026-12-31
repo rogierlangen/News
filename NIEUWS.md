@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 31-12-2026 om 07:47*
+*Laatst bijgewerkt: 31-12-2026 om 16:07*
 
 ---
 
@@ -8,17 +8,16 @@
 
 ### Laatste nieuws
 
-- [Bus met toeristen stort in ravijn in Turkije, 23 doden](https://nos.nl/l/2645949)
-  > Bij een busongeluk in het oosten van Turkije zijn 23 mensen om het leven gekomen. De bus met toeristen raakte in de provincie Erzurum van de weg en...
-- [Tijdelijk geen nieuwe rekening, verzekering bij ASN Bank om cybercriminaliteit](https://nos.nl/l/2645947)
-  > Het is voorlopig niet mogelijk om nieuwe rekeningen of verzekeringen af te sluiten bij ASN Bank. De bank spreekt van preventieve maatregelen vanwege...
-- [Geestelijk vader Nick Park van Wallace en Gromit wordt geridderd](https://nos.nl/l/2645944)
-  > Koning Charles riddert de Britse animator Nick Park, geestelijk vader van filmduo Wallace en Gromit. Dat heeft Buckingham Palace bekendgemaakt bij de...
-- [Grote brand in oude binnenstad Harderwijk, niemand gewond](https://nos.nl/l/2645940)
-  > In de middeleeuwse binnenstad van Harderwijk heeft vanochtend urenlang een grote brand gewoed.
-        25 mensen moesten volgens de veiligheidsregio...
-- [Verdachte van moord Sherwin Peterhof aangehouden in Guyana](https://nos.nl/l/2645939)
-  > De politie heeft in Guyana een 48-jarige Rotterdammer aangehouden die wordt verdacht van betrokkenheid bij de gewelddadige dood van Sherwin Peterhof....
+- [Hoe werkt AI-tool Artex bij de cyberaanvallen op banken? En nog drie vragen](https://nos.nl/l/2646015)
+  > Hackers hebben de afgelopen dagen geprobeerd om in de systemen van meerdere Nederlandse banken te komen. Eerder vandaag meldde ASN Bank dat het als...
+- [Russische oorlogskas loopt EU-miljarden mis na importverbod op vloeibaar gas](https://nos.nl/l/2646011)
+  > Vanaf morgen mogen EU-landen geen vloeibaar gas (lng) meer importeren vanuit Rusland, bijna vijf jaar na de grootschalige Russische inval in...
+- [Australische supermarktketen loopt honderden miljoenen aan omzet mis door hack](https://nos.nl/l/2646010)
+  > De grootste supermarktketen van Australië, Woolworths, zegt vanwege de gevolgen van een cyberaanval een enorm bedrag aan omzet te zijn misgelopen...
+- [Vierde besmetting vastgesteld bij uitbraak MERS-virus in China](https://nos.nl/l/2646009)
+  > Na drie recente besmettingen is in China nu nog een besmetting met het MERS-virus vastgesteld. De persoon is positief getest, maar vertoont geen...
+- [Tienduizenden veenomaden moeten van regering in Niger dit jaar nog het land uit](https://nos.nl/l/2646008)
+  > In het West-Afrikaanse Niger hebben tienduizenden Arabische nomaden de afgelopen tijd gedwongen het land verlaten. De regering verdenkt de...
 
 ### Meest gelezen
 
@@ -28,16 +27,16 @@
 
 ### Laatste nieuws
 
-- [Braziliaanse keeper (25) overlijdt na bootongeval, zijn vrouw doet haar verhaal: ‘Ik kon hen niet meer redden’](https://www.ad.nl/voetbal/braziliaanse-keeper-25-overlijdt-na-bootongeval-zijn-vrouw-doet-haar-verhaal-ik-kon-hen-niet-meer-redden~af4adb6d/)
-  > De Braziliaanse doelman Diógenes Vinicius da Silva (25) is overleden. De keeper van Santos raakte vermist na een bootongeval in de staat Rio de...
-- [Negenjarig Roma-meisje doodgeschoten in Hongarije, verdachte aangehouden](https://www.ad.nl/buitenland/negenjarig-roma-meisje-doodgeschoten-in-hongarije-verdachte-aangehouden~ab13da0c/)
-  > Een 9-jarig Roma-meisje is woensdag doodgeschoten in het West-Hongaarse dorp Zalaszentbalazs. De 56-jarige verdachte zou kort voor de schietpartij...
-- [Willem van Hanegem (82) en Gjivai Zechiël (22) praten over voetbal en het leven: 'Ik vind het echt heftig met die iPads en telefoons'](https://www.ad.nl/voetbal/willem-van-hanegem-82-en-gjivai-zechiel-22-praten-over-voetbal-en-het-leven-ik-vind-het-echt-heftig-met-die-ipads-en-telefoons~a90437ea/)
-  > Gjivai Zechiël (22) beleefde dit jaar zijn doorbraak bij Feyenoord, Willem van Hanegem (82) zag het allemaal gebeuren. Onder de kerstboom spraken ze...
-- [ASN Bank stopt tijdelijk met openen van nieuwe rekeningen en verzekeringen na dreiging cybercriminaliteit](https://www.ad.nl/economie/asn-bank-stopt-tijdelijk-met-openen-van-nieuwe-rekeningen-en-verzekeringen-na-dreiging-cybercriminaliteit~a0ff24270/)
-  > ASN Bank heeft de mogelijkheid voor nieuwe klanten om een betaal- of spaarrekening te openen tijdelijk offline gehaald. De maatregel geldt ook voor...
-- [ASN Bank zet openen nieuwe rekeningen tijdelijk stop vanwege cyberdreiging](https://www.ad.nl/binnenland/asn-bank-zet-openen-nieuwe-rekeningen-tijdelijk-stop-vanwege-cyberdreiging~ad49bec9/)
-  > Na meerdere storingen bij banken sinds maandag kampt ook ASN Bank met problemen. De bank heeft sinds donderdag de mogelijkheid voor nieuwe klanten om...
+- [Betaal- en reisdocumentgegevens van miljoenen TUI-klanten op straat, mogelijk ook Nederlanders getroffen](https://www.ad.nl/binnenland/betaal-en-reisdocumentgegevens-van-miljoenen-tui-klanten-op-straat-mogelijk-ook-nederlanders-getroffen~a50541b5/)
+  > Reisconcern TUI waarschuwt klanten in meerdere landen dat hackers mogelijk paspoort- en bankgegevens van passagiers van zijn luchtvaartmaatschappijen...
+- [Zonnestroom opslaan met een thuisbatterij? Of dat slim is verschilt per huishouden, bekijk het hier](https://www.ad.nl/economie/zonnestroom-opslaan-met-een-thuisbatterij-of-dat-slim-is-verschilt-per-huishouden-bekijk-het-hier~a795b7a5/)
+  > Heb je zonnepanelen of een dynamisch energiecontract, dan heb je ongetwijfeld nagedacht over een thuisbatterij. Nu de salderingsregeling stopt wordt...
+- [Nisha Tara en Lieske uit B&B vol liefde uit elkaar: ‘Liepen steeds tegen een muur aan’](https://www.ad.nl/show/nisha-tara-en-lieske-uit-benb-vol-liefde-uit-elkaar-liepen-steeds-tegen-een-muur-aan~a670dd42/)
+  > Nisha Tara uit B&B vol liefde gaat het nieuwe jaar in zonder Lieske. Op Instagram maakt ze bekend dat de twee uit elkaar zijn. ‘Iets wat ik graag...
+- [Bijna twee miljoen gepensioneerden krijgen in 2027 fiks hoger pensioen](https://www.ad.nl/economie/bijna-twee-miljoen-gepensioneerden-krijgen-in-2027-fiks-hoger-pensioen~a57bfc4e/)
+  > Bijna twee miljoen gepensioneerden krijgen in 2027 een aanzienlijk hoger pensioen doordat hun pensioenfondsen overstappen op het nieuwe...
+- [Mattie Valk stopt als voice-over van Only Joling, deze radio-dj vervangt hem](https://www.ad.nl/show/mattie-valk-stopt-als-voice-over-van-only-joling-deze-radio-dj-vervangt-hem~a2c78a8a/)
+  > Radio 538-dj Tim Klijn neemt in het nieuwe seizoen van Only Joling de rol van voice-over over van Mattie Valk. Dat heeft RTL bevestigd na eerdere...
 
 ### Meest gelezen
 
@@ -47,16 +46,16 @@
 
 ### Laatste nieuws
 
-- [Trump tekent wet die Chinese auto’s van Amerikaanse markt verbiedt](https://fd.nl/politiek/1624081/trump-tekent-wet-die-chinese-autos-van-amerikaanse-markt-verbiedt)
-  > Ook zette de Amerikaanse president zijn handtekening onder een importheffing van 15% op geraffineerd koper, waarop de prijs van het metaal in de...
-- [Nieuwe klanten kunnen tijdelijk geen rekening openen bij ASN vanwege cyberdreiging](https://fd.nl/financiele-markten/1624080/nieuwe-klanten-kunnen-tijdelijk-geen-rekening-openen-bij-asn-vanwege-cyberdreiging)
-  > Eerder deze week haalden drie andere banken hun online diensten ook al offline.  Hackers proberen vooral bij de bank binnen te dringen door via AI...
-- [Live: Trump duwt olie- en koperprijs omhoog](https://fd.nl/financiele-markten/1624007/live-trump-duwt-olie-en-koperprijs-omhoog)
-  > Donald Trump overweegt volgens The New York Times nieuwe aanvallen op Iran. De Amerikaanse president kondigde voor geraffineerd koper een...
-- [Echte durfals beleggen vóór de beursgang, ‘maar zo’n rollercoaster is niet niks’](https://fd.nl/tech-en-innovatie/1623190/echte-durfals-beleggen-voor-de-beursgang-maar-zon-rollercoaster-is-niet-niks)
-  > Georg Krijgh liet vermogende Nederlanders via zijn investeringsmaatschappij Aiconic vroeg instappen bij Anthropic en SpaceX. Dat lijkt lucratief uit...
-- [Politiek filosoof Krastev: ‘Het Westen zoals we dat kenden, bestaat niet meer. Bereid je voor op nog tien jaar chaos’](https://fd.nl/politiek/1622292/politiek-filosoof-krastev-het-westen-zoals-we-dat-kenden-bestaat-niet-meer-bereid-je-voor-op-nog-tien-jaar-chaos)
-  > Europa moet zich instellen op een decennium vol instabiliteit. Het advies van de Bulgaarse denker en politiek filosoof Ivan Krastev: ‘Gebruik je...
+- [Gucci gooide ruim 150.000 luxeproducten weg na matige verkoop](https://fd.nl/bedrijfsleven/1624092/gucci-gooide-ruim-150-000-luxeproducten-weg-na-matige-verkoop)
+  > Volgens persbureau Reuters ging hierdoor een geschatte winkelwaarde van tientallen miljoenen euro’s verloren.
+- [Nieuwe ceo en cfo voor Leen Bakker na overname](https://fd.nl/bedrijfsleven/1624091/nieuwe-ceo-en-cfo-voor-leen-bakker-na-overname)
+  > Leen Bakker en Kwantum sloten 2025 af met een omzet van €547 mln, blijkt uit de nieuwste jaarcijfers. Het nettoverlies kwam uit op €46,7 mln. In...
+- [AEX sluit nipt onder slotrecord met jaarwinst van 20,6%](https://fd.nl/financiele-markten/1624089/aex-sluit-nipt-onder-slotrecord-met-jaarwinst-van-20-6)
+  > Europese aandelen doen het al twee jaar op rij beter dan de S&P 500, de belangrijkste graadmeter van de Amerikaanse aandelenmarkt.
+- [Vakmensen gezocht, starters in de knel: de arbeidsmarkt in 2027](https://fd.nl/economie/1623847/vakmensen-gezocht-starters-in-de-knel-de-arbeidsmarkt-in-2027)
+  > Meer regels voor uitzenders, meer transparantie voor lonen en een lastige markt voor starters. De belangrijkste arbeidstrends op een rij.
+- [Persoonlijke effectiviteit](https://fd.nl/opinie/1623806/persoonlijke-effectiviteit)
+  > De oervorm van liefde of van vriendschap of zelfs van vriendelijkheid is de vraag: wat kan ik voor je doen? Niet: Een hele fijne verjaardag en wat...
 
 ### Meest gelezen
 
