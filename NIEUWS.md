@@ -1,6 +1,6 @@
 # Nieuwsoverzicht
 
-*Laatst bijgewerkt: 31-12-2026 om 16:07*
+*Laatst bijgewerkt: 31-12-2026 om 22:31*
 
 ---
 
@@ -8,16 +8,17 @@
 
 ### Laatste nieuws
 
-- [Hoe werkt AI-tool Artex bij de cyberaanvallen op banken? En nog drie vragen](https://nos.nl/l/2646015)
-  > Hackers hebben de afgelopen dagen geprobeerd om in de systemen van meerdere Nederlandse banken te komen. Eerder vandaag meldde ASN Bank dat het als...
-- [Russische oorlogskas loopt EU-miljarden mis na importverbod op vloeibaar gas](https://nos.nl/l/2646011)
-  > Vanaf morgen mogen EU-landen geen vloeibaar gas (lng) meer importeren vanuit Rusland, bijna vijf jaar na de grootschalige Russische inval in...
-- [Australische supermarktketen loopt honderden miljoenen aan omzet mis door hack](https://nos.nl/l/2646010)
-  > De grootste supermarktketen van Australië, Woolworths, zegt vanwege de gevolgen van een cyberaanval een enorm bedrag aan omzet te zijn misgelopen...
-- [Vierde besmetting vastgesteld bij uitbraak MERS-virus in China](https://nos.nl/l/2646009)
-  > Na drie recente besmettingen is in China nu nog een besmetting met het MERS-virus vastgesteld. De persoon is positief getest, maar vertoont geen...
-- [Tienduizenden veenomaden moeten van regering in Niger dit jaar nog het land uit](https://nos.nl/l/2646008)
-  > In het West-Afrikaanse Niger hebben tienduizenden Arabische nomaden de afgelopen tijd gedwongen het land verlaten. De regering verdenkt de...
+- [Vuurwerkdode in Oldenzaal bij eerste jaarwisseling met vuurwerkverbod](https://nos.nl/l/2646035)
+  > In Oldenzaal is iemand om het leven gekomen door een vuurwerkincident, meldt de politie. Het incident gebeurde rond 21.00 uur. De exacte toedracht is...
+- [Skiongeluk in Oostenrijk eist leven van 14-jarige Nederlandse jongen](https://nos.nl/l/2646034)
+  > Een 14-jarige Nederlandse jongen is overleden aan de gevolgen van een skiongeluk in de Oostenrijkse deelstaat Tirol. Dat meldt de politie van Tirol.
+...
+- [Bank NIBC haalt website offline vanwege 'aanhoudende cyberactiviteit'](https://nos.nl/l/2646033)
+  > De website van de NIBC-bank is uit voorzorg offline gehaald vanwege "aanhoudende cyberactiviteiten". Een woordvoerder van NIBC zegt dat de bank...
+- [Zes mensen gered bij brand in Den Haag](https://nos.nl/l/2646032)
+  > De brandweer heeft zes mensen gered uit een portiekwoning in het centrum van Den Haag. In de kelderbox van het pand aan de Oog in 't Zeilstraat was...
+- [Iconische 'Marlboro-man' Peter Walker overleden](https://nos.nl/l/2646030)
+  > Peter Walker, die in de jaren 50 het boegbeeld werd van de Marlboro-sigaretten, is overleden. Hij is 99 jaar geworden. De reclame met de zogenoemde...
 
 ### Meest gelezen
 
@@ -27,16 +28,16 @@
 
 ### Laatste nieuws
 
-- [Betaal- en reisdocumentgegevens van miljoenen TUI-klanten op straat, mogelijk ook Nederlanders getroffen](https://www.ad.nl/binnenland/betaal-en-reisdocumentgegevens-van-miljoenen-tui-klanten-op-straat-mogelijk-ook-nederlanders-getroffen~a50541b5/)
-  > Reisconcern TUI waarschuwt klanten in meerdere landen dat hackers mogelijk paspoort- en bankgegevens van passagiers van zijn luchtvaartmaatschappijen...
-- [Zonnestroom opslaan met een thuisbatterij? Of dat slim is verschilt per huishouden, bekijk het hier](https://www.ad.nl/economie/zonnestroom-opslaan-met-een-thuisbatterij-of-dat-slim-is-verschilt-per-huishouden-bekijk-het-hier~a795b7a5/)
-  > Heb je zonnepanelen of een dynamisch energiecontract, dan heb je ongetwijfeld nagedacht over een thuisbatterij. Nu de salderingsregeling stopt wordt...
-- [Nisha Tara en Lieske uit B&B vol liefde uit elkaar: ‘Liepen steeds tegen een muur aan’](https://www.ad.nl/show/nisha-tara-en-lieske-uit-benb-vol-liefde-uit-elkaar-liepen-steeds-tegen-een-muur-aan~a670dd42/)
-  > Nisha Tara uit B&B vol liefde gaat het nieuwe jaar in zonder Lieske. Op Instagram maakt ze bekend dat de twee uit elkaar zijn. ‘Iets wat ik graag...
-- [Bijna twee miljoen gepensioneerden krijgen in 2027 fiks hoger pensioen](https://www.ad.nl/economie/bijna-twee-miljoen-gepensioneerden-krijgen-in-2027-fiks-hoger-pensioen~a57bfc4e/)
-  > Bijna twee miljoen gepensioneerden krijgen in 2027 een aanzienlijk hoger pensioen doordat hun pensioenfondsen overstappen op het nieuwe...
-- [Mattie Valk stopt als voice-over van Only Joling, deze radio-dj vervangt hem](https://www.ad.nl/show/mattie-valk-stopt-als-voice-over-van-only-joling-deze-radio-dj-vervangt-hem~a2c78a8a/)
-  > Radio 538-dj Tim Klijn neemt in het nieuwe seizoen van Only Joling de rol van voice-over over van Mattie Valk. Dat heeft RTL bevestigd na eerdere...
+- [LIVE JAARWISSELING | Nederland telt af naar 2027, noodbevel afgekondigd in Culemborg](https://www.ad.nl/binnenland/live-jaarwisseling-nederland-telt-af-naar-2027-noodbevel-afgekondigd-in-culemborg~a7f65aaf/)
+  > Nederland gaat zijn eerste jaarwisseling met een landelijk vuurwerkverbod tegemoet. In aanloop naar oudejaarsdag was er op veel plekken sprake van...
+- [Wat als er iets misgaat met vuurwerk of carbidschieten? Zes vragen over brandwonden](https://www.ad.nl/gezond/wat-als-er-iets-misgaat-met-vuurwerk-of-carbidschieten-zes-vragen-over-brandwonden~a9115e7a/)
+  > Carbidschieten of vuurwerk afsteken kan leuk zijn, totdat je brandwonden oploopt. Maar wat moet je doen, hoe weet je of het ernstig is en wat kun je...
+- [Suzanne: ‘We worstelden allebei met de vraag waar we thuishoren’](https://www.ad.nl/mezza/suzanne-we-worstelden-allebei-met-de-vraag-waar-we-thuishoren~a63a1dd9/)
+  > Suzanne (47) en Adriaan (46) groeiden op tussen verschillende culturen. Juist daarin herkenden ze elkaar, vertelt Suzanne in de rubriek BV De Liefde...
+- [NIBC Bank haalt website tijdelijk uit de lucht om cyberdreiging](https://www.ad.nl/binnenland/nibc-bank-haalt-website-tijdelijk-uit-de-lucht-om-cyberdreiging~ad49bec9/)
+  > NIBC Bank heeft zijn website donderdagavond tijdelijk offline gezet als gevolg van aanhoudende cyberactiviteit. Daarmee lijken de problemen bij de...
+- [Gevangenschap was de hel, zeggen Oekraïense militairen die nu zijn vrijgelaten: ‘Ze sloegen me voortdurend in elkaar’](https://www.ad.nl/buitenland/gevangenschap-was-de-hel-zeggen-oekraiense-militairen-die-nu-zijn-vrijgelaten-ze-sloegen-me-voortdurend-in-elkaar~a2aa6b5c/)
+  > Op de laatste dag van het jaar was er toch nog een lichtpuntje in de oorlog van Rusland tegen Oekraïne: beide landen lieten elk 350 krijgsgevangenen...
 
 ### Meest gelezen
 
@@ -46,6 +47,8 @@
 
 ### Laatste nieuws
 
+- [Amerikaanse aandelen beleven slechtste slotdag in tien jaar](https://fd.nl/financiele-markten/1624050/amerikaanse-aandelen-beleven-slechtste-slotdag-in-tien-jaar)
+  > Vrees voor oplopende inflatie en verkrappend monetair beleid leiden tot mineur stemming
 - [Gucci gooide ruim 150.000 luxeproducten weg na matige verkoop](https://fd.nl/bedrijfsleven/1624092/gucci-gooide-ruim-150-000-luxeproducten-weg-na-matige-verkoop)
   > Volgens persbureau Reuters ging hierdoor een geschatte winkelwaarde van tientallen miljoenen euro’s verloren.
 - [Nieuwe ceo en cfo voor Leen Bakker na overname](https://fd.nl/bedrijfsleven/1624091/nieuwe-ceo-en-cfo-voor-leen-bakker-na-overname)
@@ -54,8 +57,6 @@
   > Europese aandelen doen het al twee jaar op rij beter dan de S&P 500, de belangrijkste graadmeter van de Amerikaanse aandelenmarkt.
 - [Vakmensen gezocht, starters in de knel: de arbeidsmarkt in 2027](https://fd.nl/economie/1623847/vakmensen-gezocht-starters-in-de-knel-de-arbeidsmarkt-in-2027)
   > Meer regels voor uitzenders, meer transparantie voor lonen en een lastige markt voor starters. De belangrijkste arbeidstrends op een rij.
-- [Persoonlijke effectiviteit](https://fd.nl/opinie/1623806/persoonlijke-effectiviteit)
-  > De oervorm van liefde of van vriendschap of zelfs van vriendelijkheid is de vraag: wat kan ik voor je doen? Niet: Een hele fijne verjaardag en wat...
 
 ### Meest gelezen
 
